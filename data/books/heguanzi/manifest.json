@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "heguanzi",
+  "title": "鶡冠子",
+  "dynasty": "戰國",
+  "author": "鶡冠子（舊題）",
+  "category": "zi",
+  "subcategory": "daojia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "鶡冠子",
+    "道家",
+    "天道"
+  ],
+  "description": "兼論天道、政治與兵事，具有道家思想色彩的子書。",
+  "edition": "Kanripo KR3j0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0006",
+  "sourceRepository": "KR3j0006",
+  "sourceNote": "正文取自 Kanripo KR3j0006（https://github.com/kanripo/KR3j0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 84,
+  "coverGlyph": "鶡",
+  "frontmatter": "data/books/heguanzi/frontmatter.json",
+  "searchIndex": "data/books/heguanzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/heguanzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "鶡冠子 衘製題鶡冠子",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "鶡冠子 目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "鶡冠子 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "鶡冠子 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "鶡冠子 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

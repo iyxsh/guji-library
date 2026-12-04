@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "kongcongzi",
+  "title": "孔叢子",
+  "dynasty": "秦漢",
+  "author": "孔鮒（舊題）",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "孔氏",
+    "儒家",
+    "舊題文獻"
+  ],
+  "description": "舊題孔鮒所編，記述孔氏先世言行與儒家議論的文獻。",
+  "edition": "Kanripo KR3a0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0003",
+  "sourceRepository": "KR3a0003",
+  "sourceNote": "正文取自 Kanripo KR3a0003（https://github.com/kanripo/KR3a0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 59,
+  "coverGlyph": "孔",
+  "frontmatter": "data/books/kongcongzi/frontmatter.json",
+  "searchIndex": "data/books/kongcongzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–10 個）",
+      "file": "data/books/kongcongzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "孔叢子 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "孔叢子 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "孔叢子 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "孔叢子 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "孔叢子 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "孔叢子 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "孔叢子 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "孔叢子 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "孔叢子 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "孔叢子 9",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 10,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

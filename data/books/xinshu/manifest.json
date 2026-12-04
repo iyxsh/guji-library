@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "xinshu",
+  "title": "新書",
+  "dynasty": "西漢",
+  "author": "賈誼",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "賈誼",
+    "政論",
+    "西漢"
+  ],
+  "description": "匯存賈誼政論、禮制思想與時事奏議的著作。",
+  "edition": "Kanripo KR3a0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0005",
+  "sourceRepository": "KR3a0005",
+  "sourceNote": "正文取自 Kanripo KR3a0005（https://github.com/kanripo/KR3a0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 61,
+  "coverGlyph": "新",
+  "frontmatter": "data/books/xinshu/frontmatter.json",
+  "searchIndex": "data/books/xinshu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–12 個）",
+      "file": "data/books/xinshu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "新書 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "新書 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "新書 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "新書 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "新書 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "新書 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "新書 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "新書 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "新書 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "新書 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "新書 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "新書 11",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 12,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

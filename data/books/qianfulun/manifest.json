@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "qianfulun",
+  "title": "潛夫論",
+  "dynasty": "東漢",
+  "author": "王符",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "王符",
+    "東漢",
+    "政論"
+  ],
+  "description": "評議東漢政治、社會風俗與人才問題的思想論著。",
+  "edition": "Kanripo KR3a0010 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0010",
+  "sourceRepository": "KR3a0010",
+  "sourceNote": "正文取自 Kanripo KR3a0010（https://github.com/kanripo/KR3a0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 66,
+  "coverGlyph": "潛",
+  "frontmatter": "data/books/qianfulun/frontmatter.json",
+  "searchIndex": "data/books/qianfulun/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/qianfulun/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "潛夫論 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "潛夫論 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "潛夫論 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "潛夫論 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "潛夫論 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "潛夫論 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "潛夫論 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "潛夫論 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "潛夫論 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "潛夫論 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "潛夫論 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

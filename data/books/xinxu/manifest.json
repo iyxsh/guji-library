@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "xinxu",
+  "title": "新序",
+  "dynasty": "西漢",
+  "author": "劉向",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "劉向",
+    "政論",
+    "歷史故事"
+  ],
+  "description": "採錄歷史言行與政治故事，藉古事闡明治道與勸誡。",
+  "edition": "Kanripo KR3a0008 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0008",
+  "sourceRepository": "KR3a0008",
+  "sourceNote": "正文取自 Kanripo KR3a0008（https://github.com/kanripo/KR3a0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 64,
+  "coverGlyph": "新",
+  "frontmatter": "data/books/xinxu/frontmatter.json",
+  "searchIndex": "data/books/xinxu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/xinxu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "劉向新序 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "劉向新序 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "劉向新序 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "劉向新序 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "劉向新序 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "劉向新序 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "劉向新序 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "劉向新序 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "劉向新序 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "劉向新序 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "劉向新序 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

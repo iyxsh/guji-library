@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "weiliaozi",
+  "title": "尉繚子",
+  "dynasty": "戰國",
+  "author": "尉繚",
+  "category": "zi",
+  "subcategory": "bingjia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "尉繚",
+    "兵法",
+    "軍制"
+  ],
+  "description": "論述軍政、軍制、作戰與治軍原則的戰國兵書。",
+  "edition": "Kanripo KR3b0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3b0006",
+  "sourceRepository": "KR3b0006",
+  "sourceNote": "正文取自 Kanripo KR3b0006（https://github.com/kanripo/KR3b0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 70,
+  "coverGlyph": "尉",
+  "frontmatter": "data/books/weiliaozi/frontmatter.json",
+  "searchIndex": "data/books/weiliaozi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/weiliaozi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "尉繚子 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "尉繚子 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "尉繚子 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "尉繚子 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "尉繚子 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "尉繚子 卷五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 6,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

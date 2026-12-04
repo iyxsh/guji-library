@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "yangzifayan",
+  "title": "揚子法言",
+  "dynasty": "西漢",
+  "author": "揚雄",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "揚雄",
+    "法言",
+    "儒家"
+  ],
+  "description": "以問答形式論述儒家倫理、學問與政治的著作。",
+  "edition": "Kanripo KR3a0009 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0009",
+  "sourceRepository": "KR3a0009",
+  "sourceNote": "正文取自 Kanripo KR3a0009（https://github.com/kanripo/KR3a0009）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 65,
+  "coverGlyph": "揚",
+  "frontmatter": "data/books/yangzifayan/frontmatter.json",
+  "searchIndex": "data/books/yangzifayan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/yangzifayan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "揚子法言 御製書揚雄法言",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "揚子法言 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "揚子法言 宋咸重廣注揚子法言原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "揚子法言 宋咸進重廣註揚子法言原表",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "揚子法言 司馬光註揚子法言序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "揚子法言 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "揚子法言 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "揚子法言 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "揚子法言 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "揚子法言 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "揚子法言 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "揚子法言 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "揚子法言 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "揚子法言 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "揚子法言 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 15,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

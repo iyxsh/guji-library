@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "shenzi",
+  "title": "慎子",
+  "dynasty": "戰國",
+  "author": "慎到",
+  "category": "zi",
+  "subcategory": "fajia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "慎到",
+    "法家",
+    "勢治"
+  ],
+  "description": "保存慎到關於勢位、法治與因循思想的論說。",
+  "edition": "Kanripo KR3j0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0005",
+  "sourceRepository": "KR3j0005",
+  "sourceNote": "正文取自 Kanripo KR3j0005（https://github.com/kanripo/KR3j0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 83,
+  "coverGlyph": "慎",
+  "frontmatter": "data/books/shenzi/frontmatter.json",
+  "searchIndex": "data/books/shenzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/shenzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "慎子 1",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

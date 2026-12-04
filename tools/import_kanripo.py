@@ -241,6 +241,306 @@ BOOKS = (
         description="選錄先秦至南朝詩文的大型總集，又稱《昭明文選》。",
         topics=("classics", "literature"), tags=("昭明文選", "詩文總集", "蕭統"),
     ),
+    Book(
+        id="xiaojing", repo="KR1f0001", title="孝經", dynasty="先秦至漢", author="佚名",
+        category="jing", subcategory="xiaojing", source="https://github.com/kanripo/KR1f0001",
+        description="論述孝道、孝行與社會倫理的儒家經典。",
+        topics=("classics", "thought"), tags=("孝道", "儒家", "倫理"),
+    ),
+    Book(
+        id="zhouli", repo="KR1d0001", title="周禮", dynasty="先秦至漢", author="佚名",
+        category="jing", subcategory="li", source="https://github.com/kanripo/KR1d0001",
+        description="以六官體系記述官制、職掌與禮制的儒家經典。",
+        topics=("classics", "history", "thought"), tags=("周官", "禮制", "官制"),
+    ),
+    Book(
+        id="jinshu", repo="KR2a0015", title="晉書", dynasty="唐", author="房玄齡等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0015",
+        description="記述西晉、東晉及十六國相關史事的紀傳體史書。",
+        topics=("classics", "history"), tags=("兩晉史", "十六國", "紀傳體"),
+    ),
+    Book(
+        id="songshu", repo="KR2a0016", title="宋書", dynasty="南朝梁", author="沈約",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0016",
+        description="記述南朝劉宋一代歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("劉宋史", "南北朝", "沈約"),
+    ),
+    Book(
+        id="nanqishu", repo="KR2a0017", title="南齊書", dynasty="南朝梁", author="蕭子顯",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0017",
+        description="記述南朝蕭齊一代歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("南齊史", "南北朝", "蕭子顯"),
+    ),
+    Book(
+        id="liangshu", repo="KR2a0018", title="梁書", dynasty="唐", author="姚思廉",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0018",
+        description="記述南朝蕭梁一代歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("蕭梁史", "南北朝", "姚思廉"),
+    ),
+    Book(
+        id="chenshu", repo="KR2a0019", title="陳書", dynasty="唐", author="姚思廉",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0019",
+        description="記述南朝陳氏一代歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("南陳史", "南北朝", "姚思廉"),
+    ),
+    Book(
+        id="weishu", repo="KR2a0020", title="魏書", dynasty="北齊", author="魏收",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0020",
+        description="記述北魏及東魏歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("北魏史", "東魏史", "魏收"),
+    ),
+    Book(
+        id="beiqishu", repo="KR2a0021", title="北齊書", dynasty="唐", author="李百藥",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0021",
+        description="記述北齊一代歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("北齊史", "南北朝", "李百藥"),
+    ),
+    Book(
+        id="zhoushu", repo="KR2a0022", title="周書", dynasty="唐", author="令狐德棻等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0022",
+        description="記述西魏、北周歷史的紀傳體斷代史。",
+        topics=("classics", "history"), tags=("北周史", "西魏史", "紀傳體"),
+    ),
+    Book(
+        id="suishu", repo="KR2a0023", title="隋書", dynasty="唐", author="魏徵等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0023",
+        description="記述隋朝歷史並匯存五代史志的紀傳體史書。",
+        topics=("classics", "history"), tags=("隋代史", "五代史志", "魏徵"),
+    ),
+    Book(
+        id="nanshi", repo="KR2a0024", title="南史", dynasty="唐", author="李延壽",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0024",
+        description="貫通宋、齊、梁、陳四代史事的紀傳體通史。",
+        topics=("classics", "history"), tags=("南朝史", "李延壽", "紀傳體"),
+    ),
+    Book(
+        id="beishi", repo="KR2a0025", title="北史", dynasty="唐", author="李延壽",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0025",
+        description="貫通北魏至隋代北方諸朝史事的紀傳體通史。",
+        topics=("classics", "history"), tags=("北朝史", "李延壽", "紀傳體"),
+    ),
+    Book(
+        id="jiutangshu", repo="KR2a0026", title="舊唐書", dynasty="後晉", author="劉昫等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0026",
+        description="五代後晉官修的唐代紀傳體史書。",
+        topics=("classics", "history"), tags=("唐代史", "劉昫", "紀傳體"),
+    ),
+    Book(
+        id="xintangshu", repo="KR2a0027", title="新唐書", dynasty="北宋", author="歐陽修、宋祁等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0027",
+        description="北宋重修的唐代紀傳體史書，含本紀、志、表與列傳。",
+        topics=("classics", "history"), tags=("唐代史", "歐陽修", "宋祁"),
+    ),
+    Book(
+        id="jiuwudaishi", repo="KR2a0029", title="舊五代史", dynasty="北宋", author="薛居正等",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0029",
+        description="記述梁、唐、晉、漢、周五代歷史的紀傳體史書。",
+        topics=("classics", "history"), tags=("五代史", "薛居正", "紀傳體"),
+    ),
+    Book(
+        id="xinwudaishi", repo="KR2a0030", title="新五代史", dynasty="北宋", author="歐陽修",
+        category="shi", subcategory="zhengshi", source="https://github.com/kanripo/KR2a0030",
+        description="歐陽修私修的五代紀傳體史書，又稱《五代史記》。",
+        topics=("classics", "history"), tags=("五代史記", "歐陽修", "五代史"),
+    ),
+    Book(
+        id="kongzijiayu", repo="KR3a0001", title="孔子家語", dynasty="三國魏", author="王肅注",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0001",
+        description="彙錄孔子及其弟子言行、禮制與政治論說的儒家文獻。",
+        topics=("classics", "thought"), tags=("孔子", "儒家", "王肅"),
+    ),
+    Book(
+        id="kongcongzi", repo="KR3a0003", title="孔叢子", dynasty="秦漢", author="孔鮒（舊題）",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0003",
+        description="舊題孔鮒所編，記述孔氏先世言行與儒家議論的文獻。",
+        topics=("classics", "thought"), tags=("孔氏", "儒家", "舊題文獻"),
+    ),
+    Book(
+        id="xinyu", repo="KR3a0004", title="新語", dynasty="西漢", author="陸賈",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0004",
+        description="陸賈論述治國、修身與儒家政治理想的著作。",
+        topics=("classics", "thought"), tags=("陸賈", "儒家", "西漢"),
+    ),
+    Book(
+        id="xinshu", repo="KR3a0005", title="新書", dynasty="西漢", author="賈誼",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0005",
+        description="匯存賈誼政論、禮制思想與時事奏議的著作。",
+        topics=("classics", "thought", "history"), tags=("賈誼", "政論", "西漢"),
+    ),
+    Book(
+        id="yantielun", repo="KR3a0006", title="鹽鐵論", dynasty="西漢", author="桓寬",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0006",
+        description="根據鹽鐵會議記錄整理的漢代政治經濟論辯文獻。",
+        topics=("classics", "thought", "history"), tags=("鹽鐵會議", "經濟史", "桓寬"),
+    ),
+    Book(
+        id="shuoyuan", repo="KR3a0007", title="說苑", dynasty="西漢", author="劉向",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0007",
+        description="分類採錄先秦至漢代故事與言論，以闡明儒家義理。",
+        topics=("classics", "thought", "literature"), tags=("劉向", "儒家", "逸事"),
+    ),
+    Book(
+        id="xinxu", repo="KR3a0008", title="新序", dynasty="西漢", author="劉向",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0008",
+        description="採錄歷史言行與政治故事，藉古事闡明治道與勸誡。",
+        topics=("classics", "thought", "history"), tags=("劉向", "政論", "歷史故事"),
+    ),
+    Book(
+        id="yangzifayan", repo="KR3a0009", title="揚子法言", dynasty="西漢", author="揚雄",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0009",
+        description="以問答形式論述儒家倫理、學問與政治的著作。",
+        topics=("classics", "thought"), tags=("揚雄", "法言", "儒家"),
+    ),
+    Book(
+        id="qianfulun", repo="KR3a0010", title="潛夫論", dynasty="東漢", author="王符",
+        category="zi", subcategory="rujia", source="https://github.com/kanripo/KR3a0010",
+        description="評議東漢政治、社會風俗與人才問題的思想論著。",
+        topics=("classics", "thought", "history"), tags=("王符", "東漢", "政論"),
+    ),
+    Book(
+        id="liutao", repo="KR3b0002", title="六韜", dynasty="先秦至漢", author="呂尚（舊題）",
+        category="zi", subcategory="bingjia", source="https://github.com/kanripo/KR3b0002",
+        description="舊題呂尚所作，以文、武、龍、虎、豹、犬六韜論兵政。",
+        topics=("classics", "thought"), tags=("兵法", "呂尚", "六韜"),
+    ),
+    Book(
+        id="wuzi", repo="KR3b0004", title="吳子", dynasty="戰國", author="吳起",
+        category="zi", subcategory="bingjia", source="https://github.com/kanripo/KR3b0004",
+        description="記述吳起論治軍、將略與國家治理的兵學著作。",
+        topics=("classics", "thought"), tags=("吳起", "兵法", "戰國"),
+    ),
+    Book(
+        id="simafa", repo="KR3b0005", title="司馬法", dynasty="戰國", author="司馬穰苴（舊題）",
+        category="zi", subcategory="bingjia", source="https://github.com/kanripo/KR3b0005",
+        description="保存古代軍禮、軍制與用兵原則的兵學文獻。",
+        topics=("classics", "thought", "history"), tags=("司馬穰苴", "軍禮", "兵法"),
+    ),
+    Book(
+        id="weiliaozi", repo="KR3b0006", title="尉繚子", dynasty="戰國", author="尉繚",
+        category="zi", subcategory="bingjia", source="https://github.com/kanripo/KR3b0006",
+        description="論述軍政、軍制、作戰與治軍原則的戰國兵書。",
+        topics=("classics", "thought"), tags=("尉繚", "兵法", "軍制"),
+    ),
+    Book(
+        id="sanlue", repo="KR3b0007", title="黃石公三略", dynasty="秦漢", author="黃石公（舊題）",
+        category="zi", subcategory="bingjia", source="https://github.com/kanripo/KR3b0007",
+        description="舊題黃石公所作，分上、中、下三略論兵謀與治國。",
+        topics=("classics", "thought"), tags=("三略", "黃石公", "兵法"),
+    ),
+    Book(
+        id="guanzi", repo="KR3c0001", title="管子", dynasty="先秦至漢", author="管仲（舊題）",
+        category="zi", subcategory="fajia", source="https://github.com/kanripo/KR3c0001",
+        description="匯集政治、經濟、軍事與哲學論說的古代子書。",
+        topics=("classics", "thought", "history"), tags=("管仲", "法家", "治國"),
+    ),
+    Book(
+        id="dengzi", repo="KR3c0003", title="鄧子", dynasty="春秋", author="鄧析（舊題）",
+        category="zi", subcategory="mingjia", source="https://github.com/kanripo/KR3c0003",
+        description="舊題鄧析所作，保存名辯與治術相關論說的子書。",
+        topics=("classics", "thought"), tags=("鄧析", "名家", "名辯"),
+    ),
+    Book(
+        id="shangzi", repo="KR3c0004", title="商子", dynasty="戰國", author="商鞅及其後學",
+        category="zi", subcategory="fajia", source="https://github.com/kanripo/KR3c0004",
+        description="論述耕戰、法令、賞罰與國家治理的法家著作。",
+        topics=("classics", "thought", "history"), tags=("商鞅", "法家", "變法"),
+    ),
+    Book(
+        id="nanjing", repo="KR3e0003", title="黃帝八十一難經", dynasty="先秦至漢", author="秦越人（舊題）",
+        category="zi", subcategory="yijia", source="https://github.com/kanripo/KR3e0003",
+        description="以八十一難問答闡發醫理的經典；底本含王翰林集注。",
+        topics=("classics", "thought"), tags=("難經", "醫學", "集注"),
+    ),
+    Book(
+        id="zhenjiujiayijing", repo="KR3e0005", title="鍼灸甲乙經", dynasty="西晉", author="皇甫謐",
+        category="zi", subcategory="yijia", source="https://github.com/kanripo/KR3e0005",
+        description="系統整理經絡、腧穴與鍼灸診療理論的醫學著作。",
+        topics=("classics", "thought"), tags=("鍼灸", "皇甫謐", "經絡"),
+    ),
+    Book(
+        id="jinguiyaolue", repo="KR3e0007", title="金匱要略方論", dynasty="東漢", author="張仲景",
+        category="zi", subcategory="yijia", source="https://github.com/kanripo/KR3e0007",
+        description="論述雜病辨證、治法與方劑的中醫經典。",
+        topics=("classics", "thought"), tags=("金匱要略", "張仲景", "方劑"),
+    ),
+    Book(
+        id="zhoubisuanjing", repo="KR3f0001", title="周髀算經", dynasty="漢", author="佚名",
+        category="zi", subcategory="tianwen", source="https://github.com/kanripo/KR3f0001",
+        description="以勾股、測望與蓋天說論述古代數學和天文的典籍。",
+        topics=("classics", "thought"), tags=("算學", "天文", "勾股"),
+    ),
+    Book(
+        id="xinyixiangfayao", repo="KR3f0002", title="新儀象法要", dynasty="北宋", author="蘇頌",
+        category="zi", subcategory="tianwen", source="https://github.com/kanripo/KR3f0002",
+        description="記述水運儀象臺構造、機械裝置與天文觀測的著作。",
+        topics=("classics", "history"), tags=("蘇頌", "天文儀器", "科技史"),
+    ),
+    Book(
+        id="yuzi", repo="KR3j0001", title="鬻子", dynasty="西周", author="鬻熊（舊題）",
+        category="zi", subcategory="zajia", source="https://github.com/kanripo/KR3j0001",
+        description="舊題鬻熊所作，保存古代政治與思想言論的子書。",
+        topics=("classics", "thought"), tags=("鬻熊", "子書", "舊題文獻"),
+    ),
+    Book(
+        id="zihuazi", repo="KR3j0003", title="子華子", dynasty="春秋", author="程本（舊題）",
+        category="zi", subcategory="zajia", source="https://github.com/kanripo/KR3j0003",
+        description="舊題程本所作、後世有所依托的古代思想論著。",
+        topics=("classics", "thought"), tags=("子華子", "程本", "依托文獻"),
+    ),
+    Book(
+        id="yinwenzi", repo="KR3j0004", title="尹文子", dynasty="戰國", author="尹文",
+        category="zi", subcategory="mingjia", source="https://github.com/kanripo/KR3j0004",
+        description="論述名實、形名與治國之道的戰國名家文獻。",
+        topics=("classics", "thought"), tags=("尹文", "名家", "名實"),
+    ),
+    Book(
+        id="shenzi", repo="KR3j0005", title="慎子", dynasty="戰國", author="慎到",
+        category="zi", subcategory="fajia", source="https://github.com/kanripo/KR3j0005",
+        description="保存慎到關於勢位、法治與因循思想的論說。",
+        topics=("classics", "thought"), tags=("慎到", "法家", "勢治"),
+    ),
+    Book(
+        id="heguanzi", repo="KR3j0006", title="鶡冠子", dynasty="戰國", author="鶡冠子（舊題）",
+        category="zi", subcategory="daojia", source="https://github.com/kanripo/KR3j0006",
+        description="兼論天道、政治與兵事，具有道家思想色彩的子書。",
+        topics=("classics", "thought"), tags=("鶡冠子", "道家", "天道"),
+    ),
+    Book(
+        id="gongsunlongzi", repo="KR3j0007", title="公孫龍子", dynasty="戰國", author="公孫龍",
+        category="zi", subcategory="mingjia", source="https://github.com/kanripo/KR3j0007",
+        description="以白馬、堅白等論題著稱的戰國名家論辯著作。",
+        topics=("classics", "thought"), tags=("公孫龍", "名家", "白馬非馬"),
+    ),
+    Book(
+        id="guiguzi", repo="KR3j0008", title="鬼谷子", dynasty="戰國", author="鬼谷子（舊題）",
+        category="zi", subcategory="zonghengjia", source="https://github.com/kanripo/KR3j0008",
+        description="論述捭闔、反應、揣情與謀略的縱橫家文獻。",
+        topics=("classics", "thought"), tags=("鬼谷子", "縱橫家", "謀略"),
+    ),
+    Book(
+        id="shipin", repo="KR4i0003", title="詩品", dynasty="南朝梁", author="鍾嶸",
+        category="ji", subcategory="shiwenping", source="https://github.com/kanripo/KR4i0003",
+        description="品評漢魏至齊梁五言詩人及其詩風源流的詩學著作。",
+        topics=("classics", "literature"), tags=("鍾嶸", "五言詩", "詩學"),
+    ),
+    Book(
+        id="wenzhangyuanqi", repo="KR4i0004", title="文章緣起", dynasty="南朝梁", author="任昉",
+        category="ji", subcategory="shiwenping", source="https://github.com/kanripo/KR4i0004",
+        description="考察各類文章體裁名稱與起源的文體論著作。",
+        topics=("classics", "literature"), tags=("任昉", "文體論", "文章學"),
+    ),
+    Book(
+        id="benshishi", repo="KR4i0005", title="本事詩", dynasty="唐", author="孟棨",
+        category="ji", subcategory="shiwenping", source="https://github.com/kanripo/KR4i0005",
+        description="記錄唐代詩歌創作本事、詩人軼事與相關故實。",
+        topics=("classics", "literature", "history"), tags=("孟棨", "唐詩", "詩歌本事"),
+    ),
+    Book(
+        id="liuyishihua", repo="KR4i0006", title="六一詩話", dynasty="北宋", author="歐陽修",
+        category="ji", subcategory="shiwenping", source="https://github.com/kanripo/KR4i0006",
+        description="歐陽修隨筆式評詩論藝的著作，開詩話一體之先。",
+        topics=("classics", "literature"), tags=("歐陽修", "詩話", "北宋文學"),
+    ),
 )
 
 
@@ -434,7 +734,7 @@ def line_matches_title(line: str, item: TocItem, *, loose: bool = False, near: b
     code_match = CODE_RE.match(item.title)
     if code_match:
         code = code_match.group(1)
-        return re.search(r"(?<![\d.])" + re.escape(code) + r"(?![\d.])", marker) is not None
+        return re.search(r"(?<![\d.])" + re.escape(code) + r"(?!\d|\.\d)", marker) is not None
     for candidate in title_candidates(item):
         normalized_candidate = normalize_for_match(candidate)
         candidate_without_title_marks = normalized_candidate.replace("《", "").replace("》", "")

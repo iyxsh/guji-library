@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "shuoyuan",
+  "title": "說苑",
+  "dynasty": "西漢",
+  "author": "劉向",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought",
+    "literature"
+  ],
+  "tags": [
+    "劉向",
+    "儒家",
+    "逸事"
+  ],
+  "description": "分類採錄先秦至漢代故事與言論，以闡明儒家義理。",
+  "edition": "Kanripo KR3a0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0007",
+  "sourceRepository": "KR3a0007",
+  "sourceNote": "正文取自 Kanripo KR3a0007（https://github.com/kanripo/KR3a0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 63,
+  "coverGlyph": "說",
+  "frontmatter": "data/books/shuoyuan/frontmatter.json",
+  "searchIndex": "data/books/shuoyuan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/shuoyuan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "説苑 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "説苑 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "説苑 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "説苑 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "説苑 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "説苑 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "説苑 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "説苑 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "説苑 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "説苑 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "説苑 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "説苑 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "説苑 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "説苑 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "説苑 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "説苑 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "説苑 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "説苑 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "説苑 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "説苑 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–21 個）",
+      "file": "data/books/shuoyuan/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "説苑 20",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 21,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

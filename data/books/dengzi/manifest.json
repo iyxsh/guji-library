@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "dengzi",
+  "title": "鄧子",
+  "dynasty": "春秋",
+  "author": "鄧析（舊題）",
+  "category": "zi",
+  "subcategory": "mingjia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "鄧析",
+    "名家",
+    "名辯"
+  ],
+  "description": "舊題鄧析所作，保存名辯與治術相關論說的子書。",
+  "edition": "Kanripo KR3c0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3c0003",
+  "sourceRepository": "KR3c0003",
+  "sourceNote": "正文取自 Kanripo KR3c0003（https://github.com/kanripo/KR3c0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 73,
+  "coverGlyph": "鄧",
+  "frontmatter": "data/books/dengzi/frontmatter.json",
+  "searchIndex": "data/books/dengzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/dengzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "鄧子 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "鄧子 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "鄧子 鄧子",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

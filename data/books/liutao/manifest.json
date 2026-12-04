@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "liutao",
+  "title": "六韜",
+  "dynasty": "先秦至漢",
+  "author": "呂尚（舊題）",
+  "category": "zi",
+  "subcategory": "bingjia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "兵法",
+    "呂尚",
+    "六韜"
+  ],
+  "description": "舊題呂尚所作，以文、武、龍、虎、豹、犬六韜論兵政。",
+  "edition": "Kanripo KR3b0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3b0002",
+  "sourceRepository": "KR3b0002",
+  "sourceNote": "正文取自 Kanripo KR3b0002（https://github.com/kanripo/KR3b0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 67,
+  "coverGlyph": "六",
+  "frontmatter": "data/books/liutao/frontmatter.json",
+  "searchIndex": "data/books/liutao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/liutao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "六韜 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "六韜 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "六韜 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "六韜 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "六韜 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "六韜 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "六韜 6",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

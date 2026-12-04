@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "guiguzi",
+  "title": "鬼谷子",
+  "dynasty": "戰國",
+  "author": "鬼谷子（舊題）",
+  "category": "zi",
+  "subcategory": "zonghengjia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "鬼谷子",
+    "縱橫家",
+    "謀略"
+  ],
+  "description": "論述捭闔、反應、揣情與謀略的縱橫家文獻。",
+  "edition": "Kanripo KR3j0008 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0008",
+  "sourceRepository": "KR3j0008",
+  "sourceNote": "正文取自 Kanripo KR3j0008（https://github.com/kanripo/KR3j0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 86,
+  "coverGlyph": "鬼",
+  "frontmatter": "data/books/guiguzi/frontmatter.json",
+  "searchIndex": "data/books/guiguzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/guiguzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "鬼谷子 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "鬼谷子 鬼谷子",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

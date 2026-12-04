@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "id": "jinshu",
+  "title": "晉書",
+  "dynasty": "唐",
+  "author": "房玄齡等",
+  "category": "shi",
+  "subcategory": "zhengshi",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "兩晉史",
+    "十六國",
+    "紀傳體"
+  ],
+  "description": "記述西晉、東晉及十六國相關史事的紀傳體史書。",
+  "edition": "Kanripo KR2a0015 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2a0015",
+  "sourceRepository": "KR2a0015",
+  "sourceNote": "正文取自 Kanripo KR2a0015（https://github.com/kanripo/KR2a0015）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 43,
+  "coverGlyph": "晉",
+  "frontmatter": "data/books/jinshu/frontmatter.json",
+  "searchIndex": "data/books/jinshu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/jinshu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "御製讀王祥傳率題",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "御製讀史",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "卷一考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "卷三考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "卷五考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "卷六考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "卷七考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "卷九考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "卷十考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "卷十一考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "卷十二考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "卷十四考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "卷十五考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "卷十六考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "卷十七考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "卷十八考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "卷十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "卷十九考證",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–34 個）",
+      "file": "data/books/jinshu/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00039",
+          "title": "卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "卷二十一考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "卷二十三考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "卷二十四考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "卷二十五考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "卷二十八考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "卷二十九考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "卷三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "卷三十考證",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "卷三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "卷三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "卷三十三",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 59,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

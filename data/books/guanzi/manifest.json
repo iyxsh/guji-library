@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "guanzi",
+  "title": "管子",
+  "dynasty": "先秦至漢",
+  "author": "管仲（舊題）",
+  "category": "zi",
+  "subcategory": "fajia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "管仲",
+    "法家",
+    "治國"
+  ],
+  "description": "匯集政治、經濟、軍事與哲學論說的古代子書。",
+  "edition": "Kanripo KR3c0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3c0001",
+  "sourceRepository": "KR3c0001",
+  "sourceNote": "正文取自 Kanripo KR3c0001（https://github.com/kanripo/KR3c0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 72,
+  "coverGlyph": "管",
+  "frontmatter": "data/books/guanzi/frontmatter.json",
+  "searchIndex": "data/books/guanzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/guanzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "管子 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "管子 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "管子 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "管子 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "管子 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "管子 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "管子 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "管子 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "管子 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "管子 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "管子 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "管子 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "管子 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "管子 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "管子 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "管子 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "管子 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "管子 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "管子 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "管子 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–25 個）",
+      "file": "data/books/guanzi/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "管子 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "管子 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "管子 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "管子 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "管子 24",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 25,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

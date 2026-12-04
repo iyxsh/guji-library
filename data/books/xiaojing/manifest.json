@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "xiaojing",
+  "title": "孝經",
+  "dynasty": "先秦至漢",
+  "author": "佚名",
+  "category": "jing",
+  "subcategory": "xiaojing",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "孝道",
+    "儒家",
+    "倫理"
+  ],
+  "description": "論述孝道、孝行與社會倫理的儒家經典。",
+  "edition": "Kanripo KR1f0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1f0001",
+  "sourceRepository": "KR1f0001",
+  "sourceNote": "正文取自 Kanripo KR1f0001（https://github.com/kanripo/KR1f0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 41,
+  "coverGlyph": "孝",
+  "frontmatter": "data/books/xiaojing/frontmatter.json",
+  "searchIndex": "data/books/xiaojing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–18 個）",
+      "file": "data/books/xiaojing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "1 〈開宗明義章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "2 〈天子章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "3 〈諸侯章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "4 〈卿大夫章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "5 〈士章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "6 〈庶人章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "7 〈三才章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "8 〈孝治章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "9 〈聖治章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "10 〈紀孝行章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "11 〈五刑章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "12 〈廣要道章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "13 〈廣至德章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "14 〈廣揚名章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "15 〈諫諍章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "16 〈感應章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "17 〈事君章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "18 〈喪親章〉",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 18,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

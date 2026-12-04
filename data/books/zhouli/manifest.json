@@ -1,0 +1,1966 @@
+{
+  "schemaVersion": 1,
+  "id": "zhouli",
+  "title": "周禮",
+  "dynasty": "先秦至漢",
+  "author": "佚名",
+  "category": "jing",
+  "subcategory": "li",
+  "topics": [
+    "classics",
+    "history",
+    "thought"
+  ],
+  "tags": [
+    "周官",
+    "禮制",
+    "官制"
+  ],
+  "description": "以六官體系記述官制、職掌與禮制的儒家經典。",
+  "edition": "Kanripo KR1d0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1d0001",
+  "sourceRepository": "KR1d0001",
+  "sourceNote": "正文取自 Kanripo KR1d0001（https://github.com/kanripo/KR1d0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 42,
+  "coverGlyph": "周",
+  "frontmatter": "data/books/zhouli/frontmatter.json",
+  "searchIndex": "data/books/zhouli/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/zhouli/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "1.0 〈敘官〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "1.1 〈大宰〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "1.2 〈小宰〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "1.3 〈宰夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "1.4 〈宮正〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "1.5 〈宮伯〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "1.6 〈膳夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "1.7 〈庖人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "1.8 〈內饔〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "1.9 〈外饔〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "1.10 〈亨人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "1.11 〈甸師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "1.12 〈獸人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "1.13 〈䱷人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "1.14 〈鱉人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "1.15 〈腊人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "1.16 〈醫師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "1.17 〈食醫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "1.18 〈疾醫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "1.19 〈瘍醫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "1.20 〈獸醫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "1.21 〈酒正〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "1.22 〈酒人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "1.23 〈漿人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "1.24 〈凌人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "1.25 〈籩人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "1.26 〈醢人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "1.27 〈醯人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "1.28 〈鹽人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "1.29 〈幂人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "1.30 〈宮人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "1.31 〈掌舍〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "1.32 〈幕人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "1.33 〈掌次〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "1.34 〈大府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "1.35 〈玉府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "1.36 〈內府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "1.37 〈外府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "1.38 〈玉府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "1.39 〈司書〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "1.40 〈職內〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "1.41 〈職歲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "1.42 〈職幣〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "1.43 〈司裘〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "1.44 〈掌皮〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "1.45 〈內宰〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "1.46 〈內小臣〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "1.47 〈𨵽人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "1.48 〈寺人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "1.49 〈內豎〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "1.50 〈九嬪〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "1.51 〈世婦〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "1.52 〈女御〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "1.53 〈女祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "1.54 〈女史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "1.55 〈典婦功〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "1.56 〈典絲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "1.57 〈典枲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "1.58 〈內司服〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "1.59 〈縫人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00061",
+          "title": "1.60 〈染人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "1.61 〈追師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "1.62 〈屨人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "1.63 〈夏采〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "2.0 〈敘官〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "2.1 〈大司徒〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "2.2 〈小司徒〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "2.3 〈鄉師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "2.4 〈鄉大夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "2.5 〈州長〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "2.6 〈黨正〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "2.7 〈族師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "2.8 〈閭胥〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00074",
+          "title": "2.9 〈比長〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00075",
+          "title": "2.10 〈封人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00076",
+          "title": "2.11 〈鼓人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00077",
+          "title": "2.12 〈舞師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00078",
+          "title": "2.13 〈牧人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00079",
+          "title": "2.14 〈牛人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00080",
+          "title": "2.15 〈充人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00081",
+          "title": "2.16 〈載師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00082",
+          "title": "2.17 〈閭師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00083",
+          "title": "2.18 〈縣師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00084",
+          "title": "2.19 〈遺人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00085",
+          "title": "2.20 〈均人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00086",
+          "title": "2.21 〈師氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00087",
+          "title": "2.22 〈保氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00088",
+          "title": "2.23 〈司諫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00089",
+          "title": "2.24 〈司救〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00090",
+          "title": "2.25 〈調人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00091",
+          "title": "2.26 〈媒氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00092",
+          "title": "2.27 〈司市〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00093",
+          "title": "2.28 〈質人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00094",
+          "title": "2.29 〈廛人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00095",
+          "title": "2.30 〈胥師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00096",
+          "title": "2.31 〈賈師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00097",
+          "title": "2.32 〈司虣〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00098",
+          "title": "2.33 〈司稽〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00099",
+          "title": "2.34 〈胥〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00100",
+          "title": "2.35 〈肆長〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00101",
+          "title": "2.36 〈泉府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00102",
+          "title": "2.37 〈司門〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00103",
+          "title": "2.38 〈司關〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00104",
+          "title": "2.39 〈掌節〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00105",
+          "title": "2.40 〈遂人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00106",
+          "title": "2.41 〈遂師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00107",
+          "title": "2.42 〈遂大夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00108",
+          "title": "2.43 〈縣正〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00109",
+          "title": "2.44 〈鄙師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00110",
+          "title": "2.45 〈酇長〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00111",
+          "title": "2.46 〈里宰〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00112",
+          "title": "2.47 〈鄰長〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00113",
+          "title": "2.48 〈旅師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00114",
+          "title": "2.49 〈稍人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00115",
+          "title": "2.50 〈委人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00116",
+          "title": "2.51 〈土均〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00117",
+          "title": "2.52 〈草人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00118",
+          "title": "2.53 〈稻人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00119",
+          "title": "2.54 〈土訓〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00120",
+          "title": "2.55 〈誦訓〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00121",
+          "title": "2.56 〈山虞〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00122",
+          "title": "2.57 〈林衡〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00123",
+          "title": "2.58 〈川衡〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00124",
+          "title": "2.59 〈澤虞〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00125",
+          "title": "2.60 〈迹人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00126",
+          "title": "2.61 〈卝人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00127",
+          "title": "2.62 〈角人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00128",
+          "title": "2.63 〈羽人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00129",
+          "title": "2.64 〈掌葛〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00130",
+          "title": "2.65 〈掌染草〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00131",
+          "title": "2.66 〈掌炭〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00132",
+          "title": "2.67 〈掌荼〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00133",
+          "title": "2.68 〈掌蜃〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00134",
+          "title": "2.69 〈囿人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00135",
+          "title": "2.70 〈場人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00136",
+          "title": "2.71 〈廩人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00137",
+          "title": "2.72 〈舍人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00138",
+          "title": "2.73 〈倉人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00139",
+          "title": "2.74 〈司祿〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00140",
+          "title": "2.75 〈司稼〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00141",
+          "title": "2.76 〈舂人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00142",
+          "title": "2.77 〈饎人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00143",
+          "title": "2.78 〈（槀）〔稾〕人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00144",
+          "title": "3.0 〈敘官〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00145",
+          "title": "3.1 〈大宗伯〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00146",
+          "title": "3.2 〈小宗伯〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00147",
+          "title": "3.3 〈肆師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00148",
+          "title": "3.4 〈鬱人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00149",
+          "title": "3.5 〈鬯人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00150",
+          "title": "3.6 〈雞人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00151",
+          "title": "3.7 〈司尊彝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00152",
+          "title": "3.8 〈司几筵〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00153",
+          "title": "3.9 〈天府〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00154",
+          "title": "3.10 〈典瑞〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00155",
+          "title": "3.11 〈典命〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00156",
+          "title": "3.12 〈司服〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00157",
+          "title": "3.13 〈典祀〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00158",
+          "title": "3.14 〈守祧〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00159",
+          "title": "3.15 〈世婦〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00160",
+          "title": "3.16 〈內宗〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00161",
+          "title": "3.17 〈外宗〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00162",
+          "title": "3.18 〈冢人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00163",
+          "title": "3.19 〈墓大夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00164",
+          "title": "3.20 〈職喪〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00165",
+          "title": "3.21 〈大司樂〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00166",
+          "title": "3.22 〈樂師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00167",
+          "title": "3.23 〈大胥〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00168",
+          "title": "3.24 〈小胥〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00169",
+          "title": "3.25 〈大師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00170",
+          "title": "3.26 〈小師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00171",
+          "title": "3.27 〈瞽矇〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00172",
+          "title": "3.28 〈眡瞭〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00173",
+          "title": "3.29 〈典同〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00174",
+          "title": "3.30 〈磬師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00175",
+          "title": "3.31 〈鍾師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00176",
+          "title": "3.32 〈笙師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00177",
+          "title": "3.33 〈鎛師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00178",
+          "title": "3.34 〈（𩎟）〔韎〕師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00179",
+          "title": "3.35 〈旄人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00180",
+          "title": "3.36 〈籥師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00181",
+          "title": "3.37 〈籥章〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00182",
+          "title": "3.38 〈鞮鞻氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00183",
+          "title": "3.39 〈典庸器〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00184",
+          "title": "3.40 〈司干〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00185",
+          "title": "3.41 〈大卜〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00186",
+          "title": "3.42 〈卜師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00187",
+          "title": "3.43 〈龜人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00188",
+          "title": "3.44 〈菙氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00189",
+          "title": "3.45 〈占人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00190",
+          "title": "3.46 〈簭人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00191",
+          "title": "3.47 〈占夢〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00192",
+          "title": "3.48 〈眡祲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00193",
+          "title": "3.49 〈大祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00194",
+          "title": "3.50 〈小祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00195",
+          "title": "3.51 〈喪祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00196",
+          "title": "3.52 〈甸祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00197",
+          "title": "3.53 〈詛祝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00198",
+          "title": "3.54 〈司巫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00199",
+          "title": "3.55 〈男巫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00200",
+          "title": "3.56 〈女巫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00201",
+          "title": "3.57 〈大史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00202",
+          "title": "3.58 〈小史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00203",
+          "title": "3.59 〈馮相氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00204",
+          "title": "3.60 〈保章氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00205",
+          "title": "3.61 〈內史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00206",
+          "title": "3.62 〈外史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00207",
+          "title": "3.63 〈御史〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00208",
+          "title": "3.64 〈巾車〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00209",
+          "title": "3.65 〈典路〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00210",
+          "title": "3.66 〈車僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00211",
+          "title": "3.67 〈司常〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00212",
+          "title": "3.68 〈都宗人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00213",
+          "title": "3.69 〈家宗人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00214",
+          "title": "3.70 〈神士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00215",
+          "title": "4.0 〈敘官〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00216",
+          "title": "4.1 〈大司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00217",
+          "title": "4.2 〈小司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00218",
+          "title": "4.3 〈軍司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00219",
+          "title": "4.4 〈輿司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00220",
+          "title": "4.5 〈行司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00221",
+          "title": "4.6 〈司勳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00222",
+          "title": "4.7 〈馬質〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00223",
+          "title": "4.8 〈量人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00224",
+          "title": "4.9 〈小子〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00225",
+          "title": "4.10 〈羊人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00226",
+          "title": "4.11 〈司爟〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00227",
+          "title": "4.12 〈掌固〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00228",
+          "title": "4.13 〈司險〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00229",
+          "title": "4.14 〈掌疆〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00230",
+          "title": "4.15 〈候人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00231",
+          "title": "4.16 〈環人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00232",
+          "title": "4.17 〈挈壺氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00233",
+          "title": "4.18 〈射人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00234",
+          "title": "4.19 〈服不氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00235",
+          "title": "4.20 〈射鳥氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00236",
+          "title": "4.21 〈羅氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00237",
+          "title": "4.22 〈掌畜〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00238",
+          "title": "4.23 〈司士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00239",
+          "title": "4.24 〈諸子〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00240",
+          "title": "4.25 〈司右〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00241",
+          "title": "4.26 〈虎賁氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00242",
+          "title": "4.27 〈旅賁氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00243",
+          "title": "4.28 〈節服氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00244",
+          "title": "4.29 〈方相氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00245",
+          "title": "4.30 〈大僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00246",
+          "title": "4.31 〈小臣〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00247",
+          "title": "4.32 〈祭僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00248",
+          "title": "4.33 〈御僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00249",
+          "title": "4.34 〈隸僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00250",
+          "title": "4.35 〈弁師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00251",
+          "title": "4.36 〈司甲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00252",
+          "title": "4.37 〈司兵〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00253",
+          "title": "4.38 〈司戈盾〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00254",
+          "title": "4.39 〈司弓矢〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00255",
+          "title": "4.40 〈繕人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00256",
+          "title": "4.41 〈槀人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00257",
+          "title": "4.42 〈戎右〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00258",
+          "title": "4.43 〈齊右〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00259",
+          "title": "4.44 〈道右〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00260",
+          "title": "4.45 〈大馭〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00261",
+          "title": "4.46 〈戎僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00262",
+          "title": "4.47 〈齊僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00263",
+          "title": "4.48 〈道僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00264",
+          "title": "4.49 〈田僕〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00265",
+          "title": "4.50 〈馭夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00266",
+          "title": "4.51 〈校人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00267",
+          "title": "4.52 〈趣馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00268",
+          "title": "4.53 〈巫馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00269",
+          "title": "4.54 〈牧師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00270",
+          "title": "4.55 〈廋人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00271",
+          "title": "4.56 〈圉師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00272",
+          "title": "4.57 〈圉人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00273",
+          "title": "4.58 〈職方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00274",
+          "title": "4.59 〈土方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00275",
+          "title": "4.60 〈懷方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00276",
+          "title": "4.61 〈合方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00277",
+          "title": "4.62 〈訓方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00278",
+          "title": "4.63 〈形方氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00279",
+          "title": "4.64 〈山師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00280",
+          "title": "4.65 〈川師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00281",
+          "title": "4.66 〈邍師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00282",
+          "title": "4.67 〈匡人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00283",
+          "title": "4.68 〈撢人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00284",
+          "title": "4.69 〈都司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00285",
+          "title": "4.70 〈家司馬〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00286",
+          "title": "5.0 〈敘官〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00287",
+          "title": "5.1 〈大司寇〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00288",
+          "title": "5.2 〈小司寇〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00289",
+          "title": "5.3 〈士師〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00290",
+          "title": "5.4 〈鄉士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00291",
+          "title": "5.5 〈遂士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00292",
+          "title": "5.6 〈縣士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00293",
+          "title": "5.7 〈方士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00294",
+          "title": "5.8 〈訝士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00295",
+          "title": "5.9 〈朝士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00296",
+          "title": "5.10 〈司民〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00297",
+          "title": "5.11 〈司刑〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00298",
+          "title": "5.12 〈司刺〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00299",
+          "title": "5.13 〈司約〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00300",
+          "title": "5.14 〈司盟〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00301",
+          "title": "5.15 〈職金〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00302",
+          "title": "5.16 〈司厲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00303",
+          "title": "5.17 〈犬人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00304",
+          "title": "5.18 〈司圜〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00305",
+          "title": "5.19 〈掌囚〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00306",
+          "title": "5.20 〈掌戮〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00307",
+          "title": "5.21 〈司隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00308",
+          "title": "5.22 〈罪隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00309",
+          "title": "5.23 〈蠻隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00310",
+          "title": "5.24 〈閩隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00311",
+          "title": "5.25 〈夷隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00312",
+          "title": "5.26 〈貉隸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00313",
+          "title": "5.27 〈布憲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00314",
+          "title": "5.28 〈禁殺戮〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00315",
+          "title": "5.29 〈禁暴氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00316",
+          "title": "5.30 〈野廬氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00317",
+          "title": "5.31 〈蜡氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00318",
+          "title": "5.32 〈雍氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00319",
+          "title": "5.33 〈萍氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00320",
+          "title": "5.34 〈司寤氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00321",
+          "title": "5.35 〈司烜氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00322",
+          "title": "5.36 〈條狼氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00323",
+          "title": "5.37 〈脩閭氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00324",
+          "title": "5.38 〈冥氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00325",
+          "title": "5.39 〈庶氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00326",
+          "title": "5.40 〈穴氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00327",
+          "title": "5.41 〈翨氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00328",
+          "title": "5.42 〈柞氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00329",
+          "title": "5.43 〈薙氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00330",
+          "title": "5.44 〈硩蔟氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00331",
+          "title": "5.45 〈翦氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00332",
+          "title": "5.46 〈赤犮氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00333",
+          "title": "5.47 〈蟈氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00334",
+          "title": "5.48 〈壺涿氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00335",
+          "title": "5.49 〈庭氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00336",
+          "title": "5.50 〈銜枚氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00337",
+          "title": "5.51 〈伊耆氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00338",
+          "title": "5.52 〈大行人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00339",
+          "title": "5.53 〈小行人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00340",
+          "title": "5.54 〈司儀〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00341",
+          "title": "5.55 〈行夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00342",
+          "title": "5.56 〈環人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00343",
+          "title": "5.57 〈象胥〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00344",
+          "title": "5.58 〈掌客〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00345",
+          "title": "5.59 〈掌訝〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00346",
+          "title": "5.60 〈掌交〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00347",
+          "title": "5.61 〈掌察〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00348",
+          "title": "5.62 〈掌貨賄〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00349",
+          "title": "5.63 〈朝大夫〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00350",
+          "title": "5.64 〈都則〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00351",
+          "title": "5.65 〈都士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00352",
+          "title": "5.66 〈家士〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00353",
+          "title": "6.0 〈總敘〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00354",
+          "title": "6.1 〈輪人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00355",
+          "title": "6.2 〈輿人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00356",
+          "title": "6.3 〈輈人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00357",
+          "title": "6.4 〈築氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00358",
+          "title": "6.5 〈冶氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00359",
+          "title": "6.6 〈桃氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00360",
+          "title": "6.7 〈鳧氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00361",
+          "title": "6.8 〈㮚氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00362",
+          "title": "6.9 〈段氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00363",
+          "title": "6.10 〈函人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00364",
+          "title": "6.11 〈鮑人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00365",
+          "title": "6.12 〈韗人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00366",
+          "title": "6.13 〈韋氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00367",
+          "title": "6.14 〈裘氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00368",
+          "title": "6.15 〈畫繢〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00369",
+          "title": "6.16 〈鍾氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00370",
+          "title": "6.17 〈筐人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00371",
+          "title": "6.18 〈㡆氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00372",
+          "title": "6.19 〈玉人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00373",
+          "title": "6.20 〈楖人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00374",
+          "title": "6.21 〈雕人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00375",
+          "title": "6.22 〈磬氏〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00376",
+          "title": "6.23 〈矢人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00377",
+          "title": "6.24 〈陶人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00378",
+          "title": "6.25 〈瓬人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00379",
+          "title": "6.26 〈梓人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00380",
+          "title": "6.27 〈廬人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00381",
+          "title": "6.28 〈匠人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00382",
+          "title": "6.29 〈車人〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00383",
+          "title": "6.30 〈弓人〉",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 383,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

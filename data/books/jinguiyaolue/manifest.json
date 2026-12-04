@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "jinguiyaolue",
+  "title": "金匱要略方論",
+  "dynasty": "東漢",
+  "author": "張仲景",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "金匱要略",
+    "張仲景",
+    "方劑"
+  ],
+  "description": "論述雜病辨證、治法與方劑的中醫經典。",
+  "edition": "Kanripo KR3e0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0007",
+  "sourceRepository": "KR3e0007",
+  "sourceNote": "正文取自 Kanripo KR3e0007（https://github.com/kanripo/KR3e0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 77,
+  "coverGlyph": "金",
+  "frontmatter": "data/books/jinguiyaolue/frontmatter.json",
+  "searchIndex": "data/books/jinguiyaolue/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/jinguiyaolue/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "新編金匱要畧方論 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "新編金匱要畧方論 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "新編金匱要畧方論 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "新編金匱要畧方論 3",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

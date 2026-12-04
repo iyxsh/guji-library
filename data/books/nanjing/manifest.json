@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "nanjing",
+  "title": "黃帝八十一難經",
+  "dynasty": "先秦至漢",
+  "author": "秦越人（舊題）",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "難經",
+    "醫學",
+    "集注"
+  ],
+  "description": "以八十一難問答闡發醫理的經典；底本含王翰林集注。",
+  "edition": "Kanripo KR3e0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0003",
+  "sourceRepository": "KR3e0003",
+  "sourceNote": "正文取自 Kanripo KR3e0003（https://github.com/kanripo/KR3e0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 75,
+  "coverGlyph": "黃",
+  "frontmatter": "data/books/nanjing/frontmatter.json",
+  "searchIndex": "data/books/nanjing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/nanjing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "王翰林集註黃帝八十一難經五卷 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "王翰林集註黃帝八十一難經五卷 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "王翰林集註黃帝八十一難經五卷 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "王翰林集註黃帝八十一難經五卷 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "王翰林集註黃帝八十一難經五卷 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "王翰林集註黃帝八十一難經五卷 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "王翰林集註黃帝八十一難經五卷 6",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "sanlue",
+  "title": "黃石公三略",
+  "dynasty": "秦漢",
+  "author": "黃石公（舊題）",
+  "category": "zi",
+  "subcategory": "bingjia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "三略",
+    "黃石公",
+    "兵法"
+  ],
+  "description": "舊題黃石公所作，分上、中、下三略論兵謀與治國。",
+  "edition": "Kanripo KR3b0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3b0007",
+  "sourceRepository": "KR3b0007",
+  "sourceNote": "正文取自 Kanripo KR3b0007（https://github.com/kanripo/KR3b0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 71,
+  "coverGlyph": "黃",
+  "frontmatter": "data/books/sanlue/frontmatter.json",
+  "searchIndex": "data/books/sanlue/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/sanlue/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "黃石公三略 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "黃石公三略 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "黃石公三略 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "黃石公三略 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
