@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "huajianji",
+  "title": "花間集",
+  "dynasty": "後蜀",
+  "author": "趙崇祚 編",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "詞集",
+    "五代"
+  ],
+  "description": "現存较早的文人詞總集，依原數據卷次收錄詞作及注釋。",
+  "longDescription": "現存较早的文人詞總集，依原數據卷次收錄詞作及注釋。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E4%BA%94%E4%BB%A3%E8%AF%97%E8%AF%8D",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 121,
+  "coverGlyph": "花",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/huajianji/frontmatter.json",
+  "searchIndex": "data/books/huajianji/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "序",
+      "file": "data/books/huajianji/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–1",
+          "entryCount": 1
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "卷 1",
+      "file": "data/books/huajianji/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "卷 2",
+      "file": "data/books/huajianji/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "卷 3",
+      "file": "data/books/huajianji/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-005",
+      "title": "卷 4",
+      "file": "data/books/huajianji/volumes/vol-005.json",
+      "sections": [
+        {
+          "id": "sec-005-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-006",
+      "title": "卷 5",
+      "file": "data/books/huajianji/volumes/vol-006.json",
+      "sections": [
+        {
+          "id": "sec-006-001",
+          "title": "作品 1–48",
+          "entryCount": 48
+        }
+      ]
+    },
+    {
+      "id": "vol-007",
+      "title": "卷 6",
+      "file": "data/books/huajianji/volumes/vol-007.json",
+      "sections": [
+        {
+          "id": "sec-007-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-008",
+      "title": "卷 7",
+      "file": "data/books/huajianji/volumes/vol-008.json",
+      "sections": [
+        {
+          "id": "sec-008-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-009",
+      "title": "卷 8",
+      "file": "data/books/huajianji/volumes/vol-009.json",
+      "sections": [
+        {
+          "id": "sec-009-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    },
+    {
+      "id": "vol-010",
+      "title": "卷 9",
+      "file": "data/books/huajianji/volumes/vol-010.json",
+      "sections": [
+        {
+          "id": "sec-010-001",
+          "title": "作品 1–49",
+          "entryCount": 49
+        }
+      ]
+    },
+    {
+      "id": "vol-011",
+      "title": "卷 10",
+      "file": "data/books/huajianji/volumes/vol-011.json",
+      "sections": [
+        {
+          "id": "sec-011-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 11,
+    "sections": 11,
+    "entries": 498,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

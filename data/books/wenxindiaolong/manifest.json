@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "wenxindiaolong",
+  "title": "文心雕龍",
+  "dynasty": "南朝梁",
+  "author": "劉勰",
+  "category": "ji",
+  "subcategory": "shiwenping",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "文學理論",
+    "詩文評",
+    "劉勰"
+  ],
+  "description": "系統討論文章體制、創作方法與批評原則的文學理論著作。",
+  "edition": "Kanripo KR4i0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4i0001",
+  "sourceRepository": "KR4i0001",
+  "sourceNote": "正文取自 Kanripo KR4i0001（https://github.com/kanripo/KR4i0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 35,
+  "coverGlyph": "文",
+  "frontmatter": "data/books/wenxindiaolong/frontmatter.json",
+  "searchIndex": "data/books/wenxindiaolong/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/wenxindiaolong/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "文心雕龍 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "文心雕龍 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "文心雕龍 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "文心雕龍 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "文心雕龍 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "文心雕龍 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "文心雕龍 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "文心雕龍 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "文心雕龍 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "文心雕龍 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "文心雕龍 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 1,
+  "id": "quansongci",
+  "title": "全宋詞",
+  "dynasty": "現代編纂",
+  "author": "唐圭璋 編",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "宋詞",
+    "大型總集"
+  ],
+  "description": "宋代詞作總集。本站按源數據文件順序每千首在線分編，分編不作原書卷次。",
+  "longDescription": "宋代詞作總集。本站按源數據文件順序每千首在線分編，分編不作原書卷次。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%AE%8B%E8%AF%8D",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 124,
+  "coverGlyph": "全",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/quansongci/frontmatter.json",
+  "searchIndex": "data/books/quansongci/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "在線分編 001（作品 1–1000）",
+      "file": "data/books/quansongci/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "在線分編 002（作品 1001–2000）",
+      "file": "data/books/quansongci/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-002-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "在線分編 003（作品 2001–3000）",
+      "file": "data/books/quansongci/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-003-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "在線分編 004（作品 3001–4000）",
+      "file": "data/books/quansongci/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-004-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-005",
+      "title": "在線分編 005（作品 4001–5000）",
+      "file": "data/books/quansongci/volumes/vol-005.json",
+      "sections": [
+        {
+          "id": "sec-005-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-005-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-006",
+      "title": "在線分編 006（作品 5001–6000）",
+      "file": "data/books/quansongci/volumes/vol-006.json",
+      "sections": [
+        {
+          "id": "sec-006-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-006-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-007",
+      "title": "在線分編 007（作品 6001–7000）",
+      "file": "data/books/quansongci/volumes/vol-007.json",
+      "sections": [
+        {
+          "id": "sec-007-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-007-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-008",
+      "title": "在線分編 008（作品 7001–8000）",
+      "file": "data/books/quansongci/volumes/vol-008.json",
+      "sections": [
+        {
+          "id": "sec-008-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-008-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-009",
+      "title": "在線分編 009（作品 8001–9000）",
+      "file": "data/books/quansongci/volumes/vol-009.json",
+      "sections": [
+        {
+          "id": "sec-009-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-009-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-010",
+      "title": "在線分編 010（作品 9001–10000）",
+      "file": "data/books/quansongci/volumes/vol-010.json",
+      "sections": [
+        {
+          "id": "sec-010-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-010-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-011",
+      "title": "在線分編 011（作品 10001–11000）",
+      "file": "data/books/quansongci/volumes/vol-011.json",
+      "sections": [
+        {
+          "id": "sec-011-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-011-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-012",
+      "title": "在線分編 012（作品 11001–12000）",
+      "file": "data/books/quansongci/volumes/vol-012.json",
+      "sections": [
+        {
+          "id": "sec-012-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-012-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-013",
+      "title": "在線分編 013（作品 12001–13000）",
+      "file": "data/books/quansongci/volumes/vol-013.json",
+      "sections": [
+        {
+          "id": "sec-013-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-013-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-014",
+      "title": "在線分編 014（作品 13001–14000）",
+      "file": "data/books/quansongci/volumes/vol-014.json",
+      "sections": [
+        {
+          "id": "sec-014-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-014-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-015",
+      "title": "在線分編 015（作品 14001–15000）",
+      "file": "data/books/quansongci/volumes/vol-015.json",
+      "sections": [
+        {
+          "id": "sec-015-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-015-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-016",
+      "title": "在線分編 016（作品 15001–16000）",
+      "file": "data/books/quansongci/volumes/vol-016.json",
+      "sections": [
+        {
+          "id": "sec-016-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-016-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-017",
+      "title": "在線分編 017（作品 16001–17000）",
+      "file": "data/books/quansongci/volumes/vol-017.json",
+      "sections": [
+        {
+          "id": "sec-017-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-017-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-018",
+      "title": "在線分編 018（作品 17001–18000）",
+      "file": "data/books/quansongci/volumes/vol-018.json",
+      "sections": [
+        {
+          "id": "sec-018-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-018-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-019",
+      "title": "在線分編 019（作品 18001–19000）",
+      "file": "data/books/quansongci/volumes/vol-019.json",
+      "sections": [
+        {
+          "id": "sec-019-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-019-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-020",
+      "title": "在線分編 020（作品 19001–20000）",
+      "file": "data/books/quansongci/volumes/vol-020.json",
+      "sections": [
+        {
+          "id": "sec-020-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-020-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-021",
+      "title": "在線分編 021（作品 20001–21000）",
+      "file": "data/books/quansongci/volumes/vol-021.json",
+      "sections": [
+        {
+          "id": "sec-021-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-021-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        }
+      ]
+    },
+    {
+      "id": "vol-022",
+      "title": "在線分編 022（作品 21001–21050）",
+      "file": "data/books/quansongci/volumes/vol-022.json",
+      "sections": [
+        {
+          "id": "sec-022-001",
+          "title": "作品 1–50",
+          "entryCount": 50
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 22,
+    "sections": 211,
+    "entries": 21050,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

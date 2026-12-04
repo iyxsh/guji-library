@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "suwen",
+  "title": "黃帝內經素問",
+  "dynasty": "先秦至漢",
+  "author": "佚名",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "黃帝內經",
+    "醫學",
+    "素問"
+  ],
+  "description": "闡述醫理、診法、病因與養生思想的醫學經典；底本含歷代校注。",
+  "edition": "Kanripo KR3e0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0001",
+  "sourceRepository": "KR3e0001",
+  "sourceNote": "正文取自 Kanripo KR3e0001（https://github.com/kanripo/KR3e0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 31,
+  "coverGlyph": "黃",
+  "frontmatter": "data/books/suwen/frontmatter.json",
+  "searchIndex": "data/books/suwen/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/suwen/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "重廣補注黄帝内經素問 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "重廣補注黄帝内經素問 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "重廣補注黄帝内經素問 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "重廣補注黄帝内經素問 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "重廣補注黄帝内經素問 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "重廣補注黄帝内經素問 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "重廣補注黄帝内經素問 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "重廣補注黄帝内經素問 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "重廣補注黄帝内經素問 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "重廣補注黄帝内經素問 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "重廣補注黄帝内經素問 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "重廣補注黄帝内經素問 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "重廣補注黄帝内經素問 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "重廣補注黄帝内經素問 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "重廣補注黄帝内經素問 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "重廣補注黄帝内經素問 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "重廣補注黄帝内經素問 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "重廣補注黄帝内經素問 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "重廣補注黄帝内經素問 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "重廣補注黄帝内經素問 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–25 個）",
+      "file": "data/books/suwen/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "重廣補注黄帝内經素問 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "重廣補注黄帝内經素問 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "重廣補注黄帝内經素問 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "重廣補注黄帝内經素問 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "重廣補注黄帝内經素問 24",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 25,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

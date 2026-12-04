@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "jingangjing",
+  "title": "金剛般若波羅蜜經",
+  "dynasty": "後秦",
+  "author": "鳩摩羅什譯",
+  "category": "zi",
+  "subcategory": "shijia",
+  "topics": [
+    "classics",
+    "religion"
+  ],
+  "tags": [
+    "金剛經",
+    "般若",
+    "鳩摩羅什"
+  ],
+  "description": "鳩摩羅什譯《金剛經》，闡說般若空義的大乘佛教經典。",
+  "edition": "Kanripo KR6c0023 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR6c0023",
+  "sourceRepository": "KR6c0023",
+  "sourceNote": "正文取自 Kanripo KR6c0023（https://github.com/kanripo/KR6c0023）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 37,
+  "coverGlyph": "金",
+  "frontmatter": "data/books/jingangjing/frontmatter.json",
+  "searchIndex": "data/books/jingangjing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/jingangjing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "金剛般若波羅蜜經 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "真言",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

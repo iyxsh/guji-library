@@ -118,7 +118,7 @@
     return `<header class="book-masthead" data-glyph="${escapeHTML(book.coverGlyph || book.title[0])}">
       <p class="masthead-category">${escapeHTML(category?.name || '')} · ${escapeHTML(subcategory?.name || '')}</p>
       <h1>${escapeHTML(book.title)}</h1>
-      <p class="masthead-byline">${escapeHTML(book.dynasty)} · ${escapeHTML(book.author)} 撰${book.commentator ? `　清 · ${escapeHTML(book.commentator)} 注` : ''}</p>
+      <p class="masthead-byline">${escapeHTML(book.dynasty)} · ${escapeHTML(book.author)} 撰${book.commentator ? `　${escapeHTML(book.commentatorDynasty ? book.commentatorDynasty + ' · ' : '')}${escapeHTML(book.commentator)} 注` : ''}</p>
       <p class="masthead-description">${escapeHTML(book.longDescription || book.description)}</p>
       <div class="masthead-actions">
         <button class="button button-primary" type="button" data-volume="${escapeHTML(book.volumes[0].id)}">從${escapeHTML(book.volumes[0].title)}讀起 <span aria-hidden="true">→</span></button>
@@ -164,7 +164,7 @@
       <div class="commentary-body">${entry.commentary.map((item) => `<div class="commentary-item"><span class="commentary-source">${escapeHTML(item.source)}</span><span class="commentary-text">${escapeHTML(item.text)}</span></div>`).join('')}</div>
     </details>` : '';
     const title = `<span class="entry-title">${escapeHTML(entry.title)}</span>`;
-    return `<article class="entry${dictionary ? '' : ' prose-entry'}" id="${escapeHTML(entry.id)}">
+    return `<article class="entry${dictionary ? '' : ' prose-entry'}${state.book.presentation === 'poetry' ? ' poetry-entry' : ''}" id="${escapeHTML(entry.id)}">
       ${dictionary ? `<div class="entry-heading">${title}</div>` : ''}
       <div class="entry-body">${dictionary ? '' : title}${meta ? `<div class="entry-meta">${meta}</div>` : ''}${renderParagraphs(entry.paragraphs, 'entry-paragraphs')}${variants}${notes}${commentary}</div>
     </article>`;

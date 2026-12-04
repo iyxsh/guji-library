@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "liuzutanjing",
+  "title": "六祖大師法寶壇經",
+  "dynasty": "元",
+  "author": "宗寶編",
+  "category": "zi",
+  "subcategory": "shijia",
+  "topics": [
+    "classics",
+    "religion"
+  ],
+  "tags": [
+    "六祖壇經",
+    "禪宗",
+    "惠能"
+  ],
+  "description": "記述惠能生平與禪法思想的宗寶編本《六祖壇經》。",
+  "edition": "Kanripo KR6q0083 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR6q0083",
+  "sourceRepository": "KR6q0083",
+  "sourceNote": "正文取自 Kanripo KR6q0083（https://github.com/kanripo/KR6q0083）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 38,
+  "coverGlyph": "六",
+  "frontmatter": "data/books/liuzutanjing/frontmatter.json",
+  "searchIndex": "data/books/liuzutanjing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/liuzutanjing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "六祖大師法寶壇經目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "六祖大師法寶壇經序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "六祖大師法寶壇經贊",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "六祖大師法寶壇經 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "行由第一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "般若第二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "疑問第三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "定慧第四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "坐禪第五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "懺悔第六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "機緣第七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "頓漸第八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "宣詔第九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "付囑第十＋（空谷云此下七百七十九字是金天教人偽造邪言刊板增人）夾註【甲】十十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "附錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "六祖大師緣記外記",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "歷朝崇奉事蹟",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "賜諡大鑒禪師碑(柳宗元撰)",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "大鑒禪師碑(并《佛衣銘》，俱劉禹錫撰)",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "佛衣銘(并引)",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 21,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

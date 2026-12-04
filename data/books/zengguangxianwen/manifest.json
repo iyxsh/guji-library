@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "zengguangxianwen",
+  "title": "增廣賢文",
+  "dynasty": "明清",
+  "author": "佚名",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education"
+  ],
+  "tags": [
+    "蒙學",
+    "格言"
+  ],
+  "description": "彙集格言諺語的蒙學讀本，內容涉及處世、修身與人情。",
+  "longDescription": "《增廣賢文》爲中國古代兒童啓蒙書目。又名《昔時賢文》、《古今賢文》。書名最早見之於明代萬曆年間的戲曲《牡丹亭》，據此可推知此書最遲寫成於萬曆年間。後來，經過明、清兩代文人的不斷增補，才改成現在這個模樣，稱《增廣昔時賢文》，通稱《增廣賢文》。作者一直未見任何書載，只知道清代同治年間儒生周希陶曾進行過重訂，很可能是民間創作的結晶。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 112,
+  "coverGlyph": "增",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/zengguangxianwen/frontmatter.json",
+  "searchIndex": "data/books/zengguangxianwen/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "上集",
+      "file": "data/books/zengguangxianwen/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "上集",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "下集",
+      "file": "data/books/zengguangxianwen/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "下集",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 2,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

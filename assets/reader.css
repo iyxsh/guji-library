@@ -98,7 +98,7 @@ h2.ptitle { margin: 0 0 7px; font-size: 34px; font-weight: 500; letter-spacing: 
 .volume-heading .kicker { margin-bottom: 9px; }
 .volume-heading h1 { margin: 0; font-size: 43px; font-weight: 500; letter-spacing: .13em; line-height: 1.3; }
 .volume-heading p { margin: 9px 0 0; color: var(--muted); font-size: .68em; }
-.text-section { margin: 0 0 54px; scroll-margin-top: 25px; }
+.text-section { margin: 0 0 54px; scroll-margin-top: 25px; content-visibility: auto; contain-intrinsic-size: auto 500px; }
 .text-section-heading { display: flex; align-items: baseline; gap: 12px; margin: 0 0 22px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .text-section-heading .section-glyph { color: var(--accent); font-size: 32px; line-height: 1; }
 .text-section-heading h2 { margin: 0; font-size: 23px; font-weight: 500; letter-spacing: .08em; }
@@ -109,6 +109,9 @@ h2.ptitle { margin: 0 0 7px; font-size: 34px; font-weight: 500; letter-spacing: 
 .entry:target, .entry.deep-linked { animation: entry-highlight 2.2s ease-out; }
 @keyframes entry-highlight { 0%,35% { background: #f2e4bf; } 100% { background: transparent; } }
 .prose-entry { grid-template-columns: minmax(0,1fr); }
+.poetry-entry .entry-paragraphs p { margin-bottom: .35em; text-indent: 0; line-height: 1.85; }
+.poetry-entry .entry-title { margin-bottom: 8px; font-size: 21px; }
+.poetry-entry .entry-meta { margin-bottom: 12px; }
 .entry-heading { min-width: 0; text-align: center; }
 .entry-title { display: block; color: var(--ink); font-size: 45px; font-weight: 500; line-height: 1.25; overflow-wrap: anywhere; }
 .entry-body { min-width: 0; }
@@ -195,10 +198,10 @@ h2.ptitle { margin: 0 0 7px; font-size: 34px; font-weight: 500; letter-spacing: 
   .reader-actions #font-decrease, .reader-actions #font-increase { display: none; }
   .reader-actions .text-button { font-size: 10px; }
   .reader-layout { display: block; height: calc(100dvh - 93px); }
-  .reader-sidebar { position: fixed; z-index: 70; top: 0; bottom: 0; left: 0; width: min(310px,86vw); transform: translateX(-105%); transition: transform .22s ease; box-shadow: 15px 0 45px rgba(0,0,0,.2); }
+  .reader-sidebar { position: fixed; z-index: 90; top: 0; bottom: 0; left: 0; width: min(310px,86vw); transform: translateX(-105%); transition: transform .22s ease; box-shadow: 15px 0 45px rgba(0,0,0,.2); }
   .sidebar-open .reader-sidebar { transform: none; }
   .sidebar-heading .icon-button { display: inline-flex; }
-  .sidebar-backdrop { position: fixed; z-index: 65; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(25,27,21,.55); }
+  .sidebar-backdrop { position: fixed; z-index: 85; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(25,27,21,.55); }
   .sidebar-open .sidebar-backdrop { display: block; }
   .reader-main { height: 100%; }
   .reader-content { width: calc(100% - 36px); padding: 32px 0 55px; }
@@ -208,7 +211,8 @@ h2.ptitle { margin: 0 0 7px; font-size: 34px; font-weight: 500; letter-spacing: 
   .facts { grid-template-columns: repeat(2,1fr); }
   .checktable { display: block; overflow-x: auto; white-space: nowrap; }
   .xu { padding: 22px 18px 12px; }
-  .entry { grid-template-columns: 57px minmax(0,1fr); gap: 14px; padding: 22px 0; }
+  .entry { gap: 14px; padding: 22px 0; }
+  .entry:not(.prose-entry) { grid-template-columns: 57px minmax(0,1fr); }
   .entry-title { font-size: 35px; }
   .entry-body > .entry-title { font-size: 22px; }
   .volume-heading h1 { font-size: 34px; }
@@ -223,7 +227,8 @@ h2.ptitle { margin: 0 0 7px; font-size: 34px; font-weight: 500; letter-spacing: 
   .book-info-dialog { padding: 32px 22px; }
   .book-masthead h1 { font-size: 36px; }
   .masthead-description { font-size: 12px; }
-  .entry { grid-template-columns: 45px minmax(0,1fr); gap: 11px; }
+  .entry { gap: 11px; }
+  .entry:not(.prose-entry) { grid-template-columns: 45px minmax(0,1fr); }
   .entry-title { font-size: 31px; }
   .entry-meta { gap: 4px; }
   .meta-chip { padding-inline: 5px; font-size: 9px; }

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "daxue",
+  "title": "大學",
+  "dynasty": "先秦",
+  "author": "舊題曾子",
+  "category": "jing",
+  "subcategory": "sishu",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "四書",
+    "儒家"
+  ],
+  "description": "《禮記》篇目，後列入四書，闡明明德、親民、止於至善與修齊治平之序。",
+  "longDescription": "《禮記》篇目，後列入四書，闡明明德、親民、止於至善與修齊治平之序。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%9B%9B%E4%B9%A6%E4%BA%94%E7%BB%8F",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 100,
+  "coverGlyph": "大",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/daxue/frontmatter.json",
+  "searchIndex": "data/books/daxue/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/daxue/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "大學",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

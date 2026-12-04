@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "dizigui",
+  "title": "弟子規",
+  "dynasty": "清",
+  "author": "李毓秀",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education"
+  ],
+  "tags": [
+    "蒙學",
+    "修身"
+  ],
+  "description": "以三字韻語講述孝悌、謹信、愛眾與學文等行為規範。",
+  "longDescription": "以三字韻語講述孝悌、謹信、愛眾與學文等行為規範。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 109,
+  "coverGlyph": "弟",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/dizigui/frontmatter.json",
+  "searchIndex": "data/books/dizigui/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/dizigui/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "總敘",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-002",
+          "title": "入則孝",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-003",
+          "title": "出則弟",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-004",
+          "title": "謹",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-005",
+          "title": "信",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-006",
+          "title": "泛愛眾",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-007",
+          "title": "親仁",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-008",
+          "title": "余力學文",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

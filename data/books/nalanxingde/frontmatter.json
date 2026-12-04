@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "入藏說明",
+      "navTitle": "導言",
+      "html": "<div class=\"eyebrow\">入藏說明</div>\n<h2 class=\"ptitle\">本書與數據來源</h2>\n<div class=\"psub\">清 · 納蘭性德</div>\n<div class=\"prose\"><p class=\"lead\">輯錄納蘭性德詩詞作品，保留源數據篇目與注釋。</p><p>文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。</p><p class=\"noind\">部類：ji / bieji　標籤：清代詩詞、別集</p><p class=\"noind\"><a class=\"text-link\" href=\"https://github.com/chinese-poetry/chinese-poetry/tree/master/%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7\" target=\"_blank\" rel=\"noopener\">查看原始數據目錄 ↗</a></p></div>\n<div class=\"facts\"><div class=\"fact\"><b>1</b><span>在線分卷</span></div><div class=\"fact\"><b>3</b><span>章節分組</span></div><div class=\"fact\"><b>258</b><span>正文條目</span></div><div class=\"fact\"><b>1</b><span>源數據文件</span></div></div>"
+    }
+  ]
+}

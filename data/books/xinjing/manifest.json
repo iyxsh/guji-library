@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "xinjing",
+  "title": "般若波羅蜜多心經",
+  "dynasty": "唐",
+  "author": "玄奘譯",
+  "category": "zi",
+  "subcategory": "shijia",
+  "topics": [
+    "classics",
+    "religion"
+  ],
+  "tags": [
+    "心經",
+    "般若",
+    "玄奘"
+  ],
+  "description": "玄奘譯本《心經》，底本並存原文件所收序文。",
+  "edition": "Kanripo KR6c0128 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR6c0128",
+  "sourceRepository": "KR6c0128",
+  "sourceNote": "正文取自 Kanripo KR6c0128（https://github.com/kanripo/KR6c0128）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 36,
+  "coverGlyph": "般",
+  "frontmatter": "data/books/xinjing/frontmatter.json",
+  "searchIndex": "data/books/xinjing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/xinjing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "大明太祖高皇帝御製《般若心經》",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "般若波羅蜜多心經序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "般若波羅蜜多心經 1",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

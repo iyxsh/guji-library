@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "shishuoxinyu",
+  "title": "世說新語",
+  "dynasty": "南朝宋",
+  "author": "劉義慶",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature",
+    "history"
+  ],
+  "tags": [
+    "志人小說",
+    "魏晉風度",
+    "劉義慶"
+  ],
+  "description": "分門記錄漢末至東晉士族人物言行與軼事的筆記。",
+  "edition": "Kanripo KR3l0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0002",
+  "sourceRepository": "KR3l0002",
+  "sourceNote": "正文取自 Kanripo KR3l0002（https://github.com/kanripo/KR3l0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 28,
+  "coverGlyph": "世",
+  "frontmatter": "data/books/shishuoxinyu/frontmatter.json",
+  "searchIndex": "data/books/shishuoxinyu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/shishuoxinyu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "世説新語 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "世説新語 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "世説新語 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "世説新語 3",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

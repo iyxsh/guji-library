@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "zhanguoce",
+  "title": "戰國策",
+  "dynasty": "西漢",
+  "author": "劉向輯",
+  "category": "shi",
+  "subcategory": "zashi",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "戰國史",
+    "策士",
+    "劉向"
+  ],
+  "description": "彙編戰國時期策士言行與列國政治外交事跡的史籍。",
+  "edition": "Kanripo KR2e0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2e0003",
+  "sourceRepository": "KR2e0003",
+  "sourceNote": "正文取自 Kanripo KR2e0003（https://github.com/kanripo/KR2e0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 25,
+  "coverGlyph": "戰",
+  "frontmatter": "data/books/zhanguoce/frontmatter.json",
+  "searchIndex": "data/books/zhanguoce/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/zhanguoce/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "戰國策 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "戰國策 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "戰國策 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "戰國策 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "戰國策 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "戰國策 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "戰國策 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "戰國策 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "戰國策 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "戰國策 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "戰國策 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

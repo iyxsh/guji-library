@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "mozi",
+  "title": "墨子",
+  "dynasty": "戰國",
+  "author": "墨翟及其後學",
+  "category": "zi",
+  "subcategory": "mojia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "墨家",
+    "墨翟",
+    "先秦"
+  ],
+  "description": "保存兼愛、非攻、尚賢等墨家學說與相關論辯的文獻。",
+  "edition": "Kanripo KR3j0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0002",
+  "sourceRepository": "KR3j0002",
+  "sourceNote": "正文取自 Kanripo KR3j0002（https://github.com/kanripo/KR3j0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 22,
+  "coverGlyph": "墨",
+  "frontmatter": "data/books/mozi/frontmatter.json",
+  "searchIndex": "data/books/mozi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–16 個）",
+      "file": "data/books/mozi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "墨子 目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "墨子 讀墨子",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "墨子 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "墨子 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "墨子 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "墨子 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "墨子 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "墨子 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "墨子 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "墨子 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "墨子 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "墨子 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "墨子 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "墨子 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "墨子 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "墨子 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "墨子 卷十五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 17,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

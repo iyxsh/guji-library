@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "youmengying",
+  "title": "幽夢影",
+  "dynasty": "清",
+  "author": "張潮",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "literature",
+    "thought"
+  ],
+  "tags": [
+    "清言",
+    "隨筆"
+  ],
+  "description": "清代清言隨筆，逐則呈現正文及源數據所附評語。",
+  "longDescription": "清代清言隨筆，逐則呈現正文及源數據所附評語。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%B9%BD%E6%A2%A6%E5%BD%B1",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 120,
+  "coverGlyph": "幽",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/youmengying/frontmatter.json",
+  "searchIndex": "data/books/youmengying/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/youmengying/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "第 1–50 則",
+          "entryCount": 50
+        },
+        {
+          "id": "sec-001-002",
+          "title": "第 51–100 則",
+          "entryCount": 50
+        },
+        {
+          "id": "sec-001-003",
+          "title": "第 101–150 則",
+          "entryCount": 50
+        },
+        {
+          "id": "sec-001-004",
+          "title": "第 151–200 則",
+          "entryCount": 50
+        },
+        {
+          "id": "sec-001-005",
+          "title": "第 201–219 則",
+          "entryCount": 19
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 219,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

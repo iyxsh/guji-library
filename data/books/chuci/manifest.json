@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "chuci",
+  "title": "楚辭",
+  "dynasty": "戰國至漢",
+  "author": "屈原等",
+  "category": "ji",
+  "subcategory": "chuci",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "楚辭",
+    "詩歌"
+  ],
+  "description": "以屈原作品為核心的楚地詩歌總集，保留源數據篇目順序。",
+  "longDescription": "以屈原作品為核心的楚地詩歌總集，保留源數據篇目順序。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E6%A5%9A%E8%BE%9E",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 105,
+  "coverGlyph": "楚",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/chuci/frontmatter.json",
+  "searchIndex": "data/books/chuci/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/chuci/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–65",
+          "entryCount": 65
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 65,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

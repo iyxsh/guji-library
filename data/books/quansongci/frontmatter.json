@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "入藏說明",
+      "navTitle": "導言",
+      "html": "<div class=\"eyebrow\">入藏說明</div>\n<h2 class=\"ptitle\">本書與數據來源</h2>\n<div class=\"psub\">現代編纂 · 唐圭璋 編</div>\n<div class=\"prose\"><p class=\"lead\">宋代詞作總集。本站按源數據文件順序每千首在線分編，分編不作原書卷次。</p><p>文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。</p><p class=\"noind\">部類：ji / zongji　標籤：宋詞、大型總集</p><p class=\"noind\"><a class=\"text-link\" href=\"https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%AE%8B%E8%AF%8D\" target=\"_blank\" rel=\"noopener\">查看原始數據目錄 ↗</a></p></div>\n<div class=\"facts\"><div class=\"fact\"><b>22</b><span>在線分卷</span></div><div class=\"fact\"><b>211</b><span>章節分組</span></div><div class=\"fact\"><b>21050</b><span>正文條目</span></div><div class=\"fact\"><b>22</b><span>源數據文件</span></div></div>"
+    }
+  ]
+}

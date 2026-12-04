@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "wenzimengqiu",
+  "title": "文字蒙求",
+  "dynasty": "清",
+  "author": "王筠",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "philology",
+    "education"
+  ],
+  "tags": [
+    "小學",
+    "文字學",
+    "蒙學"
+  ],
+  "description": "面向初學者的文字學著作，辨析字形與造字條理。",
+  "longDescription": "《文字蒙求》包括天地類之純形；人類之純形；動物之純形；植物之純形；衣服器械屋宇之純形；一字象兩物形者；由象形字省之仍是象形者；避它字而變其形者；物多此形因兼其用以象之者；其形不能顯白因加同類字以定之；以會意定象形而別加一形者等內容。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 114,
+  "coverGlyph": "文",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/wenzimengqiu/frontmatter.json",
+  "searchIndex": "data/books/wenzimengqiu/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "卷一",
+      "file": "data/books/wenzimengqiu/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "卷一",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "卷二",
+      "file": "data/books/wenzimengqiu/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "卷二",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "卷三",
+      "file": "data/books/wenzimengqiu/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "卷三",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "卷四",
+      "file": "data/books/wenzimengqiu/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "卷四",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 4,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

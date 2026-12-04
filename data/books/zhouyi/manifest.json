@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "zhouyi",
+  "title": "周易",
+  "dynasty": "先秦",
+  "author": "佚名",
+  "category": "jing",
+  "subcategory": "yi",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "易經",
+    "卦爻",
+    "先秦"
+  ],
+  "description": "以卦爻辭及《易傳》探究變化之道的中國古代經典。",
+  "edition": "Kanripo KR1a0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1a0001",
+  "sourceRepository": "KR1a0001",
+  "sourceNote": "正文取自 Kanripo KR1a0001（https://github.com/kanripo/KR1a0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 10,
+  "coverGlyph": "周",
+  "frontmatter": "data/books/zhouyi/frontmatter.json",
+  "searchIndex": "data/books/zhouyi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/zhouyi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "〈乾〉第一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "〈坤〉第二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "〈屯〉第三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "〈蒙〉第四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "〈需〉第五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "〈訟〉第六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "〈師〉第七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "〈比〉第八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "〈小畜〉第九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "〈履〉第十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "〈泰〉第十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "〈否〉第十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "〈同人〉第十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "〈大有〉第十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "〈謙〉第十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "〈豫〉第十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "〈隨〉第十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "〈蠱〉第十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "〈臨〉第十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "〈觀〉第二十",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/zhouyi/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "〈噬嗑〉第二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "〈賁〉第二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "〈剝〉第二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "〈復〉第二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "〈无妄〉第二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "〈大畜〉第二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "〈頤〉第二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "〈大過〉第二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "〈習坎〉第二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "〈離〉第三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "〈咸〉第三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "〈恆〉第三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "〈遯〉第三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "〈大壯〉第三十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "〈晉〉第三十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "〈明夷〉第三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "〈家人〉第三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "〈睽〉第三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "〈蹇〉第三十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "〈解〉第四十",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/zhouyi/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "〈損〉第四十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "〈益〉第四十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "〈夬〉第四十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "〈姤〉第四十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "〈萃〉第四十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "〈升〉第四十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "〈困〉第四十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "〈井〉第四十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "〈革〉第四十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "〈鼎〉第五十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "〈震〉第五十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "〈艮〉第五十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "〈漸〉第五十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "〈歸妹〉第五十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "〈豐〉第五十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "〈旅〉第五十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "〈巽〉第五十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "〈兌〉第五十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "〈渙〉第五十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "〈節〉第六十",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–69 個）",
+      "file": "data/books/zhouyi/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00061",
+          "title": "〈中孚〉第六十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "〈小過〉第六十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "〈既濟〉第六十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "〈未濟〉第六十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "〈繫辭上〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "〈繫辭下〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "〈說卦〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "〈序卦〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "〈雜卦〉",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 4,
+    "sections": 69,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

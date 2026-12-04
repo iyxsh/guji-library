@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "zhuzijiaxun",
+  "title": "朱子家訓",
+  "dynasty": "清",
+  "author": "朱柏廬",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education"
+  ],
+  "tags": [
+    "家訓",
+    "修身"
+  ],
+  "description": "以簡明語句講述持家、修身與處世規範的家訓著作。",
+  "longDescription": "以簡明語句講述持家、修身與處世規範的家訓著作。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 111,
+  "coverGlyph": "朱",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/zhuzijiaxun/frontmatter.json",
+  "searchIndex": "data/books/zhuzijiaxun/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/zhuzijiaxun/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "朱子家訓",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

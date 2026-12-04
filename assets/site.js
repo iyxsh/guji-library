@@ -47,14 +47,14 @@
       <div class="book-card-content">
         <p class="card-eyebrow">${escapeHTML(category?.name || '')} / ${escapeHTML(subcategory?.name || '')}</p>
         <h3><a href="reader.html?book=${encodeURIComponent(book.id)}">${escapeHTML(book.title)}</a></h3>
-        <p class="book-byline">${escapeHTML(book.dynasty)} · ${escapeHTML(book.author)} 撰${book.commentator ? `　清 · ${escapeHTML(book.commentator)} 注` : ''}</p>
+        <p class="book-byline">${escapeHTML(book.dynasty)} · ${escapeHTML(book.author)} 撰${book.commentator ? `　${escapeHTML(book.commentatorDynasty ? book.commentatorDynasty + ' · ' : '')}${escapeHTML(book.commentator)} 注` : ''}</p>
         <p class="book-description">${escapeHTML(featured ? book.longDescription : book.description)}</p>
         <div class="book-tags">${(book.tags || []).map((tag) => `<span class="book-tag">${escapeHTML(tag)}</span>`).join('')}</div>
         <div class="book-card-footer">
           <div class="book-numbers">
             <span><b>${number.format(stats.volumes || 0)}</b>卷</span>
             <span><b>${number.format(stats.sections || 0)}</b>${escapeHTML(sectionLabel)}</span>
-            <span><b>${number.format(stats.entries || 0)}</b>條目</span>
+            ${stats.entries ? `<span><b>${number.format(stats.entries)}</b>${escapeHTML(stats.entryLabel || '條目')}</span>` : ''}
             ${stats.commentaries ? `<span><b>${number.format(stats.commentaries)}</b>注條</span>` : ''}
           </div>
           <a class="read-link" href="reader.html?book=${encodeURIComponent(book.id)}">展卷閱讀 <span aria-hidden="true">→</span></a>

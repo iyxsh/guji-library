@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "liji",
+  "title": "禮記",
+  "dynasty": "西漢",
+  "author": "戴聖輯",
+  "category": "jing",
+  "subcategory": "li",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "禮學",
+    "儒家",
+    "先秦"
+  ],
+  "description": "記述先秦禮制、禮義與儒家思想的禮學經典。",
+  "edition": "Kanripo KR1d0052 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1d0052",
+  "sourceRepository": "KR1d0052",
+  "sourceNote": "正文取自 Kanripo KR1d0052（https://github.com/kanripo/KR1d0052）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 12,
+  "coverGlyph": "禮",
+  "frontmatter": "data/books/liji/frontmatter.json",
+  "searchIndex": "data/books/liji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/liji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "1 〈曲禮上〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "2 〈曲禮下〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "3 〈檀弓上〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "4 〈檀弓下〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "5 〈王制〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "6 〈月令〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "7 〈曾子問〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "8 〈文王世子〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "9 〈禮運〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "10 〈禮器〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "11 〈郊特牲〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "12 〈內則〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "13 〈玉藻〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "14 〈明堂位〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "15 〈喪服小記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "16 〈大傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "17 〈少儀〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "18 〈學記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "19 〈樂記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "20 〈雜記上〉",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/liji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "21 〈雜記下〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "22 〈喪大記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "23 〈喪服大記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "24 〈祭法〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "25 〈祭義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "26 〈祭統〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "27 〈經解〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "28 〈哀公問〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "29 〈仲尼燕居〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "30 〈孔子閒居〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "31 〈坊記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "32 〈中庸〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "33 〈表記〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "34 〈緇衣〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "35 〈奔喪〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "36 〈問喪〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "37 〈服問〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "38 〈間傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "39 〈三年問〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "40 〈深衣〉",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–50 個）",
+      "file": "data/books/liji/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "41 〈投壺〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "42 〈儒行〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "43 〈大學〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "44 〈冠義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "45 〈昏義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "46 〈鄉飲酒義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "47 〈射義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "48 〈燕義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "49 〈聘義〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "50 〈喪服四制〉",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 3,
+    "sections": 50,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

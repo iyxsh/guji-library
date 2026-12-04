@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "guwenguanzhi",
+  "title": "古文觀止",
+  "dynasty": "清",
+  "author": "吳楚材、吳調侯 編",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature",
+    "education"
+  ],
+  "tags": [
+    "古文",
+    "散文總集"
+  ],
+  "description": "清代編選的古代散文選本，依原書卷次與篇目呈現。",
+  "longDescription": "《古文觀止》是清人吳楚材、吳調侯於康熙三十三年（1694年）選定的古代散文選本。二吳均是浙江紹興人，長期設館授徒，該書是清朝康熙年間選編的一部供學塾使用的文學讀本，此書是爲學生編的教材。《古文觀止》收自東周至明代的文章222篇，全書12卷，以收散文爲主，兼取駢文。題名“觀止”是指該書所選的都是名篇佳作，是人們所能讀到的盡善盡美的至文了。《古文觀止》由清代吳興祚審定並作序，序言中稱“以此正蒙養而裨後學”，當時爲讀書人的啓蒙讀物。康熙三十四年（1695年）正式鐫版印刷。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 117,
+  "coverGlyph": "古",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/guwenguanzhi/frontmatter.json",
+  "searchIndex": "data/books/guwenguanzhi/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "卷一・周文",
+      "file": "data/books/guwenguanzhi/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "篇目",
+          "entryCount": 18
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "卷二・周文",
+      "file": "data/books/guwenguanzhi/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "篇目",
+          "entryCount": 16
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "卷三・周文",
+      "file": "data/books/guwenguanzhi/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "篇目",
+          "entryCount": 22
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "卷四・戰國文",
+      "file": "data/books/guwenguanzhi/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "篇目",
+          "entryCount": 17
+        }
+      ]
+    },
+    {
+      "id": "vol-005",
+      "title": "卷五・漢文",
+      "file": "data/books/guwenguanzhi/volumes/vol-005.json",
+      "sections": [
+        {
+          "id": "sec-005-001",
+          "title": "篇目",
+          "entryCount": 15
+        }
+      ]
+    },
+    {
+      "id": "vol-006",
+      "title": "卷六・漢文",
+      "file": "data/books/guwenguanzhi/volumes/vol-006.json",
+      "sections": [
+        {
+          "id": "sec-006-001",
+          "title": "篇目",
+          "entryCount": 16
+        }
+      ]
+    },
+    {
+      "id": "vol-007",
+      "title": "卷七・六朝唐文",
+      "file": "data/books/guwenguanzhi/volumes/vol-007.json",
+      "sections": [
+        {
+          "id": "sec-007-001",
+          "title": "篇目",
+          "entryCount": 19
+        }
+      ]
+    },
+    {
+      "id": "vol-008",
+      "title": "卷八・唐文",
+      "file": "data/books/guwenguanzhi/volumes/vol-008.json",
+      "sections": [
+        {
+          "id": "sec-008-001",
+          "title": "篇目",
+          "entryCount": 19
+        }
+      ]
+    },
+    {
+      "id": "vol-009",
+      "title": "卷九・唐宋文",
+      "file": "data/books/guwenguanzhi/volumes/vol-009.json",
+      "sections": [
+        {
+          "id": "sec-009-001",
+          "title": "篇目",
+          "entryCount": 22
+        }
+      ]
+    },
+    {
+      "id": "vol-010",
+      "title": "卷十・宋文",
+      "file": "data/books/guwenguanzhi/volumes/vol-010.json",
+      "sections": [
+        {
+          "id": "sec-010-001",
+          "title": "篇目",
+          "entryCount": 19
+        }
+      ]
+    },
+    {
+      "id": "vol-011",
+      "title": "卷十一・宋文",
+      "file": "data/books/guwenguanzhi/volumes/vol-011.json",
+      "sections": [
+        {
+          "id": "sec-011-001",
+          "title": "篇目",
+          "entryCount": 21
+        }
+      ]
+    },
+    {
+      "id": "vol-012",
+      "title": "卷十二・明文",
+      "file": "data/books/guwenguanzhi/volumes/vol-012.json",
+      "sections": [
+        {
+          "id": "sec-012-001",
+          "title": "篇目",
+          "entryCount": 18
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 12,
+    "sections": 12,
+    "entries": 222,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

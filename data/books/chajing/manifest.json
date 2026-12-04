@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "chajing",
+  "title": "茶經",
+  "dynasty": "唐",
+  "author": "陸羽",
+  "category": "zi",
+  "subcategory": "pulu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "茶學",
+    "陸羽",
+    "唐代"
+  ],
+  "description": "論述茶之源、具、造、器、煮、飲與產地的茶學專著。",
+  "edition": "Kanripo KR3i0019 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3i0019",
+  "sourceRepository": "KR3i0019",
+  "sourceNote": "正文取自 Kanripo KR3i0019（https://github.com/kanripo/KR3i0019）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 34,
+  "coverGlyph": "茶",
+  "frontmatter": "data/books/chajing/frontmatter.json",
+  "searchIndex": "data/books/chajing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/chajing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "茶經 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "茶經 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "茶經 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "茶經 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

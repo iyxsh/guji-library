@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "caocao",
+  "title": "曹操詩集",
+  "dynasty": "東漢",
+  "author": "曹操",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "literature"
+  ],
+  "tags": [
+    "建安文學",
+    "別集"
+  ],
+  "description": "輯錄曹操現存詩作，保留源數據篇名與詩句。",
+  "longDescription": "輯錄曹操現存詩作，保留源數據篇名與詩句。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E6%9B%B9%E6%93%8D%E8%AF%97%E9%9B%86",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 118,
+  "coverGlyph": "曹",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/caocao/frontmatter.json",
+  "searchIndex": "data/books/caocao/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/caocao/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–26",
+          "entryCount": 26
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 26,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

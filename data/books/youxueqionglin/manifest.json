@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "youxueqionglin",
+  "title": "幼學瓊林",
+  "dynasty": "明",
+  "author": "程登吉",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education"
+  ],
+  "tags": [
+    "蒙學",
+    "類書",
+    "駢文"
+  ],
+  "description": "以駢語介紹天文、地輿、人事與典章知識的蒙學讀本。",
+  "longDescription": "《幼學瓊林》是中國古代兒童的啓蒙讀物，作者程允升。《幼學瓊林》初爲明代西昌人程登吉（字允升）編著，本名《幼學須知》，又稱《成語考》、《故事尋源》，清人鄒聖脈作了增補，改名爲《幼學瓊林》，也叫《幼學故事瓊林》。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 113,
+  "coverGlyph": "幼",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/youxueqionglin/frontmatter.json",
+  "searchIndex": "data/books/youxueqionglin/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "卷一",
+      "file": "data/books/youxueqionglin/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "天文",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-002",
+          "title": "地輿",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-003",
+          "title": "歲時",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-004",
+          "title": "朝廷",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-005",
+          "title": "文臣",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-006",
+          "title": "武職",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "卷二",
+      "file": "data/books/youxueqionglin/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "祖孫父子",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-002",
+          "title": "兄弟",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-003",
+          "title": "夫婦",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-004",
+          "title": "叔侄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-005",
+          "title": "師生",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-006",
+          "title": "朋友賓主",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-007",
+          "title": "婚姻",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-008",
+          "title": "女子",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-009",
+          "title": "外戚",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-010",
+          "title": "老幼壽誕",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-011",
+          "title": "身體",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-012",
+          "title": "衣服",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "卷三",
+      "file": "data/books/youxueqionglin/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "人事",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-002",
+          "title": "飲食",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-003",
+          "title": "宮室",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-004",
+          "title": "器用",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-005",
+          "title": "珍寶",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-006",
+          "title": "貧富",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-003-007",
+          "title": "疾病死喪",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "卷四",
+      "file": "data/books/youxueqionglin/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "文事",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-002",
+          "title": "科第",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-003",
+          "title": "製作",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-004",
+          "title": "技藝",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-005",
+          "title": "訟獄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-006",
+          "title": "釋道鬼神",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-007",
+          "title": "鳥獸",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-004-008",
+          "title": "花木",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 4,
+    "sections": 33,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

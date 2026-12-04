@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "mengxibitan",
+  "title": "夢溪筆談",
+  "dynasty": "北宋",
+  "author": "沈括",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "筆記",
+    "科技史",
+    "沈括"
+  ],
+  "description": "廣涉天文、算學、物理、工程、醫藥與藝文的宋代筆記。",
+  "edition": "Kanripo KR3j0092 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0092",
+  "sourceRepository": "KR3j0092",
+  "sourceNote": "正文取自 Kanripo KR3j0092（https://github.com/kanripo/KR3j0092）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 33,
+  "coverGlyph": "夢",
+  "frontmatter": "data/books/mengxibitan/frontmatter.json",
+  "searchIndex": "data/books/mengxibitan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/mengxibitan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "夢溪筆談 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "夢溪筆談 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "夢溪筆談 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "夢溪筆談 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "夢溪筆談 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "夢溪筆談 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "夢溪筆談 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "夢溪筆談 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "夢溪筆談 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "夢溪筆談 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "夢溪筆談 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "夢溪筆談 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "夢溪筆談 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "夢溪筆談 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "夢溪筆談 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "夢溪筆談 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "夢溪筆談 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "夢溪筆談 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "夢溪筆談 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "夢溪筆談 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–27 個）",
+      "file": "data/books/mengxibitan/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "夢溪筆談 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "夢溪筆談 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "夢溪筆談 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "夢溪筆談 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "夢溪筆談 24",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "夢溪筆談 25",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "夢溪筆談 26",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 27,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

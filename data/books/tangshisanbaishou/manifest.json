@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "tangshisanbaishou",
+  "title": "唐詩三百首",
+  "dynasty": "清",
+  "author": "蘅塘退士 編",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature",
+    "education"
+  ],
+  "tags": [
+    "唐詩",
+    "詩歌總集"
+  ],
+  "description": "清代編選的唐詩選本，按詩體分組，附作者與詩句。",
+  "longDescription": "清代編選的唐詩選本，按詩體分組，附作者與詩句。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 116,
+  "coverGlyph": "唐",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/tangshisanbaishou/frontmatter.json",
+  "searchIndex": "data/books/tangshisanbaishou/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/tangshisanbaishou/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "五言絕句",
+          "entryCount": 29
+        },
+        {
+          "id": "sec-001-002",
+          "title": "七言絕句",
+          "entryCount": 51
+        },
+        {
+          "id": "sec-001-003",
+          "title": "五言律詩",
+          "entryCount": 80
+        },
+        {
+          "id": "sec-001-004",
+          "title": "七言律詩",
+          "entryCount": 53
+        },
+        {
+          "id": "sec-001-005",
+          "title": "五言古詩",
+          "entryCount": 35
+        },
+        {
+          "id": "sec-001-006",
+          "title": "七言古詩",
+          "entryCount": 28
+        },
+        {
+          "id": "sec-001-007",
+          "title": "樂府",
+          "entryCount": 44
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 320,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

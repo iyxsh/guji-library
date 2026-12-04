@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "shijing",
+  "title": "詩經",
+  "dynasty": "先秦",
+  "author": "佚名",
+  "category": "jing",
+  "subcategory": "shi",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "詩歌",
+    "五經"
+  ],
+  "description": "中國最早的詩歌總集，依風、雅、頌及所屬部分編排。",
+  "longDescription": "中國最早的詩歌總集，依風、雅、頌及所屬部分編排。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%AF%97%E7%BB%8F",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 104,
+  "coverGlyph": "詩",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/shijing/frontmatter.json",
+  "searchIndex": "data/books/shijing/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "国风",
+      "file": "data/books/shijing/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "周南",
+          "entryCount": 11
+        },
+        {
+          "id": "sec-001-002",
+          "title": "召南",
+          "entryCount": 14
+        },
+        {
+          "id": "sec-001-003",
+          "title": "邶风",
+          "entryCount": 19
+        },
+        {
+          "id": "sec-001-004",
+          "title": "鄘风",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-001-005",
+          "title": "卫风",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-001-006",
+          "title": "王风",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-001-007",
+          "title": "郑风",
+          "entryCount": 21
+        },
+        {
+          "id": "sec-001-008",
+          "title": "齐风",
+          "entryCount": 11
+        },
+        {
+          "id": "sec-001-009",
+          "title": "魏风",
+          "entryCount": 7
+        },
+        {
+          "id": "sec-001-010",
+          "title": "唐风",
+          "entryCount": 12
+        },
+        {
+          "id": "sec-001-011",
+          "title": "秦风",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-001-012",
+          "title": "陈风",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-001-013",
+          "title": "桧风",
+          "entryCount": 4
+        },
+        {
+          "id": "sec-001-014",
+          "title": "曹风",
+          "entryCount": 4
+        },
+        {
+          "id": "sec-001-015",
+          "title": "豳风",
+          "entryCount": 7
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "小雅",
+      "file": "data/books/shijing/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "鹿鸣之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-002",
+          "title": "南有嘉鱼之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-003",
+          "title": "鸿雁之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-004",
+          "title": "节南山之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-005",
+          "title": "谷风之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-006",
+          "title": "甫田之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-002-007",
+          "title": "鱼藻之什",
+          "entryCount": 14
+        }
+      ]
+    },
+    {
+      "id": "vol-003",
+      "title": "大雅",
+      "file": "data/books/shijing/volumes/vol-003.json",
+      "sections": [
+        {
+          "id": "sec-003-001",
+          "title": "文王之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-003-002",
+          "title": "生民之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-003-003",
+          "title": "荡之什",
+          "entryCount": 11
+        }
+      ]
+    },
+    {
+      "id": "vol-004",
+      "title": "周颂",
+      "file": "data/books/shijing/volumes/vol-004.json",
+      "sections": [
+        {
+          "id": "sec-004-001",
+          "title": "清庙之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-004-002",
+          "title": "臣工之什",
+          "entryCount": 10
+        },
+        {
+          "id": "sec-004-003",
+          "title": "闵予小子之什",
+          "entryCount": 11
+        }
+      ]
+    },
+    {
+      "id": "vol-005",
+      "title": "鲁颂",
+      "file": "data/books/shijing/volumes/vol-005.json",
+      "sections": [
+        {
+          "id": "sec-005-001",
+          "title": "駉之什",
+          "entryCount": 4
+        }
+      ]
+    },
+    {
+      "id": "vol-006",
+      "title": "商颂",
+      "file": "data/books/shijing/volumes/vol-006.json",
+      "sections": [
+        {
+          "id": "sec-006-001",
+          "title": "那之什",
+          "entryCount": 5
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 6,
+    "sections": 30,
+    "entries": 305,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

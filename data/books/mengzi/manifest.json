@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "mengzi",
+  "title": "孟子",
+  "dynasty": "戰國",
+  "author": "孟軻及其弟子",
+  "category": "jing",
+  "subcategory": "sishu",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "四書",
+    "儒家"
+  ],
+  "description": "記錄孟子言行與政治、倫理思想，為儒家重要經典。",
+  "longDescription": "記錄孟子言行與政治、倫理思想，為儒家重要經典。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%9B%9B%E4%B9%A6%E4%BA%94%E7%BB%8F",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 102,
+  "coverGlyph": "孟",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/mengzi/frontmatter.json",
+  "searchIndex": "data/books/mengzi/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/mengzi/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "梁惠王上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-002",
+          "title": "梁惠王下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-003",
+          "title": "公孫丑上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-004",
+          "title": "公孫丑下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-005",
+          "title": "滕文公上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-006",
+          "title": "滕文公下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-007",
+          "title": "離婁上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-008",
+          "title": "離婁下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-009",
+          "title": "萬章上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-010",
+          "title": "萬章下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-011",
+          "title": "告子上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-012",
+          "title": "告子下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-013",
+          "title": "盡心上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-014",
+          "title": "盡心下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 14,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

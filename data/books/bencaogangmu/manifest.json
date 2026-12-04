@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "id": "bencaogangmu",
+  "title": "本草綱目",
+  "dynasty": "明",
+  "author": "李時珍",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "本草",
+    "藥物學",
+    "李時珍"
+  ],
+  "description": "系統彙考藥物名實、性味、主治與相關文獻的本草學巨著。",
+  "edition": "Kanripo KR3e0079 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0079",
+  "sourceRepository": "KR3e0079",
+  "sourceNote": "正文取自 Kanripo KR3e0079（https://github.com/kanripo/KR3e0079）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 39,
+  "coverGlyph": "本",
+  "frontmatter": "data/books/bencaogangmu/frontmatter.json",
+  "searchIndex": "data/books/bencaogangmu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "本草綱目 總目",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "本草綱目 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "本草綱目 進本草綱目疏",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "本草綱目 凡例",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "本草綱目 圖卷上之上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "本草綱目 圖卷上之中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "本草綱目 圖卷上之下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "本草綱目 圖卷中之上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "本草綱目 圖卷中之中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "本草綱目 圖卷中之下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "本草綱目 圖卷下之上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "本草綱目 圖卷下之中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "本草綱目 圖卷下之下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "本草綱目 卷一目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "本草綱目 卷一上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "本草綱目 卷一下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "本草綱目 卷二目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "本草綱目 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "本草綱目 卷三目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "本草綱目 卷三上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "本草綱目 卷三下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "本草綱目 卷四目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "本草綱目 卷四上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "本草綱目 卷四中",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00025",
+          "title": "本草綱目 卷四下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "本草綱目 卷五目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "本草綱目 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "本草綱目 卷六目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "本草綱目 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "本草綱目 卷七目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "本草綱目 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "本草綱目 卷八目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "本草綱目 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "本草綱目 卷九目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "本草綱目 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "本草綱目 卷十目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "本草綱目 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "本草綱目 卷十一目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "本草綱目 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "本草綱目 卷十二目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "本草綱目 卷十二上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "本草綱目 卷十二下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "本草綱目 卷十三目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "本草綱目 卷十三",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00045",
+          "title": "本草綱目 卷十四目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "本草綱目 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "本草綱目 卷十五目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "本草綱目 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "本草綱目 卷十六目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "本草綱目 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "本草綱目 卷十七目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "本草綱目 卷十七上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "本草綱目 卷十七下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "本草綱目 卷十八目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "本草綱目 卷十八上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "本草綱目 卷十八下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "本草綱目 卷十九目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "本草綱目 卷十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "本草綱目 卷二十目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "本草綱目 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00061",
+          "title": "本草綱目 卷二十一目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "本草綱目 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "本草綱目 卷二十二目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "本草綱目 卷二十二",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–80 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00065",
+          "title": "本草綱目 卷二十三目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "本草綱目 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "本草綱目 卷二十四目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "本草綱目 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "本草綱目 卷二十五目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "本草綱目 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "本草綱目 卷二十六目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "本草綱目 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "本草綱目 卷二十七目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00074",
+          "title": "本草綱目 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00075",
+          "title": "本草綱目 卷二十八目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00076",
+          "title": "本草綱目 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00077",
+          "title": "本草綱目 卷二十九目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00078",
+          "title": "本草綱目 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00079",
+          "title": "本草綱目 卷三十目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00080",
+          "title": "本草綱目 卷三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00081",
+          "title": "本草綱目 卷三十一目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00082",
+          "title": "本草綱目 卷三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00083",
+          "title": "本草綱目 卷三十二目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00084",
+          "title": "本草綱目 卷三十二",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-05",
+      "title": "在線分編 05（原目次文件第 81–100 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-05.json",
+      "sections": [
+        {
+          "id": "sec-00085",
+          "title": "本草綱目 卷三十三目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00086",
+          "title": "本草綱目 卷三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00087",
+          "title": "本草綱目 卷三十四目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00088",
+          "title": "本草綱目 卷三十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00089",
+          "title": "本草綱目 卷三十五目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00090",
+          "title": "本草綱目 卷三十五上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00091",
+          "title": "本草綱目 卷三十五下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00092",
+          "title": "本草綱目 卷三十六目綠",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00093",
+          "title": "本草綱目 卷三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00094",
+          "title": "本草綱目 卷三十七目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00095",
+          "title": "本草綱目 卷三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00096",
+          "title": "本草綱目 卷三十八目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00097",
+          "title": "本草綱目 卷三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00098",
+          "title": "本草綱目 卷三十九目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00099",
+          "title": "本草綱目 卷三十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00100",
+          "title": "本草綱目 卷四十目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00101",
+          "title": "本草綱目 卷四十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00102",
+          "title": "本草綱目 卷四十一目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00103",
+          "title": "本草綱目 卷四十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00104",
+          "title": "本草綱目 卷四十二目錄",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-06",
+      "title": "在線分編 06（原目次文件第 101–120 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-06.json",
+      "sections": [
+        {
+          "id": "sec-00105",
+          "title": "本草綱目 卷四十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00106",
+          "title": "本草綱目 卷四十三目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00107",
+          "title": "本草綱目 卷四十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00108",
+          "title": "本草綱目 卷四十四目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00109",
+          "title": "本草綱目 卷四十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00110",
+          "title": "本草綱目 卷四十五目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00111",
+          "title": "本草綱目 卷四十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00112",
+          "title": "本草綱目 卷四十六目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00113",
+          "title": "本草綱目 卷四十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00114",
+          "title": "本草綱目 卷四十七目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00115",
+          "title": "本草綱目 卷四十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00116",
+          "title": "本草綱目 卷四十八目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00117",
+          "title": "本草綱目 卷四十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00118",
+          "title": "本草綱目 卷四十九目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00119",
+          "title": "本草綱目 卷四十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00120",
+          "title": "本草綱目 卷五十目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00121",
+          "title": "本草綱目 卷五十上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00122",
+          "title": "本草綱目 卷五十下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00123",
+          "title": "本草綱目 卷五十一目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00124",
+          "title": "本草綱目 卷五十一上",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-07",
+      "title": "在線分編 07（原目次文件第 121–123 個）",
+      "file": "data/books/bencaogangmu/volumes/vol-07.json",
+      "sections": [
+        {
+          "id": "sec-00125",
+          "title": "本草綱目 卷五十一下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00126",
+          "title": "本草綱目 卷五十二目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00127",
+          "title": "本草綱目 卷五十二",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 7,
+    "sections": 127,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

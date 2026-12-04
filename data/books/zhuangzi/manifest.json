@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "zhuangzi",
+  "title": "莊子",
+  "dynasty": "戰國",
+  "author": "莊周",
+  "category": "zi",
+  "subcategory": "daojia",
+  "topics": [
+    "classics",
+    "thought",
+    "literature"
+  ],
+  "tags": [
+    "南華真經",
+    "道家",
+    "寓言"
+  ],
+  "description": "以寓言、重言與卮言闡發道家思想的先秦經典。",
+  "edition": "Kanripo KR5c0126 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR5c0126",
+  "sourceRepository": "KR5c0126",
+  "sourceNote": "正文取自 Kanripo KR5c0126（https://github.com/kanripo/KR5c0126）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 20,
+  "coverGlyph": "莊",
+  "frontmatter": "data/books/zhuangzi/frontmatter.json",
+  "searchIndex": "data/books/zhuangzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/zhuangzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "〈逍遙遊〉第一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "〈齊物論〉第二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "〈養生主〉第三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "〈人間世〉第四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "〈德充符〉第五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "〈大宗師〉第六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "〈應帝王〉第七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "〈駢拇〉第八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "〈馬蹄〉第九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "〈胠篋〉第十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "〈在宥〉第十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "〈天地〉第十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "〈天道〉第十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "〈天運〉第十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "〈刻意〉第十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "〈繕性〉第十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "〈秋水〉第十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "〈至樂〉第十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "〈達生〉第十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "〈山木〉第二十",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–33 個）",
+      "file": "data/books/zhuangzi/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "〈田子方〉第二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "〈知北遊〉第二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "〈庚桑楚〉第二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "〈徐无鬼〉第二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "〈則陽〉第二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "〈外物〉第二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "〈寓言〉第二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "〈讓王〉第二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "〈盜跖〉第二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "〈說劍〉第三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "〈漁父〉第三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "〈列御寇〉第三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "〈天下〉第三十三",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 33,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

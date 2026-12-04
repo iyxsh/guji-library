@@ -5,6 +5,7 @@
   "dynasty": "東漢",
   "author": "許慎",
   "commentator": "段玉裁",
+  "commentatorDynasty": "清",
   "category": "jing",
   "subcategory": "xiaoxue",
   "topics": [
@@ -3389,6 +3390,7 @@
     "entries": 9833,
     "commentaries": 9355,
     "variants": 1253,
-    "sectionLabel": "部"
+    "sectionLabel": "部",
+    "entryLabel": "字"
   }
 }

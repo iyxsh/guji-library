@@ -80,6 +80,7 @@ def build_book(manifest_path: Path, taxonomy: dict) -> tuple[dict, dict]:
         "commentaries": 0,
         "variants": 0,
         "sectionLabel": manifest.get("sectionLabel", "章"),
+        "entryLabel": manifest.get("entryLabel", "條"),
     }
     search_rows = []
     seen_volumes = set()
@@ -107,6 +108,7 @@ def build_book(manifest_path: Path, taxonomy: dict) -> tuple[dict, dict]:
             require(section_id == section_descriptor.get("id") and section["title"] == section_descriptor.get("title"),
                     f"{book_id} {volume_id} 的 {section_id} 目錄描述不一致")
             entries = section.get("entries", [])
+            require(section.get("paragraphs") or entries, f"{book_id} {section_id} 是空章節")
             require(len(entries) == section_descriptor.get("entryCount"), f"{book_id} {section_id} 條目統計不一致")
             stats["entries"] += len(entries)
             location = f"{volume['title']} · {section['title']}"

@@ -1,0 +1,2550 @@
+{
+  "schemaVersion": 1,
+  "id": "zuozhuan",
+  "title": "春秋左傳",
+  "dynasty": "春秋",
+  "author": "左丘明（傳）",
+  "category": "jing",
+  "subcategory": "chunqiu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "左傳",
+    "春秋",
+    "編年史"
+  ],
+  "description": "依魯國十二公編年記事，詳述春秋時期政治與列國史事。",
+  "edition": "Kanripo KR1e0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1e0001",
+  "sourceRepository": "KR1e0001",
+  "sourceNote": "正文取自 Kanripo KR1e0001（https://github.com/kanripo/KR1e0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 13,
+  "coverGlyph": "春",
+  "frontmatter": "data/books/zuozhuan/frontmatter.json",
+  "searchIndex": "data/books/zuozhuan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–12 個）",
+      "file": "data/books/zuozhuan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "B 〈傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "A1.1 〈隱公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "B1.1 〈隱公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "A1.2 〈隱公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "B1.2 〈隱公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "A1.3 〈隱公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "B1.3 〈隱公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "A1.4 〈隱公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "B1.4 〈隱公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "A1.5 〈隱公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "B1.5 〈隱公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "A1.6 〈隱公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "B1.6 〈隱公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "A1.7 〈隱公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "B1.7 〈隱公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "A1.8 〈隱公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "B1.8 〈隱公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "A1.9 〈隱公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "B1.9 〈隱公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "A1.10 〈隱公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "B1.10 〈隱公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "A1.11 〈隱公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "B1.11 〈隱公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "A2.1 〈桓公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "B2.1 〈桓公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "A2.2 〈桓公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "B2.2 〈桓公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "A2.3 〈桓公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "B2.3 〈桓公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "A2.4 〈桓公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "B2.4 〈桓公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "A2.5 〈桓公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "B2.5 〈桓公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "A2.6 〈桓公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "B2.6 〈桓公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "A2.7 〈桓公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "B2.7 〈桓公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "A2.8 〈桓公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "B2.8 〈桓公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "A2.9 〈桓公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "B2.9 〈桓公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "A2.10 〈桓公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "B2.10 〈桓公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "A2.11 〈桓公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "B2.11 〈桓公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "A2.12 〈桓公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "B2.12 〈桓公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "A2.13 〈桓公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "B2.13 〈桓公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "A2.14 〈桓公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "B2.14 〈桓公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "A2.15 〈桓公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "B2.15 〈桓公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "A2.16 〈桓公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "B2.16 〈桓公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "A2.17 〈桓公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "B2.17 〈桓公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "A2.18 〈桓公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "B2.18 〈桓公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "A3.1 〈莊公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00061",
+          "title": "B3.1 〈莊公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "A3.2 〈莊公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "B3.2 〈莊公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "A3.3 〈莊公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "B3.3 〈莊公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "A3.4 〈莊公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "B3.4 〈莊公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "A3.5 〈莊公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "B3.5 〈莊公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "A3.6 〈莊公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "B3.6 〈莊公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "A3.7 〈莊公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "B3.7 〈莊公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00074",
+          "title": "A3.8 〈莊公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00075",
+          "title": "B3.8 〈莊公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00076",
+          "title": "A3.9 〈莊公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00077",
+          "title": "B3.9 〈莊公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00078",
+          "title": "A3.10 〈莊公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00079",
+          "title": "B3.10 〈莊公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00080",
+          "title": "A3.11 〈莊公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00081",
+          "title": "B3.11 〈莊公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00082",
+          "title": "A3.12 〈莊公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00083",
+          "title": "B3.12 〈莊公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00084",
+          "title": "A3.13 〈莊公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00085",
+          "title": "B3.13 〈莊公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00086",
+          "title": "A3.14 〈莊公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00087",
+          "title": "B3.14 〈莊公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00088",
+          "title": "A3.15 〈莊公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00089",
+          "title": "B3.15 〈莊公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00090",
+          "title": "A3.16 〈莊公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00091",
+          "title": "B3.16 〈莊公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00092",
+          "title": "A3.17 〈莊公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00093",
+          "title": "B3.17 〈莊公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00094",
+          "title": "A3.18 〈莊公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00095",
+          "title": "B3.18 〈莊公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00096",
+          "title": "A3.19 〈莊公十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00097",
+          "title": "B3.19 〈莊公十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00098",
+          "title": "A3.20 〈莊公二十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00099",
+          "title": "B3.20 〈莊公二十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00100",
+          "title": "A3.21 〈莊公二十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00101",
+          "title": "B3.21 〈莊公二十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00102",
+          "title": "A3.22 〈莊公二十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00103",
+          "title": "B3.22 〈莊公二十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00104",
+          "title": "A3.23 〈莊公二十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00105",
+          "title": "B3.23 〈莊公二十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00106",
+          "title": "A3.24 〈莊公二十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00107",
+          "title": "B3.24 〈莊公二十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00108",
+          "title": "A3.25 〈莊公二十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00109",
+          "title": "B3.25 〈莊公二十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00110",
+          "title": "A3.26 〈莊公二十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00111",
+          "title": "B3.26 〈莊公二十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00112",
+          "title": "A3.27 〈莊公二十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00113",
+          "title": "B3.27 〈莊公二十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00114",
+          "title": "A3.28 〈莊公二十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00115",
+          "title": "B3.28 〈莊公二十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00116",
+          "title": "A3.29 〈莊公二十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00117",
+          "title": "B3.29 〈莊公二十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00118",
+          "title": "A3.30 〈莊公三十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00119",
+          "title": "B3.30 〈莊公三十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00120",
+          "title": "A3.31 〈莊公三十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00121",
+          "title": "B3.31 〈莊公三十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00122",
+          "title": "A3.32 〈莊公三十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00123",
+          "title": "B3.32 〈莊公三十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00124",
+          "title": "A4.1 〈閔公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00125",
+          "title": "B4.1 〈閔公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00126",
+          "title": "A4.2 〈閔公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00127",
+          "title": "B4.2 〈閔公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00128",
+          "title": "A5.1 〈僖公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00129",
+          "title": "B5.1 〈僖公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00130",
+          "title": "A5.2 〈僖公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00131",
+          "title": "B5.2 〈僖公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00132",
+          "title": "A5.3 〈僖公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00133",
+          "title": "B5.3 〈僖公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00134",
+          "title": "A5.4 〈僖公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00135",
+          "title": "B5.4 〈僖公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00136",
+          "title": "A5.5 〈僖公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00137",
+          "title": "B5.5 〈僖公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00138",
+          "title": "A5.6 〈僖公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00139",
+          "title": "B5.6 〈僖公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00140",
+          "title": "A5.7 〈僖公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00141",
+          "title": "B5.7 〈僖公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00142",
+          "title": "A5.8 〈僖公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00143",
+          "title": "B5.8 〈僖公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00144",
+          "title": "A5.9 〈僖公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00145",
+          "title": "B5.9 〈僖公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00146",
+          "title": "A5.10 〈僖公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00147",
+          "title": "B5.10 〈僖公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00148",
+          "title": "A5.11 〈僖公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00149",
+          "title": "B5.11 〈僖公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00150",
+          "title": "A5.12 〈僖公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00151",
+          "title": "B5.12 〈僖公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00152",
+          "title": "A5.13 〈僖公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00153",
+          "title": "B5.13 〈僖公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00154",
+          "title": "A5.14 〈僖公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00155",
+          "title": "B5.14 〈僖公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00156",
+          "title": "A5.15 〈僖公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00157",
+          "title": "B5.15 〈僖公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00158",
+          "title": "A5.16 〈僖公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00159",
+          "title": "B5.16 〈僖公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00160",
+          "title": "A5.17 〈僖公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00161",
+          "title": "B5.17 〈僖公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00162",
+          "title": "A5.18 〈僖公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00163",
+          "title": "B5.18 〈僖公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00164",
+          "title": "A5.19 〈僖公十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00165",
+          "title": "B5.19 〈僖公十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00166",
+          "title": "A5.20 〈僖公二十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00167",
+          "title": "B5.20 〈僖公二十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00168",
+          "title": "A5.21 〈僖公二十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00169",
+          "title": "B5.21 〈僖公二十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00170",
+          "title": "A5.22 〈僖公二十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00171",
+          "title": "B5.22 〈僖公二十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00172",
+          "title": "A5.23 〈僖公二十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00173",
+          "title": "B5.23 〈僖公二十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00174",
+          "title": "A5.24 〈僖公二十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00175",
+          "title": "B5.24 〈僖公二十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00176",
+          "title": "A5.25 〈僖公二十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00177",
+          "title": "B5.25 〈僖公二十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00178",
+          "title": "A5.26 〈僖公二十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00179",
+          "title": "B5.26 〈僖公二十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00180",
+          "title": "A5.27 〈僖公二十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00181",
+          "title": "B5.27 〈僖公二十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00182",
+          "title": "A5.28 〈僖公二十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00183",
+          "title": "B5.28 〈僖公二十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00184",
+          "title": "A5.29 〈僖公二十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00185",
+          "title": "B5.29 〈僖公二十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00186",
+          "title": "A5.30 〈僖公三十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00187",
+          "title": "B5.30 〈僖公三十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00188",
+          "title": "A5.31 〈僖公三十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00189",
+          "title": "B5.31 〈僖公三十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00190",
+          "title": "A5.32 〈僖公三十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00191",
+          "title": "B5.32 〈僖公三十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00192",
+          "title": "A5.33 〈僖公三十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00193",
+          "title": "B5.33 〈僖公三十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00194",
+          "title": "A6.1 〈文公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00195",
+          "title": "B6.1 〈文公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00196",
+          "title": "A6.2 〈文公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00197",
+          "title": "B6.2 〈文公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00198",
+          "title": "A6.3 〈文公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00199",
+          "title": "B6.3 〈文公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00200",
+          "title": "A6.4 〈文公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00201",
+          "title": "B6.4 〈文公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00202",
+          "title": "A6.5 〈文公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00203",
+          "title": "B6.5 〈文公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00204",
+          "title": "A6.6 〈文公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00205",
+          "title": "B6.6 〈文公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00206",
+          "title": "A6.7 〈文公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00207",
+          "title": "B6.7 〈文公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00208",
+          "title": "A6.8 〈文公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00209",
+          "title": "B6.8 〈文公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00210",
+          "title": "A6.9 〈文公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00211",
+          "title": "B6.9 〈文公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00212",
+          "title": "A6.10 〈文公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00213",
+          "title": "B6.10 〈文公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00214",
+          "title": "A6.11 〈文公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00215",
+          "title": "B6.11 〈文公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00216",
+          "title": "A6.12 〈文公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00217",
+          "title": "B6.12 〈文公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00218",
+          "title": "A6.13 〈文公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00219",
+          "title": "B6.13 〈文公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00220",
+          "title": "A6.14 〈文公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00221",
+          "title": "B6.14 〈文公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00222",
+          "title": "A6.15 〈文公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00223",
+          "title": "B6.15 〈文公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00224",
+          "title": "A6.16 〈文公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00225",
+          "title": "B6.16 〈文公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00226",
+          "title": "A6.17 〈文公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00227",
+          "title": "B6.17 〈文公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00228",
+          "title": "A6.18 〈文公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00229",
+          "title": "B6.18 〈文公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00230",
+          "title": "A7.1 〈宣公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00231",
+          "title": "B7.1 〈宣公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00232",
+          "title": "A7.2 〈宣公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00233",
+          "title": "B7.2 〈宣公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00234",
+          "title": "A7.3 〈宣公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00235",
+          "title": "B7.3 〈宣公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00236",
+          "title": "A7.4 〈宣公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00237",
+          "title": "B7.4 〈宣公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00238",
+          "title": "A7.5 〈宣公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00239",
+          "title": "B7.5 〈宣公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00240",
+          "title": "A7.6 〈宣公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00241",
+          "title": "B7.6 〈宣公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00242",
+          "title": "A7.7 〈宣公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00243",
+          "title": "B7.7 〈宣公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00244",
+          "title": "A7.8 〈宣公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00245",
+          "title": "B7.8 〈宣公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00246",
+          "title": "A7.9 〈宣公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00247",
+          "title": "B7.9 〈宣公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00248",
+          "title": "A7.10 〈宣公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00249",
+          "title": "B7.10 〈宣公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00250",
+          "title": "A7.11 〈宣公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00251",
+          "title": "B7.11 〈宣公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00252",
+          "title": "A7.12 〈宣公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00253",
+          "title": "B7.12 〈宣公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00254",
+          "title": "A7.13 〈宣公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00255",
+          "title": "B7.13 〈宣公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00256",
+          "title": "A7.14 〈宣公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00257",
+          "title": "B7.14 〈宣公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00258",
+          "title": "A7.15 〈宣公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00259",
+          "title": "B7.15 〈宣公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00260",
+          "title": "A7.16 〈宣公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00261",
+          "title": "B7.16 〈宣公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00262",
+          "title": "A7.17 〈宣公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00263",
+          "title": "B7.17 〈宣公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00264",
+          "title": "A7.18 〈宣公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00265",
+          "title": "B7.18 〈宣公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00266",
+          "title": "A8.1 〈成公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00267",
+          "title": "B8.1 〈成公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00268",
+          "title": "A8.2 〈成公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00269",
+          "title": "B8.2 〈成公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00270",
+          "title": "A8.3 〈成公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00271",
+          "title": "B8.3 〈成公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00272",
+          "title": "A8.4 〈成公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00273",
+          "title": "B8.4 〈成公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00274",
+          "title": "A8.5 〈成公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00275",
+          "title": "B8.5 〈成公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00276",
+          "title": "A8.6 〈成公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00277",
+          "title": "B8.6 〈成公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00278",
+          "title": "A8.7 〈成公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00279",
+          "title": "B8.7 〈成公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00280",
+          "title": "A8.8 〈成公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00281",
+          "title": "B8.8 〈成公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00282",
+          "title": "A8.9 〈成公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00283",
+          "title": "B8.9 〈成公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00284",
+          "title": "A8.10 〈成公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00285",
+          "title": "B8.10 〈成公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00286",
+          "title": "A8.11 〈成公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00287",
+          "title": "B8.11 〈成公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00288",
+          "title": "A8.12 〈成公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00289",
+          "title": "B8.12 〈成公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00290",
+          "title": "A8.13 〈成公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00291",
+          "title": "B8.13 〈成公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00292",
+          "title": "A8.14 〈成公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00293",
+          "title": "B8.14 〈成公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00294",
+          "title": "A8.15 〈成公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00295",
+          "title": "B8.15 〈成公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00296",
+          "title": "A8.16 〈成公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00297",
+          "title": "B8.16 〈成公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00298",
+          "title": "A8.17 〈成公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00299",
+          "title": "B8.17 〈成公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00300",
+          "title": "A8.18 〈成公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00301",
+          "title": "B8.18 〈成公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00302",
+          "title": "A9.1 〈襄公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00303",
+          "title": "B9.1 〈襄公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00304",
+          "title": "A9.2 〈襄公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00305",
+          "title": "B9.2 〈襄公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00306",
+          "title": "A9.3 〈襄公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00307",
+          "title": "B9.3 〈襄公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00308",
+          "title": "A9.4 〈襄公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00309",
+          "title": "B9.4 〈襄公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00310",
+          "title": "A9.5 〈襄公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00311",
+          "title": "B9.5 〈襄公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00312",
+          "title": "A9.6 〈襄公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00313",
+          "title": "B9.6 〈襄公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00314",
+          "title": "A9.7 〈襄公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00315",
+          "title": "B9.7 〈襄公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00316",
+          "title": "A9.8 〈襄公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00317",
+          "title": "B9.8 〈襄公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00318",
+          "title": "A9.9 〈襄公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00319",
+          "title": "B9.9 〈襄公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00320",
+          "title": "A9.10 〈襄公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00321",
+          "title": "B9.10 〈襄公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00322",
+          "title": "A9.11 〈襄公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00323",
+          "title": "B9.11 〈襄公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00324",
+          "title": "A9.12 〈襄公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00325",
+          "title": "B9.12 〈襄公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00326",
+          "title": "A9.13 〈襄公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00327",
+          "title": "B9.13 〈襄公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00328",
+          "title": "A9.14 〈襄公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00329",
+          "title": "B9.14 〈襄公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00330",
+          "title": "A9.15 〈襄公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00331",
+          "title": "B9.15 〈襄公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00332",
+          "title": "A9.16 〈襄公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00333",
+          "title": "B9.16 〈襄公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00334",
+          "title": "A9.17 〈襄公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00335",
+          "title": "B9.17 〈襄公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00336",
+          "title": "A9.18 〈襄公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00337",
+          "title": "B9.18 〈襄公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00338",
+          "title": "A9.19 〈襄公十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00339",
+          "title": "B9.19 〈襄公十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00340",
+          "title": "A9.20 〈襄公二十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00341",
+          "title": "B9.20 〈襄公二十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00342",
+          "title": "A9.21 〈襄公二十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00343",
+          "title": "B9.21 〈襄公二十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00344",
+          "title": "A9.22 〈襄公二十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00345",
+          "title": "B9.22 〈襄公二十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00346",
+          "title": "A9.23 〈襄公二十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00347",
+          "title": "B9.23 〈襄公二十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00348",
+          "title": "A9.24 〈襄公二十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00349",
+          "title": "B9.24 〈襄公二十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00350",
+          "title": "A9.25 〈襄公二十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00351",
+          "title": "B9.25 〈襄公二十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00352",
+          "title": "A9.26 〈襄公二十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00353",
+          "title": "B9.26 〈襄公二十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00354",
+          "title": "A9.27 〈襄公二十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00355",
+          "title": "B9.27 〈襄公二十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00356",
+          "title": "A9.28 〈襄公二十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00357",
+          "title": "B9.28 〈襄公二十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00358",
+          "title": "A9.29 〈襄公二十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00359",
+          "title": "B9.29 〈襄公二十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00360",
+          "title": "A9.30 〈襄公三十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00361",
+          "title": "B9.30 〈襄公三十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00362",
+          "title": "A9.31 〈襄公三十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00363",
+          "title": "B9.31 〈襄公三十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00364",
+          "title": "A10.1 〈昭公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00365",
+          "title": "B10.1 〈昭公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00366",
+          "title": "A10.2 〈昭公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00367",
+          "title": "B10.2 〈昭公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00368",
+          "title": "A10.3 〈昭公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00369",
+          "title": "B10.3 〈昭公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00370",
+          "title": "A10.4 〈昭公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00371",
+          "title": "B10.4 〈昭公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00372",
+          "title": "A10.5 〈昭公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00373",
+          "title": "B10.5 〈昭公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00374",
+          "title": "A10.6 〈昭公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00375",
+          "title": "B10.6 〈昭公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00376",
+          "title": "A10.7 〈昭公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00377",
+          "title": "B10.7 〈昭公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00378",
+          "title": "A10.8 〈昭公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00379",
+          "title": "B10.8 〈昭公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00380",
+          "title": "A10.9 〈昭公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00381",
+          "title": "B10.9 〈昭公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00382",
+          "title": "A10.10 〈昭公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00383",
+          "title": "B10.10 〈昭公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00384",
+          "title": "A10.11 〈昭公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00385",
+          "title": "B10.11 〈昭公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00386",
+          "title": "A10.12 〈昭公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00387",
+          "title": "B10.12 〈昭公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00388",
+          "title": "A10.13 〈昭公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00389",
+          "title": "B10.13 〈昭公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00390",
+          "title": "A10.14 〈昭公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00391",
+          "title": "B10.14 〈昭公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00392",
+          "title": "A10.15 〈昭公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00393",
+          "title": "B10.15 〈昭公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00394",
+          "title": "A10.16 〈昭公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00395",
+          "title": "B10.16 〈昭公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00396",
+          "title": "A10.17 〈昭公十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00397",
+          "title": "B10.17 〈昭公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00398",
+          "title": "A10.18 〈昭公十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00399",
+          "title": "B10.18 〈昭公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00400",
+          "title": "A10.19 〈昭公十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00401",
+          "title": "B10.19 〈昭公十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00402",
+          "title": "A10.20 〈昭公二十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00403",
+          "title": "B10.20 〈昭公二十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00404",
+          "title": "A10.21 〈昭公二十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00405",
+          "title": "B10.21 〈昭公二十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00406",
+          "title": "A10.22 〈昭公二十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00407",
+          "title": "B10.22 〈昭公二十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00408",
+          "title": "A10.23 〈昭公二十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00409",
+          "title": "B10.23 〈昭公二十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00410",
+          "title": "A10.24 〈昭公二十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00411",
+          "title": "B10.24 〈昭公二十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00412",
+          "title": "A10.25 〈昭公二十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00413",
+          "title": "B10.25 〈昭公二十五年傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00414",
+          "title": "A10.26 〈昭公二十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00415",
+          "title": "B10.26 〈昭公二十六年傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00416",
+          "title": "A10.27 〈昭公二十七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00417",
+          "title": "B10.27 〈昭公二十七年傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00418",
+          "title": "A10.28 〈昭公二十八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00419",
+          "title": "B10.28 〈昭公二十八年傳〉",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00420",
+          "title": "A10.29 〈昭公二十九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00421",
+          "title": "B10.29 〈昭公二十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00422",
+          "title": "A10.30 〈昭公三十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00423",
+          "title": "B10.30 〈昭公三十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00424",
+          "title": "A10.31 〈昭公三十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00425",
+          "title": "B10.31 〈昭公三十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00426",
+          "title": "A10.32 〈昭公三十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00427",
+          "title": "B10.32 〈昭公三十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00428",
+          "title": "A11.1 〈定公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00429",
+          "title": "B11.1 〈定公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00430",
+          "title": "A11.2 〈定公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00431",
+          "title": "B11.2 〈定公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00432",
+          "title": "A11.3 〈定公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00433",
+          "title": "B11.3 〈定公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00434",
+          "title": "A11.4 〈定公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00435",
+          "title": "B11.4 〈定公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00436",
+          "title": "A11.5 〈定公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00437",
+          "title": "B11.5 〈定公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00438",
+          "title": "A11.6 〈定公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00439",
+          "title": "B11.6 〈定公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00440",
+          "title": "A11.7 〈定公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00441",
+          "title": "B11.7 〈定公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00442",
+          "title": "A11.8 〈定公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00443",
+          "title": "B11.8 〈定公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00444",
+          "title": "A11.9 〈定公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00445",
+          "title": "B11.9 〈定公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00446",
+          "title": "A11.10 〈定公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00447",
+          "title": "B11.10 〈定公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00448",
+          "title": "A11.11 〈定公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00449",
+          "title": "B11.11 〈定公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00450",
+          "title": "A11.12 〈定公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00451",
+          "title": "B11.12 〈定公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00452",
+          "title": "A11.13 〈定公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00453",
+          "title": "B11.13 〈定公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00454",
+          "title": "A11.14 〈定公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00455",
+          "title": "B11.14 〈定公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00456",
+          "title": "A11.15 〈定公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00457",
+          "title": "B11.15 〈定公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00458",
+          "title": "A12.1 〈哀公元年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00459",
+          "title": "B12.1 〈哀公元年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00460",
+          "title": "A12.2 〈哀公二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00461",
+          "title": "B12.2 〈哀公二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00462",
+          "title": "A12.3 〈哀公三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00463",
+          "title": "B12.3 〈哀公三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00464",
+          "title": "A12.4 〈哀公四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00465",
+          "title": "B12.4 〈哀公四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00466",
+          "title": "A12.5 〈哀公五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00467",
+          "title": "B12.5 〈哀公五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00468",
+          "title": "A12.6 〈哀公六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00469",
+          "title": "B12.6 〈哀公六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00470",
+          "title": "A12.7 〈哀公七年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00471",
+          "title": "B12.7 〈哀公七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00472",
+          "title": "A12.8 〈哀公八年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00473",
+          "title": "B12.8 〈哀公八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00474",
+          "title": "A12.9 〈哀公九年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00475",
+          "title": "B12.9 〈哀公九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00476",
+          "title": "A12.10 〈哀公十年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00477",
+          "title": "B12.10 〈哀公十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00478",
+          "title": "A12.11 〈哀公十一年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00479",
+          "title": "B12.11 〈哀公十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00480",
+          "title": "A12.12 〈哀公十二年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00481",
+          "title": "B12.12 〈哀公十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00482",
+          "title": "A12.13 〈哀公十三年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00483",
+          "title": "B12.13 〈哀公十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00484",
+          "title": "A12.14 〈哀公十四年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00485",
+          "title": "B12.14 〈哀公十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00486",
+          "title": "A12.15 〈哀公十五年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00487",
+          "title": "B12.15 〈哀公十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00488",
+          "title": "A12.16 〈哀公十六年〉經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00489",
+          "title": "B12.16 〈哀公十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00490",
+          "title": "B12.17 〈哀公十七年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00491",
+          "title": "B12.18 〈哀公十八年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00492",
+          "title": "B12.19 〈哀公十九年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00493",
+          "title": "B12.20 〈哀公二十年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00494",
+          "title": "B12.21 〈哀公二十一年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00495",
+          "title": "B12.22 〈哀公二十二年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00496",
+          "title": "B12.23 〈哀公二十三年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00497",
+          "title": "B12.24 〈哀公二十四年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00498",
+          "title": "B12.25 〈哀公二十五年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00499",
+          "title": "B12.26 〈哀公二十六年〉傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00500",
+          "title": "B12.27 〈哀公二十七年〉傳",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 500,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

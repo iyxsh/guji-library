@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "id": "yuanqu",
+  "title": "元曲",
+  "dynasty": "元",
+  "author": "元代曲家",
+  "category": "ji",
+  "subcategory": "ciqu",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "元曲",
+    "大型總集"
+  ],
+  "description": "輯錄元代散曲與劇曲曲文。本站按源數據順序每千首在線分編，分編不作原書卷次。",
+  "longDescription": "輯錄元代散曲與劇曲曲文。本站按源數據順序每千首在線分編，分編不作原書卷次。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E5%85%83%E6%9B%B2",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 125,
+  "coverGlyph": "元",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/yuanqu/frontmatter.json",
+  "searchIndex": "data/books/yuanqu/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "在線分編 001（作品 1–11057）",
+      "file": "data/books/yuanqu/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-003",
+          "title": "作品 201–300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-004",
+          "title": "作品 301–400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-005",
+          "title": "作品 401–500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-006",
+          "title": "作品 501–600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-007",
+          "title": "作品 601–700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-008",
+          "title": "作品 701–800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-009",
+          "title": "作品 801–900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-010",
+          "title": "作品 901–1000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-011",
+          "title": "作品 1001–1100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-012",
+          "title": "作品 1101–1200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-013",
+          "title": "作品 1201–1300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-014",
+          "title": "作品 1301–1400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-015",
+          "title": "作品 1401–1500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-016",
+          "title": "作品 1501–1600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-017",
+          "title": "作品 1601–1700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-018",
+          "title": "作品 1701–1800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-019",
+          "title": "作品 1801–1900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-020",
+          "title": "作品 1901–2000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-021",
+          "title": "作品 2001–2100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-022",
+          "title": "作品 2101–2200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-023",
+          "title": "作品 2201–2300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-024",
+          "title": "作品 2301–2400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-025",
+          "title": "作品 2401–2500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-026",
+          "title": "作品 2501–2600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-027",
+          "title": "作品 2601–2700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-028",
+          "title": "作品 2701–2800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-029",
+          "title": "作品 2801–2900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-030",
+          "title": "作品 2901–3000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-031",
+          "title": "作品 3001–3100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-032",
+          "title": "作品 3101–3200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-033",
+          "title": "作品 3201–3300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-034",
+          "title": "作品 3301–3400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-035",
+          "title": "作品 3401–3500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-036",
+          "title": "作品 3501–3600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-037",
+          "title": "作品 3601–3700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-038",
+          "title": "作品 3701–3800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-039",
+          "title": "作品 3801–3900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-040",
+          "title": "作品 3901–4000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-041",
+          "title": "作品 4001–4100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-042",
+          "title": "作品 4101–4200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-043",
+          "title": "作品 4201–4300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-044",
+          "title": "作品 4301–4400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-045",
+          "title": "作品 4401–4500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-046",
+          "title": "作品 4501–4600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-047",
+          "title": "作品 4601–4700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-048",
+          "title": "作品 4701–4800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-049",
+          "title": "作品 4801–4900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-050",
+          "title": "作品 4901–5000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-051",
+          "title": "作品 5001–5100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-052",
+          "title": "作品 5101–5200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-053",
+          "title": "作品 5201–5300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-054",
+          "title": "作品 5301–5400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-055",
+          "title": "作品 5401–5500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-056",
+          "title": "作品 5501–5600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-057",
+          "title": "作品 5601–5700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-058",
+          "title": "作品 5701–5800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-059",
+          "title": "作品 5801–5900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-060",
+          "title": "作品 5901–6000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-061",
+          "title": "作品 6001–6100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-062",
+          "title": "作品 6101–6200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-063",
+          "title": "作品 6201–6300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-064",
+          "title": "作品 6301–6400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-065",
+          "title": "作品 6401–6500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-066",
+          "title": "作品 6501–6600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-067",
+          "title": "作品 6601–6700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-068",
+          "title": "作品 6701–6800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-069",
+          "title": "作品 6801–6900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-070",
+          "title": "作品 6901–7000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-071",
+          "title": "作品 7001–7100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-072",
+          "title": "作品 7101–7200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-073",
+          "title": "作品 7201–7300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-074",
+          "title": "作品 7301–7400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-075",
+          "title": "作品 7401–7500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-076",
+          "title": "作品 7501–7600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-077",
+          "title": "作品 7601–7700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-078",
+          "title": "作品 7701–7800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-079",
+          "title": "作品 7801–7900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-080",
+          "title": "作品 7901–8000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-081",
+          "title": "作品 8001–8100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-082",
+          "title": "作品 8101–8200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-083",
+          "title": "作品 8201–8300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-084",
+          "title": "作品 8301–8400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-085",
+          "title": "作品 8401–8500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-086",
+          "title": "作品 8501–8600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-087",
+          "title": "作品 8601–8700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-088",
+          "title": "作品 8701–8800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-089",
+          "title": "作品 8801–8900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-090",
+          "title": "作品 8901–9000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-091",
+          "title": "作品 9001–9100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-092",
+          "title": "作品 9101–9200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-093",
+          "title": "作品 9201–9300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-094",
+          "title": "作品 9301–9400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-095",
+          "title": "作品 9401–9500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-096",
+          "title": "作品 9501–9600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-097",
+          "title": "作品 9601–9700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-098",
+          "title": "作品 9701–9800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-099",
+          "title": "作品 9801–9900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-100",
+          "title": "作品 9901–10000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-101",
+          "title": "作品 10001–10100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-102",
+          "title": "作品 10101–10200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-103",
+          "title": "作品 10201–10300",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-104",
+          "title": "作品 10301–10400",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-105",
+          "title": "作品 10401–10500",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-106",
+          "title": "作品 10501–10600",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-107",
+          "title": "作品 10601–10700",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-108",
+          "title": "作品 10701–10800",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-109",
+          "title": "作品 10801–10900",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-110",
+          "title": "作品 10901–11000",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-111",
+          "title": "作品 11001–11056",
+          "entryCount": 56
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "excludedEmptyRecords": 1,
+  "stats": {
+    "volumes": 1,
+    "sections": 111,
+    "entries": 11056,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

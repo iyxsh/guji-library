@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "shenglvqimeng",
+  "title": "聲律啟蒙",
+  "dynasty": "清",
+  "author": "車萬育",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education",
+    "literature"
+  ],
+  "tags": [
+    "蒙學",
+    "聲律",
+    "對仗"
+  ],
+  "description": "按韻編排的聲律對仗蒙學讀本，供習作詩文者誦習。",
+  "longDescription": "《聲律啓蒙》是訓練兒童應對，掌握聲韻格律的啓蒙讀物。按韻分編，包羅天文、地理、花木、鳥獸、人物、器物等的虛實應對。從單字對到雙字對，三字對、五字對、七字對到十一字對，聲韻協調，琅琅上口，從中得到語音、詞彙、修辭的訓練。從單字到多字的層層屬對，讀起來，如唱歌般。較之其它全用三言、四言句式更見韻味。這類讀物，在啓蒙讀物中獨具一格，經久不衰。明清以來，如《訓蒙駢句》、《笠翁對韻》等書，都是採用這種方式編寫，並得以廣泛流傳。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 110,
+  "coverGlyph": "聲",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/shenglvqimeng/frontmatter.json",
+  "searchIndex": "data/books/shenglvqimeng/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "上卷",
+      "file": "data/books/shenglvqimeng/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "一 東",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-002",
+          "title": "二 冬",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-003",
+          "title": "三 江",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-004",
+          "title": "四 支",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-005",
+          "title": "五 微",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-006",
+          "title": "六 魚",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-007",
+          "title": "七 虞",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-008",
+          "title": "八 齊",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-009",
+          "title": "九 佳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-010",
+          "title": "十 灰",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-011",
+          "title": "十一 真",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-012",
+          "title": "十二 文",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-013",
+          "title": "十三 元",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-014",
+          "title": "十四 寒",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-001-015",
+          "title": "十五 刪",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-002",
+      "title": "下卷",
+      "file": "data/books/shenglvqimeng/volumes/vol-002.json",
+      "sections": [
+        {
+          "id": "sec-002-001",
+          "title": "一 先",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-002",
+          "title": "二 蕭",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-003",
+          "title": "三 餚",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-004",
+          "title": "四 豪",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-005",
+          "title": "五 歌",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-006",
+          "title": "六 麻",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-007",
+          "title": "七 陽",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-008",
+          "title": "八 庚",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-009",
+          "title": "九 青",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-010",
+          "title": "十 蒸",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-011",
+          "title": "十一 尤",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-012",
+          "title": "十二 侵",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-013",
+          "title": "十三 覃",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-014",
+          "title": "十四 鹽",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-002-015",
+          "title": "十五 鹹",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 2,
+    "sections": 30,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}

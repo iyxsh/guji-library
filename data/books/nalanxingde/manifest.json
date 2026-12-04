@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "nalanxingde",
+  "title": "納蘭性德詩集",
+  "dynasty": "清",
+  "author": "納蘭性德",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "literature"
+  ],
+  "tags": [
+    "清代詩詞",
+    "別集"
+  ],
+  "description": "輯錄納蘭性德詩詞作品，保留源數據篇目與注釋。",
+  "longDescription": "輯錄納蘭性德詩詞作品，保留源數據篇目與注釋。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 119,
+  "coverGlyph": "納",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/nalanxingde/frontmatter.json",
+  "searchIndex": "data/books/nalanxingde/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/nalanxingde/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–100",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-002",
+          "title": "作品 101–200",
+          "entryCount": 100
+        },
+        {
+          "id": "sec-001-003",
+          "title": "作品 201–258",
+          "entryCount": 58
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 258,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

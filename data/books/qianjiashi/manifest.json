@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "qianjiashi",
+  "title": "千家詩",
+  "dynasty": "宋",
+  "author": "舊題劉克莊",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature",
+    "education"
+  ],
+  "tags": [
+    "詩歌總集",
+    "蒙學"
+  ],
+  "description": "流傳廣泛的唐宋詩歌選本，按源數據詩體分組呈現。",
+  "longDescription": "流傳廣泛的唐宋詩歌選本，按源數據詩體分組呈現。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 115,
+  "coverGlyph": "千",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/qianjiashi/frontmatter.json",
+  "searchIndex": "data/books/qianjiashi/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/qianjiashi/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "五言絕句",
+          "entryCount": 39
+        },
+        {
+          "id": "sec-001-002",
+          "title": "五言律詩",
+          "entryCount": 45
+        },
+        {
+          "id": "sec-001-003",
+          "title": "七言絕句",
+          "entryCount": 94
+        },
+        {
+          "id": "sec-001-004",
+          "title": "七言律詩",
+          "entryCount": 48
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 226,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

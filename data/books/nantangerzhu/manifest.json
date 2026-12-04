@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "nantangerzhu",
+  "title": "南唐二主詞",
+  "dynasty": "南唐",
+  "author": "李璟、李煜",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "詞集",
+    "南唐"
+  ],
+  "description": "輯錄南唐中主李璟、後主李煜詞作，附源數據注釋。",
+  "longDescription": "輯錄南唐中主李璟、後主李煜詞作，附源數據注釋。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E4%BA%94%E4%BB%A3%E8%AF%97%E8%AF%8D",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "poetry",
+  "featured": false,
+  "order": 122,
+  "coverGlyph": "南",
+  "sectionLabel": "篇",
+  "entryLabel": "首",
+  "frontmatter": "data/books/nantangerzhu/frontmatter.json",
+  "searchIndex": "data/books/nantangerzhu/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/nantangerzhu/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "作品 1–45",
+          "entryCount": 45
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 45,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "首"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "qianziwen",
+  "title": "千字文",
+  "dynasty": "南朝梁",
+  "author": "周興嗣",
+  "category": "zi",
+  "subcategory": "mengxue",
+  "topics": [
+    "classics",
+    "education"
+  ],
+  "tags": [
+    "蒙學",
+    "韻文"
+  ],
+  "description": "以一千個不重複漢字編成的四字韻語蒙學讀本。",
+  "longDescription": "以一千個不重複漢字編成的四字韻語蒙學讀本。",
+  "edition": "chinese-poetry 開放 JSON 整理本",
+  "sourceNote": "文本據 chinese-poetry/chinese-poetry 開放數據導入（MIT）；原項目註明數據來源於互聯網。本站僅作結構化與呈現，未逐字校勘，引用請核對通行本。",
+  "sourceUrl": "https://github.com/chinese-poetry/chinese-poetry/tree/master/%E8%92%99%E5%AD%A6",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "presentation": "prose",
+  "featured": false,
+  "order": 108,
+  "coverGlyph": "千",
+  "sectionLabel": "篇",
+  "entryLabel": "條",
+  "frontmatter": "data/books/qianziwen/frontmatter.json",
+  "searchIndex": "data/books/qianziwen/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-001",
+      "title": "全書",
+      "file": "data/books/qianziwen/volumes/vol-001.json",
+      "sections": [
+        {
+          "id": "sec-001-001",
+          "title": "千字文",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "downloads": [],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "篇",
+    "entryLabel": "條"
+  }
+}
