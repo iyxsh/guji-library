@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "kaitianchuanxinji",
+  "title": "開天傳信記",
+  "dynasty": "唐",
+  "author": "鄭綮",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "開元天寶",
+    "唐代筆記",
+    "鄭綮"
+  ],
+  "description": "記錄開元、天寶年間宮廷故事與朝野傳聞的筆記。",
+  "edition": "Kanripo KR3l0113 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0113",
+  "sourceRepository": "KR3l0113",
+  "sourceNote": "正文取自 Kanripo KR3l0113（https://github.com/kanripo/KR3l0113）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 274,
+  "coverGlyph": "開",
+  "frontmatter": "data/books/kaitianchuanxinji/frontmatter.json",
+  "searchIndex": "data/books/kaitianchuanxinji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/kaitianchuanxinji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "開天傳信記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "開天傳信記 開天傳信記",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

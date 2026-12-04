@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "benyu",
+  "title": "本語",
+  "dynasty": "明",
+  "author": "高拱",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "明代思想",
+    "經義",
+    "高拱"
+  ],
+  "description": "辨析經義、性理、政治與學術問題的明代思想著作。",
+  "edition": "Kanripo KR3j0022 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0022",
+  "sourceRepository": "KR3j0022",
+  "sourceNote": "正文取自 Kanripo KR3j0022（https://github.com/kanripo/KR3j0022）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 260,
+  "coverGlyph": "本",
+  "frontmatter": "data/books/benyu/frontmatter.json",
+  "searchIndex": "data/books/benyu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/benyu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "本語 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "本語 自序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "本語 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "本語 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "本語 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "本語 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "本語 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "本語 卷六",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

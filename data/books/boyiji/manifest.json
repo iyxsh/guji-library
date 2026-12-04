@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "boyiji",
+  "title": "博異記",
+  "dynasty": "唐",
+  "author": "鄭還古",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "唐傳奇",
+    "志怪",
+    "鄭還古"
+  ],
+  "description": "記述神仙、鬼怪與奇異人物的唐代志怪傳奇集。",
+  "edition": "Kanripo KR3l0105 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0105",
+  "sourceRepository": "KR3l0105",
+  "sourceNote": "正文取自 Kanripo KR3l0105（https://github.com/kanripo/KR3l0105）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 269,
+  "coverGlyph": "博",
+  "frontmatter": "data/books/boyiji/frontmatter.json",
+  "searchIndex": "data/books/boyiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/boyiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "博異記 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "博異記",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

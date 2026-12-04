@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "shangshugushi",
+  "title": "尚書故實",
+  "dynasty": "唐",
+  "author": "李綽",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "唐代筆記",
+    "掌故",
+    "李綽"
+  ],
+  "description": "記錄唐代人物談話、藝文掌故與書畫收藏見聞的筆記。",
+  "edition": "Kanripo KR3j0084 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0084",
+  "sourceRepository": "KR3j0084",
+  "sourceNote": "正文取自 Kanripo KR3j0084（https://github.com/kanripo/KR3j0084）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 265,
+  "coverGlyph": "尚",
+  "frontmatter": "data/books/shangshugushi/frontmatter.json",
+  "searchIndex": "data/books/shangshugushi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/shangshugushi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "尚書故實 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "尚書故實 尚書故實",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

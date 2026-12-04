@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "shenmengzi",
+  "title": "伸蒙子",
+  "dynasty": "唐",
+  "author": "林慎思",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "儒家",
+    "子書",
+    "林慎思"
+  ],
+  "description": "以問答論辯闡明儒學、政治與修身問題的唐代子書。",
+  "edition": "Kanripo KR3a0018 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0018",
+  "sourceRepository": "KR3a0018",
+  "sourceNote": "正文取自 Kanripo KR3a0018（https://github.com/kanripo/KR3a0018）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 251,
+  "coverGlyph": "伸",
+  "frontmatter": "data/books/shenmengzi/frontmatter.json",
+  "searchIndex": "data/books/shenmengzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/shenmengzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "伸蒙子 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "伸蒙子 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "伸蒙子 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "伸蒙子 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "伸蒙子 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

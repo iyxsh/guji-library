@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "source",
+      "title": "底本與在線分編說明",
+      "navTitle": "底本說明",
+      "html": "\n<div class=\"eyebrow\">底　本</div>\n<h2 class=\"ptitle\">底本與在線分編說明</h2>\n<div class=\"psub\">Kanripo · KR4c0027</div>\n<div class=\"prose\">\n<p>本書文字取自 <a href=\"https://github.com/kanripo/KR4c0027\">Kanripo KR4c0027</a> 的 Readme.org 目次及 KR*.txt 原始文件，保留目次順序與原文件全部正文。</p>\n<p>整理時僅移除 Org 元數據、頁碼標記、段落符號與編輯注釋行，並依目次標題切分同文件內的篇章；未作內容概括或補寫。</p>\n<p>每 20 個原始文件合成一個「在線分編」，僅供網站閱讀與檢索，不對應原書卷次。</p>\n<p>古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。</p>\n</div>\n"
+    }
+  ]
+}

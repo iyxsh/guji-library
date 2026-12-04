@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "maoshizhishuo",
+  "title": "毛詩指說",
+  "dynasty": "唐",
+  "author": "成伯璵",
+  "category": "jing",
+  "subcategory": "shi",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "詩經",
+    "毛詩",
+    "成伯璵"
+  ],
+  "description": "總論《毛詩》篇義、詩序、風雅正變與學詩方法的唐代經說。",
+  "edition": "Kanripo KR1c0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1c0007",
+  "sourceRepository": "KR1c0007",
+  "sourceNote": "正文取自 Kanripo KR1c0007（https://github.com/kanripo/KR1c0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 240,
+  "coverGlyph": "毛",
+  "frontmatter": "data/books/maoshizhishuo/frontmatter.json",
+  "searchIndex": "data/books/maoshizhishuo/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/maoshizhishuo/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "毛詩指說 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "毛詩指說 毛詩指說",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

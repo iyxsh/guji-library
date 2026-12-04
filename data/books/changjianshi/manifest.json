@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "changjianshi",
+  "title": "常建詩",
+  "dynasty": "唐",
+  "author": "常建",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "常建",
+    "唐詩",
+    "山水詩"
+  ],
+  "description": "常建詩集，以山水清境、邊塞行旅與送別之作著稱。",
+  "edition": "Kanripo KR4c0024 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0024",
+  "sourceRepository": "KR4c0024",
+  "sourceNote": "正文取自 Kanripo KR4c0024（https://github.com/kanripo/KR4c0024）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 279,
+  "coverGlyph": "常",
+  "frontmatter": "data/books/changjianshi/frontmatter.json",
+  "searchIndex": "data/books/changjianshi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/changjianshi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "常建詩 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "常建詩 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "常建詩 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "常建詩 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "常建詩 附録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

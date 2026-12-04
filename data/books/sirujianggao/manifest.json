@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "sirujianggao",
+  "title": "四如講稿",
+  "dynasty": "南宋",
+  "author": "黃仲元",
+  "category": "jing",
+  "subcategory": "sishu",
+  "topics": [
+    "classics",
+    "thought",
+    "education"
+  ],
+  "tags": [
+    "四書",
+    "講學",
+    "黃仲元"
+  ],
+  "description": "以講學形式闡發四書義理與修身為學之要的南宋經說。",
+  "edition": "Kanripo KR1g0010 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0010",
+  "sourceRepository": "KR1g0010",
+  "sourceNote": "正文取自 Kanripo KR1g0010（https://github.com/kanripo/KR1g0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 246,
+  "coverGlyph": "四",
+  "frontmatter": "data/books/sirujianggao/frontmatter.json",
+  "searchIndex": "data/books/sirujianggao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/sirujianggao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "四如講稿 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "四如講稿 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "四如講稿 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "四如講稿 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "四如講稿 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "四如講稿 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "四如講稿 卷六",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

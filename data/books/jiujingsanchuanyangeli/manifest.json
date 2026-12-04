@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "jiujingsanchuanyangeli",
+  "title": "九經三傳沿革例",
+  "dynasty": "南宋",
+  "author": "岳珂",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "九經",
+    "版本",
+    "岳珂"
+  ],
+  "description": "考述九經三傳版本、刊刻、文字與注疏體例的宋代經學著作。",
+  "edition": "Kanripo KR1g0008 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0008",
+  "sourceRepository": "KR1g0008",
+  "sourceNote": "正文取自 Kanripo KR1g0008（https://github.com/kanripo/KR1g0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 244,
+  "coverGlyph": "九",
+  "frontmatter": "data/books/jiujingsanchuanyangeli/frontmatter.json",
+  "searchIndex": "data/books/jiujingsanchuanyangeli/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/jiujingsanchuanyangeli/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "九經三傳沿革例 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "九經三傳沿革例 九經三傳沿革例",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

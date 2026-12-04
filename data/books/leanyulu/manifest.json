@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "leanyulu",
+  "title": "樂菴語錄",
+  "dynasty": "南宋",
+  "author": "李衡撰；龔昱輯",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "語錄",
+    "講學",
+    "李衡"
+  ],
+  "description": "輯錄李衡講學與日常問答，涉及儒學、修身及處世見解。",
+  "edition": "Kanripo KR3j0020 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0020",
+  "sourceRepository": "KR3j0020",
+  "sourceNote": "正文取自 Kanripo KR3j0020（https://github.com/kanripo/KR3j0020）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 259,
+  "coverGlyph": "樂",
+  "frontmatter": "data/books/leanyulu/frontmatter.json",
+  "searchIndex": "data/books/leanyulu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–8 個）",
+      "file": "data/books/leanyulu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "樂菴語錄 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "樂菴語錄 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "樂菴語錄 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "樂菴語錄 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "樂菴語錄 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "樂菴語錄 宋史本傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "樂菴語錄 後序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "樂菴語錄 後跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

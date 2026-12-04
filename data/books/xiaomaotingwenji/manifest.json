@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "xiaomaotingwenji",
+  "title": "蕭茂挺文集",
+  "dynasty": "唐",
+  "author": "蕭穎士",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "蕭穎士",
+    "唐代古文",
+    "別集"
+  ],
+  "description": "蕭穎士詩文別集，保存賦、序、論、書與碑銘作品。",
+  "edition": "Kanripo KR4c0035 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0035",
+  "sourceRepository": "KR4c0035",
+  "sourceNote": "正文取自 Kanripo KR4c0035（https://github.com/kanripo/KR4c0035）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 286,
+  "coverGlyph": "蕭",
+  "frontmatter": "data/books/xiaomaotingwenji/frontmatter.json",
+  "searchIndex": "data/books/xiaomaotingwenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/xiaomaotingwenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "蕭茂挺文集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "蕭茂挺文集 蕭茂挺文集",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

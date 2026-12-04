@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "chuyan",
+  "title": "芻言",
+  "dynasty": "南宋",
+  "author": "崔敦禮",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "治學",
+    "修身",
+    "崔敦禮"
+  ],
+  "description": "分篇論述修身、治學、處世與為政道理的宋代子書。",
+  "edition": "Kanripo KR3j0019 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0019",
+  "sourceRepository": "KR3j0019",
+  "sourceNote": "正文取自 Kanripo KR3j0019（https://github.com/kanripo/KR3j0019）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 258,
+  "coverGlyph": "芻",
+  "frontmatter": "data/books/chuyan/frontmatter.json",
+  "searchIndex": "data/books/chuyan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/chuyan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "芻言 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "芻言 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "芻言 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "芻言 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

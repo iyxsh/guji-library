@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "chuguangxishiji",
+  "title": "儲光羲詩集",
+  "dynasty": "唐",
+  "author": "儲光羲",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "儲光羲",
+    "田園詩",
+    "唐詩"
+  ],
+  "description": "儲光羲詩集，多寫田園、山水、行旅與隱逸情懷。",
+  "edition": "Kanripo KR4c0026 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0026",
+  "sourceRepository": "KR4c0026",
+  "sourceNote": "正文取自 Kanripo KR4c0026（https://github.com/kanripo/KR4c0026）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 280,
+  "coverGlyph": "儲",
+  "frontmatter": "data/books/chuguangxishiji/frontmatter.json",
+  "searchIndex": "data/books/chuguangxishiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/chuguangxishiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "儲光羲詩集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "儲光羲詩集 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "儲光羲詩集 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "儲光羲詩集 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "儲光羲詩集 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "儲光羲詩集 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "儲光羲詩集 卷五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

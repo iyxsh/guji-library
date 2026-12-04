@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zongxuanji",
+  "title": "宗玄集",
+  "dynasty": "唐",
+  "author": "吳筠",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "religion"
+  ],
+  "tags": [
+    "吳筠",
+    "道教文學",
+    "別集"
+  ],
+  "description": "吳筠詩文別集，兼融道教思想、山水詠懷與政論文章。",
+  "edition": "Kanripo KR4c0030 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0030",
+  "sourceRepository": "KR4c0030",
+  "sourceNote": "正文取自 Kanripo KR4c0030（https://github.com/kanripo/KR4c0030）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 283,
+  "coverGlyph": "宗",
+  "frontmatter": "data/books/zongxuanji/frontmatter.json",
+  "searchIndex": "data/books/zongxuanji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–9 個）",
+      "file": "data/books/zongxuanji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "宗玄集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "宗玄集 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "宗玄集 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "宗玄集 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "宗玄集 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "宗玄集 别錄  玄綱論",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "宗玄集 别録  南統大君内丹九章經",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "宗玄集 吴尊師傳",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "宗玄集 宗玄集原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "宗玄集 宗玄集跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 10,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

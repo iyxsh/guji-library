@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "mosou",
+  "title": "墨藪",
+  "dynasty": "唐",
+  "author": "韋續",
+  "category": "zi",
+  "subcategory": "yishu",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "書法",
+    "書論",
+    "韋續"
+  ],
+  "description": "彙輯書體源流、筆法、書家與法帖考釋的書學文獻。",
+  "edition": "Kanripo KR3h0011 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3h0011",
+  "sourceRepository": "KR3h0011",
+  "sourceNote": "正文取自 Kanripo KR3h0011（https://github.com/kanripo/KR3h0011）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 255,
+  "coverGlyph": "墨",
+  "frontmatter": "data/books/mosou/frontmatter.json",
+  "searchIndex": "data/books/mosou/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/mosou/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "墨藪 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "墨藪 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "墨藪 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "墨藪 法帖音釋刊誤",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "墨藪 法帖音釋刋誤跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

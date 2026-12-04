@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "zixiaji",
+  "title": "資暇集",
+  "dynasty": "唐",
+  "author": "李匡乂",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology",
+    "history"
+  ],
+  "tags": [
+    "唐代筆記",
+    "考據",
+    "李匡乂"
+  ],
+  "description": "考辨名物、文字、典制與社會風俗的唐代雜考筆記。",
+  "edition": "Kanripo KR3j0026 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0026",
+  "sourceRepository": "KR3j0026",
+  "sourceNote": "正文取自 Kanripo KR3j0026（https://github.com/kanripo/KR3j0026）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 261,
+  "coverGlyph": "資",
+  "frontmatter": "data/books/zixiaji/frontmatter.json",
+  "searchIndex": "data/books/zixiaji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/zixiaji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "資暇集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "資暇集 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "資暇集 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "資暇集 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

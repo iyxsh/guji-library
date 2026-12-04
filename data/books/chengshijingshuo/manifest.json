@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "chengshijingshuo",
+  "title": "程氏經說",
+  "dynasty": "北宋",
+  "author": "程頤",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "程頤",
+    "理學",
+    "經學"
+  ],
+  "description": "彙存程頤解說《易》《詩》《書》《春秋》等經典的著述。",
+  "edition": "Kanripo KR1g0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0005",
+  "sourceRepository": "KR1g0005",
+  "sourceNote": "正文取自 Kanripo KR1g0005（https://github.com/kanripo/KR1g0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 243,
+  "coverGlyph": "程",
+  "frontmatter": "data/books/chengshijingshuo/frontmatter.json",
+  "searchIndex": "data/books/chengshijingshuo/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–8 個）",
+      "file": "data/books/chengshijingshuo/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "程氏經說 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "程氏經說 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "程氏經說 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "程氏經說 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "程氏經說 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "程氏經說 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "程氏經說 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "程氏經說 卷七",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

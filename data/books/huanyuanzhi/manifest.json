@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "huanyuanzhi",
+  "title": "還冤志",
+  "dynasty": "北齊",
+  "author": "顏之推",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature",
+    "religion"
+  ],
+  "tags": [
+    "志怪",
+    "報應",
+    "顏之推"
+  ],
+  "description": "輯錄冤報、冥報與善惡報應故事的古代志怪著作。",
+  "edition": "Kanripo KR3l0103 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0103",
+  "sourceRepository": "KR3l0103",
+  "sourceNote": "正文取自 Kanripo KR3l0103（https://github.com/kanripo/KR3l0103）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 267,
+  "coverGlyph": "還",
+  "frontmatter": "data/books/huanyuanzhi/frontmatter.json",
+  "searchIndex": "data/books/huanyuanzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/huanyuanzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "還冤志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "還冤志 還寃志",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

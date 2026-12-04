@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zhushutongjian",
+  "title": "竹書統箋",
+  "dynasty": "清",
+  "author": "徐文靖",
+  "category": "shi",
+  "subcategory": "biannian",
+  "topics": [
+    "classics",
+    "history",
+    "philology"
+  ],
+  "tags": [
+    "竹書紀年",
+    "編年史",
+    "徐文靖"
+  ],
+  "description": "箋釋《竹書紀年》並考證古史年代、地理與相關典籍異文。",
+  "edition": "Kanripo KR2b0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2b0002",
+  "sourceRepository": "KR2b0002",
+  "sourceNote": "正文取自 Kanripo KR2b0002（https://github.com/kanripo/KR2b0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 247,
+  "coverGlyph": "竹",
+  "frontmatter": "data/books/zhushutongjian/frontmatter.json",
+  "searchIndex": "data/books/zhushutongjian/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–15 個）",
+      "file": "data/books/zhushutongjian/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "竹書統箋 目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "竹書統箋 凡例",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "竹書統箋 卷首上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "竹書統箋 卷首下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "竹書統箋 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "竹書統箋 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "竹書統箋 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "竹書統箋 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "竹書統箋 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "竹書統箋 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "竹書統箋 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "竹書統箋 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "竹書統箋 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "竹書統箋 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "竹書統箋 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "竹書統箋 卷十二",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 16,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
