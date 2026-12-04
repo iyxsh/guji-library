@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="稽古文庫：按經史子集分類、支持全文檢索與分卷閱讀的開放古籍庫。現藏《說文解字》全文及段玉裁注。">
+  <meta name="theme-color" content="#25271f">
+  <title>稽古文庫 · 開放古籍閱覽室</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#collection">跳至館藏</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="library-brand" href="index.html" aria-label="稽古文庫首頁">
+        <span class="brand-seal" aria-hidden="true">稽古</span>
+        <span><strong>稽古文庫</strong><small>JI GU DIGITAL LIBRARY</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主導航">
+        <a href="#collection">館藏</a>
+        <a href="#categories">分類</a>
+        <a href="#about">關於</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">典籍有敘 · 古今可讀</p>
+          <h1>聚歷代典籍，<br>便今日查閱。</h1>
+          <p class="hero-intro">以經、史、子、集、叢為經，以專題為緯。原文、注疏、卷次各自有序，讓每一部古籍都能被細讀，也能被迅速找到。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="reader.html?book=shuowen">閱讀《說文解字》<span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#collection">瀏覽全部館藏</a>
+          </div>
+          <dl class="library-stats" aria-label="館藏統計">
+            <div><dt id="stat-books">—</dt><dd>入藏典籍</dd></div>
+            <div><dt id="stat-volumes">—</dt><dd>分卷</dd></div>
+            <div><dt id="stat-entries">—</dt><dd>正文條目</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art" aria-label="現藏《說文解字》">
+          <div class="book-shadow book-shadow-one"></div>
+          <div class="book-shadow book-shadow-two"></div>
+          <a class="hero-book" href="reader.html?book=shuowen">
+            <span class="book-thread" aria-hidden="true"></span>
+            <span class="book-label"><small>東漢 · 許慎 撰</small><strong>說文<br>解字</strong><i>經部 · 小學類</i></span>
+            <span class="book-stamp" aria-hidden="true">五百<br>四十部</span>
+          </a>
+          <p class="art-caption"><span>現藏 001</span> 字頭、重文、音切與段注，隨文對讀</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-section shell" id="collection">
+      <div class="section-heading">
+        <div><p class="kicker">COLLECTION</p><h2>館藏書目</h2></div>
+        <p id="catalog-count" class="section-note" aria-live="polite">正在整理書目…</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="catalog-search">
+          <span class="sr-only">檢索書名、作者或標籤</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="catalog-search" type="search" placeholder="檢索書名、作者、朝代或標籤" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="filter-row" id="filter-row" aria-label="按門類篩選"></div>
+      </div>
+      <div id="book-grid" class="book-grid" aria-live="polite">
+        <div class="loading-card">正在載入館藏目錄…</div>
+      </div>
+      <noscript><p class="notice">館藏目錄需要 JavaScript。亦可直接進入 <a href="reader.html?book=shuowen">《說文解字》閱讀頁</a>。</p></noscript>
+    </section>
+
+    <section class="taxonomy-section" id="categories">
+      <div class="shell">
+        <div class="section-heading">
+          <div><p class="kicker">CLASSIFICATION</p><h2>四部為綱，叢書並蓄</h2></div>
+          <p class="section-note">沿用傳統分類，也為不同文獻預留位置</p>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+        <div class="topic-band">
+          <h3>專題瀏覽</h3>
+          <p>分類回答「書歸何部」，專題回答「從何讀起」。同一部書可以進入多個專題。</p>
+          <div id="topic-list" class="topic-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section shell" id="about">
+      <div class="about-intro">
+        <p class="kicker">A LIVING LIBRARY</p>
+        <h2>一座可以持續生長的書庫</h2>
+        <p>網站不使用資料庫或後端服務，數據與頁面分離。新書入藏時，不必複製首頁，也不必改寫閱讀器。</p>
+        <a class="text-link" href="data/catalog.json">查看書目註冊表 <span aria-hidden="true">↗</span></a>
+      </div>
+      <ol class="add-book-steps">
+        <li><span>01</span><div><h3>建立書目</h3><p>在 <code>data/books/&lt;書號&gt;/manifest.json</code> 填寫書名、作者、部類、專題與下載信息。</p></div></li>
+        <li><span>02</span><div><h3>整理卷次</h3><p>每卷一個 JSON；章節與字書條目共用統一結構，原文、校語、注釋分欄保存。</p></div></li>
+        <li><span>03</span><div><h3>生成目錄與索引</h3><p>運行 <code>python tools/build.py</code>，自動核驗卷次、統計數量並重建全站書目和檢索索引。</p></div></li>
+        <li><span>04</span><div><h3>推送即發布</h3><p>GitHub Actions 將純靜態文件發布至 Pages；分卷數據按需載入，全文檢索不打斷閱讀。</p></div></li>
+      </ol>
+      <details class="format-guide">
+        <summary>查看章節型古籍的最小數據結構</summary>
+        <p>書目清單設 <code>"layout": "prose"</code>；每卷文件使用下列結構。段落會自動進入書內索引，章節 ID 即為穩定定位地址。字書可參照《說文解字》的 <code>entries</code> 條目結構。</p>
+        <pre><code>{
+  "schemaVersion": 1,
+  "id": "vol-01",
+  "title": "卷一",
+  "sections": [
+    {
+      "id": "chapter-01",
+      "title": "章名",
+      "paragraphs": ["原文第一段……", "原文第二段……"],
+      "entries": []
+    }
+  ]
+}</code></pre>
+      </details>
+      <div class="principles">
+        <div><strong>存真</strong><p>缺字、異文與底本缺略如實標明，不憑空補寫古籍。</p></div>
+        <div><strong>可考</strong><p>版本、整理說明與校記隨書保存，條目均有穩定定位地址。</p></div>
+        <div><strong>易用</strong><p>手機與桌面皆可分卷閱讀、全文檢索、調整字號及展開注疏。</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="library-brand footer-brand"><span class="brand-seal" aria-hidden="true">稽古</span><span><strong>稽古文庫</strong><small>讀古籍，見來路</small></span></div>
+      <p>純靜態 · 開放數據 · 持續整理<br><span>目前收錄內容以各書校記為準</span></p>
+      <a href="#top" class="back-link">回到卷首 ↑</a>
+    </div>
+  </footer>
+  <div id="site-message" class="site-message" role="status" hidden></div>
+</body>
+</html>

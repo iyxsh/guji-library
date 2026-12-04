@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="稽古文庫古籍閱讀器：分卷閱讀、全文檢索、注疏對讀。">
+  <meta name="theme-color" content="#25271f">
+  <title>古籍閱讀器 · 稽古文庫</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/reader.css">
+  <script src="assets/reader.js" defer></script>
+</head>
+<body class="reader-body">
+  <a class="skip-link" href="#reader-content">跳至正文</a>
+  <header class="reader-header">
+    <div class="reader-brand-wrap">
+      <button id="toc-toggle" class="icon-button toc-toggle" type="button" aria-label="打開目錄" aria-expanded="false" aria-controls="reader-sidebar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <a class="reader-brand" href="index.html"><span class="brand-seal" aria-hidden="true">稽古</span><span>稽古文庫</span></a>
+      <span class="header-divider" aria-hidden="true"></span>
+      <a id="header-book-title" class="header-book-title" href="reader.html?book=shuowen">載入書目…</a>
+    </div>
+    <div class="reader-search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      <input id="reader-search" type="search" placeholder="書內檢索：字頭、拼音、部首、釋文或注文" autocomplete="off" aria-label="書內全文檢索">
+      <kbd>/</kbd>
+      <button id="search-clear" class="search-clear" type="button" aria-label="清空檢索" hidden>×</button>
+    </div>
+    <div class="reader-actions">
+      <button id="font-decrease" class="text-button" type="button" aria-label="縮小正文字號">A−</button>
+      <button id="font-increase" class="text-button" type="button" aria-label="放大正文字號">A＋</button>
+      <button id="notes-toggle" class="text-button notes-toggle" type="button" aria-pressed="false">展開注疏</button>
+      <button id="info-open" class="text-button" type="button">本書信息</button>
+    </div>
+  </header>
+
+  <div class="reader-layout">
+    <button id="sidebar-backdrop" class="sidebar-backdrop" type="button" aria-label="關閉目錄" tabindex="-1"></button>
+    <aside id="reader-sidebar" class="reader-sidebar" aria-label="本書目錄">
+      <div class="sidebar-heading"><span>全書總目</span><button id="toc-close" class="icon-button" type="button" aria-label="關閉目錄">×</button></div>
+      <nav id="reader-toc" class="reader-toc"><p class="toc-loading">正在載入目錄…</p></nav>
+      <div class="sidebar-foot"><a href="index.html#collection">← 返回館藏書目</a></div>
+    </aside>
+
+    <main id="reader-main" class="reader-main">
+      <div id="reader-status" class="reader-status" role="status" aria-live="polite"></div>
+      <div id="reader-content" class="reader-content">
+        <div class="reader-loading"><span class="loading-mark">稽</span><p>正在展卷…</p></div>
+      </div>
+      <nav id="volume-pager" class="volume-pager" aria-label="前後卷" hidden></nav>
+      <footer class="reader-footer"><a href="index.html">稽古文庫</a><span>文本缺略以本書校記為準</span><a href="#reader-main">回到卷首 ↑</a></footer>
+    </main>
+  </div>
+
+  <dialog id="book-info" class="book-info-dialog">
+    <button id="info-close" class="dialog-close" type="button" aria-label="關閉">×</button>
+    <div id="book-info-content"></div>
+  </dialog>
+  <noscript><div class="notice">在線閱讀器需要 JavaScript。可下載 <a href="downloads/shuowen/shuowen.html">離線 HTML 版《說文解字》</a>。</div></noscript>
+</body>
+</html>

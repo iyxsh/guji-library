@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "name": "稽古文庫",
+    "description": "一座可以持續生長的開放古籍閱覽室",
+    "language": "zh-Hant"
+  },
+  "categories": [
+    {
+      "id": "jing",
+      "name": "經部",
+      "order": 1,
+      "description": "儒家經典、四書五經與文字音韻之學",
+      "subcategories": [
+        {"id": "yi", "name": "易類"},
+        {"id": "shu", "name": "書類"},
+        {"id": "shi", "name": "詩類"},
+        {"id": "li", "name": "禮類"},
+        {"id": "chunqiu", "name": "春秋類"},
+        {"id": "xiaojing", "name": "孝經類"},
+        {"id": "sishu", "name": "四書類"},
+        {"id": "yue", "name": "樂類"},
+        {"id": "xiaoxue", "name": "小學類"}
+      ]
+    },
+    {
+      "id": "shi",
+      "name": "史部",
+      "order": 2,
+      "description": "古今治亂興衰、人物地理與典章制度",
+      "subcategories": [
+        {"id": "zhengshi", "name": "正史類"},
+        {"id": "biannian", "name": "編年類"},
+        {"id": "jishibenmo", "name": "紀事本末類"},
+        {"id": "bieshi", "name": "別史類"},
+        {"id": "zashi", "name": "雜史類"},
+        {"id": "zhuanji", "name": "傳記類"},
+        {"id": "dili", "name": "地理類"},
+        {"id": "zhengshu", "name": "政書類"},
+        {"id": "mulu", "name": "目錄類"}
+      ]
+    },
+    {
+      "id": "zi",
+      "name": "子部",
+      "order": 3,
+      "description": "諸子百家、科技藝術與釋道典籍",
+      "subcategories": [
+        {"id": "rujia", "name": "儒家類"},
+        {"id": "bingjia", "name": "兵家類"},
+        {"id": "fajia", "name": "法家類"},
+        {"id": "nongjia", "name": "農家類"},
+        {"id": "yijia", "name": "醫家類"},
+        {"id": "tianwen", "name": "天文算法類"},
+        {"id": "yishu", "name": "藝術類"},
+        {"id": "zajia", "name": "雜家類"},
+        {"id": "leishu", "name": "類書類"},
+        {"id": "xiaoshuo", "name": "小說家類"},
+        {"id": "shijia", "name": "釋家類"},
+        {"id": "daojia", "name": "道家類"}
+      ]
+    },
+    {
+      "id": "ji",
+      "name": "集部",
+      "order": 4,
+      "description": "楚辭、別集、總集與詩文詞曲",
+      "subcategories": [
+        {"id": "chuci", "name": "楚辭類"},
+        {"id": "bieji", "name": "別集類"},
+        {"id": "zongji", "name": "總集類"},
+        {"id": "shiwenping", "name": "詩文評類"},
+        {"id": "ciqu", "name": "詞曲類"}
+      ]
+    },
+    {
+      "id": "cong",
+      "name": "叢部",
+      "order": 5,
+      "description": "彙編群書、保存文獻的叢書與集成",
+      "subcategories": [
+        {"id": "congshu", "name": "叢書類"},
+        {"id": "huibian", "name": "彙編類"}
+      ]
+    }
+  ],
+  "topics": [
+    {"id": "classics", "name": "經典", "description": "歷代傳習、影響深遠的基礎典籍"},
+    {"id": "philology", "name": "文字音韻", "description": "文字、音韻、訓詁與辭書"},
+    {"id": "history", "name": "史地", "description": "歷史、地理與典章制度"},
+    {"id": "thought", "name": "諸子思想", "description": "先秦諸子與歷代思想著作"},
+    {"id": "literature", "name": "詩文詞曲", "description": "文學作品與文學批評"},
+    {"id": "religion", "name": "佛道典籍", "description": "佛教、道教文獻"}
+  ]
+}

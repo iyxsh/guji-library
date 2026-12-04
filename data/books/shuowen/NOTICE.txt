@@ -1,0 +1,10 @@
+《說文解字》數據來源說明
+
+正文及段注文字據 shuowen.org 開放數據整理，原開放數據採用 Apache License 2.0。
+《敘》與許沖《進〈說文解字〉表》據通行本錄入。古籍原文屬公有領域。
+
+本站數據由既有單文件電子書結構化遷移。底本缺略悉存原貌，未以他本臆補；詳見站內「校記」。
+
+來源：https://shuowen.org/
+許可全文：licenses/Apache-2.0.txt
+許可說明：https://www.apache.org/licenses/LICENSE-2.0

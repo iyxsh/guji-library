@@ -1,0 +1,3394 @@
+{
+  "schemaVersion": 1,
+  "id": "shuowen",
+  "title": "說文解字",
+  "dynasty": "東漢",
+  "author": "許慎",
+  "commentator": "段玉裁",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "字書",
+    "文字學",
+    "部首",
+    "段玉裁注"
+  ],
+  "description": "中國首部系統分析字形、說解字義、辨識聲讀的字書，首創五百四十部首編排法。",
+  "longDescription": "《說文解字》由東漢許慎撰，全書十四卷、五百四十部。本站依大徐本結構整理字頭、釋文、反切、重文與徐鉉、徐鍇校語，並隨條附入清代段玉裁《說文解字注》，便於按卷、按部首與全文檢索對讀。",
+  "edition": "大徐本結構，附段玉裁《說文解字注》",
+  "sourceNote": "正文及段注文字據 shuowen.org 開放數據整理（Apache License 2.0）；《敘》與許沖《進表》據通行本錄入，全書文字屬公有領域。本站由既有單文件電子書結構化遷移，底本缺略悉存原貌，未以他本臆補；詳見校記。",
+  "language": "zh-Hant",
+  "layout": "dictionary",
+  "featured": true,
+  "order": 1,
+  "coverGlyph": "說",
+  "frontmatter": "data/books/shuowen/frontmatter.json",
+  "searchIndex": "data/books/shuowen/search-index.json",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "卷一",
+      "file": "data/books/shuowen/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "rad-001",
+          "title": "一部",
+          "glyph": "一",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-002",
+          "title": "丄部",
+          "glyph": "丄",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-003",
+          "title": "示部",
+          "glyph": "示",
+          "entryCount": 67
+        },
+        {
+          "id": "rad-004",
+          "title": "三部",
+          "glyph": "三",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-005",
+          "title": "王部",
+          "glyph": "王",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-006",
+          "title": "玉部",
+          "glyph": "玉",
+          "entryCount": 140
+        },
+        {
+          "id": "rad-007",
+          "title": "玨部",
+          "glyph": "玨",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-008",
+          "title": "气部",
+          "glyph": "气",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-009",
+          "title": "士部",
+          "glyph": "士",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-010",
+          "title": "丨部",
+          "glyph": "丨",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-011",
+          "title": "屮部",
+          "glyph": "屮",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-012",
+          "title": "艸部",
+          "glyph": "艸",
+          "entryCount": 458
+        },
+        {
+          "id": "rad-013",
+          "title": "蓐部",
+          "glyph": "蓐",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-014",
+          "title": "茻部",
+          "glyph": "茻",
+          "entryCount": 4
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "卷二",
+      "file": "data/books/shuowen/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "rad-015",
+          "title": "小部",
+          "glyph": "小",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-016",
+          "title": "八部",
+          "glyph": "八",
+          "entryCount": 12
+        },
+        {
+          "id": "rad-017",
+          "title": "釆部",
+          "glyph": "釆",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-018",
+          "title": "半部",
+          "glyph": "半",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-019",
+          "title": "牛部",
+          "glyph": "牛",
+          "entryCount": 47
+        },
+        {
+          "id": "rad-020",
+          "title": "犛部",
+          "glyph": "犛",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-021",
+          "title": "告部",
+          "glyph": "告",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-022",
+          "title": "口部",
+          "glyph": "口",
+          "entryCount": 190
+        },
+        {
+          "id": "rad-023",
+          "title": "凵部",
+          "glyph": "凵",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-024",
+          "title": "吅部",
+          "glyph": "吅",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-025",
+          "title": "哭部",
+          "glyph": "哭",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-026",
+          "title": "走部",
+          "glyph": "走",
+          "entryCount": 85
+        },
+        {
+          "id": "rad-027",
+          "title": "止部",
+          "glyph": "止",
+          "entryCount": 14
+        },
+        {
+          "id": "rad-028",
+          "title": "癶部",
+          "glyph": "癶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-029",
+          "title": "步部",
+          "glyph": "步",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-030",
+          "title": "此部",
+          "glyph": "此",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-031",
+          "title": "正部",
+          "glyph": "正",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-032",
+          "title": "是部",
+          "glyph": "是",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-033",
+          "title": "辵部",
+          "glyph": "辵",
+          "entryCount": 131
+        },
+        {
+          "id": "rad-034",
+          "title": "彳部",
+          "glyph": "彳",
+          "entryCount": 37
+        },
+        {
+          "id": "rad-035",
+          "title": "廴部",
+          "glyph": "廴",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-036",
+          "title": "㢟部",
+          "glyph": "㢟",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-037",
+          "title": "行部",
+          "glyph": "行",
+          "entryCount": 12
+        },
+        {
+          "id": "rad-038",
+          "title": "齒部",
+          "glyph": "齒",
+          "entryCount": 45
+        },
+        {
+          "id": "rad-039",
+          "title": "牙部",
+          "glyph": "牙",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-040",
+          "title": "足部",
+          "glyph": "足",
+          "entryCount": 92
+        },
+        {
+          "id": "rad-041",
+          "title": "疋部",
+          "glyph": "疋",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-042",
+          "title": "品部",
+          "glyph": "品",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-043",
+          "title": "龠部",
+          "glyph": "龠",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-044",
+          "title": "冊部",
+          "glyph": "冊",
+          "entryCount": 3
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "卷三",
+      "file": "data/books/shuowen/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "rad-045",
+          "title": "㗊部",
+          "glyph": "㗊",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-046",
+          "title": "舌部",
+          "glyph": "舌",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-047",
+          "title": "干部",
+          "glyph": "干",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-048",
+          "title": "𧮫部",
+          "glyph": "𧮫",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-049",
+          "title": "只部",
+          "glyph": "只",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-050",
+          "title": "㕯部",
+          "glyph": "㕯",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-051",
+          "title": "句部",
+          "glyph": "句",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-052",
+          "title": "丩部",
+          "glyph": "丩",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-053",
+          "title": "古部",
+          "glyph": "古",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-054",
+          "title": "十部",
+          "glyph": "十",
+          "entryCount": 9
+        },
+        {
+          "id": "rad-055",
+          "title": "卅部",
+          "glyph": "卅",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-056",
+          "title": "言部",
+          "glyph": "言",
+          "entryCount": 257
+        },
+        {
+          "id": "rad-057",
+          "title": "誩部",
+          "glyph": "誩",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-058",
+          "title": "音部",
+          "glyph": "音",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-059",
+          "title": "䇂部",
+          "glyph": "䇂",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-060",
+          "title": "丵部",
+          "glyph": "丵",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-061",
+          "title": "菐部",
+          "glyph": "菐",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-062",
+          "title": "𠬞部",
+          "glyph": "𠬞",
+          "entryCount": 17
+        },
+        {
+          "id": "rad-063",
+          "title": "𠬜部",
+          "glyph": "𠬜",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-064",
+          "title": "共部",
+          "glyph": "共",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-065",
+          "title": "異部",
+          "glyph": "異",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-066",
+          "title": "舁部",
+          "glyph": "舁",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-067",
+          "title": "𦥑部",
+          "glyph": "𦥑",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-068",
+          "title": "䢅部",
+          "glyph": "䢅",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-069",
+          "title": "爨部",
+          "glyph": "爨",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-070",
+          "title": "革部",
+          "glyph": "革",
+          "entryCount": 63
+        },
+        {
+          "id": "rad-071",
+          "title": "鬲部",
+          "glyph": "鬲",
+          "entryCount": 13
+        },
+        {
+          "id": "rad-072",
+          "title": "䰜部",
+          "glyph": "䰜",
+          "entryCount": 13
+        },
+        {
+          "id": "rad-073",
+          "title": "爪部",
+          "glyph": "爪",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-074",
+          "title": "丮部",
+          "glyph": "丮",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-075",
+          "title": "鬥部",
+          "glyph": "鬥",
+          "entryCount": 11
+        },
+        {
+          "id": "rad-076",
+          "title": "又部",
+          "glyph": "又",
+          "entryCount": 28
+        },
+        {
+          "id": "rad-077",
+          "title": "𠂇部",
+          "glyph": "𠂇",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-078",
+          "title": "史部",
+          "glyph": "史",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-079",
+          "title": "支部",
+          "glyph": "支",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-080",
+          "title": "𦘒部",
+          "glyph": "𦘒",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-081",
+          "title": "聿部",
+          "glyph": "聿",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-082",
+          "title": "畫部",
+          "glyph": "畫",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-083",
+          "title": "隶部",
+          "glyph": "隶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-084",
+          "title": "臤部",
+          "glyph": "臤",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-085",
+          "title": "臣部",
+          "glyph": "臣",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-086",
+          "title": "殳部",
+          "glyph": "殳",
+          "entryCount": 20
+        },
+        {
+          "id": "rad-087",
+          "title": "殺部",
+          "glyph": "殺",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-088",
+          "title": "𠘧部",
+          "glyph": "𠘧",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-089",
+          "title": "寸部",
+          "glyph": "寸",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-090",
+          "title": "皮部",
+          "glyph": "皮",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-091",
+          "title": "㼱部",
+          "glyph": "㼱",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-092",
+          "title": "攴部",
+          "glyph": "攴",
+          "entryCount": 77
+        },
+        {
+          "id": "rad-093",
+          "title": "教部",
+          "glyph": "教",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-094",
+          "title": "卜部",
+          "glyph": "卜",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-095",
+          "title": "用部",
+          "glyph": "用",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-096",
+          "title": "爻部",
+          "glyph": "爻",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-097",
+          "title": "㸚部",
+          "glyph": "㸚",
+          "entryCount": 3
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "卷四",
+      "file": "data/books/shuowen/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "rad-098",
+          "title": "𡕥部",
+          "glyph": "𡕥",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-099",
+          "title": "目部",
+          "glyph": "目",
+          "entryCount": 119
+        },
+        {
+          "id": "rad-100",
+          "title": "䀠部",
+          "glyph": "䀠",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-101",
+          "title": "眉部",
+          "glyph": "眉",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-102",
+          "title": "盾部",
+          "glyph": "盾",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-103",
+          "title": "自部",
+          "glyph": "自",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-104",
+          "title": "𪞶部",
+          "glyph": "𪞶",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-105",
+          "title": "鼻部",
+          "glyph": "鼻",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-106",
+          "title": "皕部",
+          "glyph": "皕",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-107",
+          "title": "習部",
+          "glyph": "習",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-108",
+          "title": "羽部",
+          "glyph": "羽",
+          "entryCount": 37
+        },
+        {
+          "id": "rad-109",
+          "title": "隹部",
+          "glyph": "隹",
+          "entryCount": 39
+        },
+        {
+          "id": "rad-110",
+          "title": "奞部",
+          "glyph": "奞",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-111",
+          "title": "雈部",
+          "glyph": "雈",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-112",
+          "title": "𦫳部",
+          "glyph": "𦫳",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-113",
+          "title": "𥄕部",
+          "glyph": "𥄕",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-114",
+          "title": "羊部",
+          "glyph": "羊",
+          "entryCount": 26
+        },
+        {
+          "id": "rad-115",
+          "title": "羴部",
+          "glyph": "羴",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-116",
+          "title": "瞿部",
+          "glyph": "瞿",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-117",
+          "title": "雔部",
+          "glyph": "雔",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-118",
+          "title": "雥部",
+          "glyph": "雥",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-119",
+          "title": "鳥部",
+          "glyph": "鳥",
+          "entryCount": 119
+        },
+        {
+          "id": "rad-120",
+          "title": "烏部",
+          "glyph": "烏",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-121",
+          "title": "𠦒部",
+          "glyph": "𠦒",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-122",
+          "title": "冓部",
+          "glyph": "冓",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-123",
+          "title": "幺部",
+          "glyph": "幺",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-124",
+          "title": "𢆶部",
+          "glyph": "𢆶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-125",
+          "title": "叀部",
+          "glyph": "叀",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-126",
+          "title": "玄部",
+          "glyph": "玄",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-127",
+          "title": "予部",
+          "glyph": "予",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-128",
+          "title": "放部",
+          "glyph": "放",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-129",
+          "title": "𠬪部",
+          "glyph": "𠬪",
+          "entryCount": 9
+        },
+        {
+          "id": "rad-130",
+          "title": "𣦼部",
+          "glyph": "𣦼",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-131",
+          "title": "歺部",
+          "glyph": "歺",
+          "entryCount": 32
+        },
+        {
+          "id": "rad-132",
+          "title": "死部",
+          "glyph": "死",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-133",
+          "title": "冎部",
+          "glyph": "冎",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-134",
+          "title": "骨部",
+          "glyph": "骨",
+          "entryCount": 25
+        },
+        {
+          "id": "rad-135",
+          "title": "肉部",
+          "glyph": "肉",
+          "entryCount": 145
+        },
+        {
+          "id": "rad-136",
+          "title": "筋部",
+          "glyph": "筋",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-137",
+          "title": "刀部",
+          "glyph": "刀",
+          "entryCount": 68
+        },
+        {
+          "id": "rad-138",
+          "title": "刃部",
+          "glyph": "刃",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-139",
+          "title": "㓞部",
+          "glyph": "㓞",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-140",
+          "title": "丯部",
+          "glyph": "丯",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-141",
+          "title": "耒部",
+          "glyph": "耒",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-142",
+          "title": "角部",
+          "glyph": "角",
+          "entryCount": 39
+        }
+      ]
+    },
+    {
+      "id": "vol-05",
+      "title": "卷五",
+      "file": "data/books/shuowen/volumes/vol-05.json",
+      "sections": [
+        {
+          "id": "rad-143",
+          "title": "竹部",
+          "glyph": "竹",
+          "entryCount": 149
+        },
+        {
+          "id": "rad-144",
+          "title": "箕部",
+          "glyph": "箕",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-145",
+          "title": "丌部",
+          "glyph": "丌",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-146",
+          "title": "左部",
+          "glyph": "左",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-147",
+          "title": "工部",
+          "glyph": "工",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-148",
+          "title": "㠭部",
+          "glyph": "㠭",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-149",
+          "title": "巫部",
+          "glyph": "巫",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-150",
+          "title": "甘部",
+          "glyph": "甘",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-151",
+          "title": "曰部",
+          "glyph": "曰",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-152",
+          "title": "乃部",
+          "glyph": "乃",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-153",
+          "title": "丂部",
+          "glyph": "丂",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-154",
+          "title": "可部",
+          "glyph": "可",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-155",
+          "title": "兮部",
+          "glyph": "兮",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-156",
+          "title": "号部",
+          "glyph": "号",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-157",
+          "title": "亏部",
+          "glyph": "亏",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-158",
+          "title": "旨部",
+          "glyph": "旨",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-159",
+          "title": "喜部",
+          "glyph": "喜",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-160",
+          "title": "壴部",
+          "glyph": "壴",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-161",
+          "title": "鼓部",
+          "glyph": "鼓",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-162",
+          "title": "豈部",
+          "glyph": "豈",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-163",
+          "title": "豆部",
+          "glyph": "豆",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-164",
+          "title": "豊部",
+          "glyph": "豊",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-165",
+          "title": "豐部",
+          "glyph": "豐",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-166",
+          "title": "䖒部",
+          "glyph": "䖒",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-167",
+          "title": "虍部",
+          "glyph": "虍",
+          "entryCount": 9
+        },
+        {
+          "id": "rad-168",
+          "title": "虎部",
+          "glyph": "虎",
+          "entryCount": 17
+        },
+        {
+          "id": "rad-169",
+          "title": "虤部",
+          "glyph": "虤",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-170",
+          "title": "皿部",
+          "glyph": "皿",
+          "entryCount": 26
+        },
+        {
+          "id": "rad-171",
+          "title": "𠙴部",
+          "glyph": "𠙴",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-172",
+          "title": "去部",
+          "glyph": "去",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-173",
+          "title": "血部",
+          "glyph": "血",
+          "entryCount": 15
+        },
+        {
+          "id": "rad-174",
+          "title": "丶部",
+          "glyph": "丶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-175",
+          "title": "丹部",
+          "glyph": "丹",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-176",
+          "title": "青部",
+          "glyph": "青",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-177",
+          "title": "井部",
+          "glyph": "井",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-178",
+          "title": "皀部",
+          "glyph": "皀",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-179",
+          "title": "鬯部",
+          "glyph": "鬯",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-180",
+          "title": "食部",
+          "glyph": "食",
+          "entryCount": 64
+        },
+        {
+          "id": "rad-181",
+          "title": "亼部",
+          "glyph": "亼",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-182",
+          "title": "會部",
+          "glyph": "會",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-183",
+          "title": "倉部",
+          "glyph": "倉",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-184",
+          "title": "入部",
+          "glyph": "入",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-185",
+          "title": "缶部",
+          "glyph": "缶",
+          "entryCount": 22
+        },
+        {
+          "id": "rad-186",
+          "title": "矢部",
+          "glyph": "矢",
+          "entryCount": 11
+        },
+        {
+          "id": "rad-187",
+          "title": "高部",
+          "glyph": "高",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-188",
+          "title": "冂部",
+          "glyph": "冂",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-189",
+          "title": "𩫖部",
+          "glyph": "𩫖",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-190",
+          "title": "京部",
+          "glyph": "京",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-191",
+          "title": "亯部",
+          "glyph": "亯",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-192",
+          "title": "㫗部",
+          "glyph": "㫗",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-193",
+          "title": "畗部",
+          "glyph": "畗",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-194",
+          "title": "㐭部",
+          "glyph": "㐭",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-195",
+          "title": "嗇部",
+          "glyph": "嗇",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-196",
+          "title": "來部",
+          "glyph": "來",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-197",
+          "title": "麥部",
+          "glyph": "麥",
+          "entryCount": 13
+        },
+        {
+          "id": "rad-198",
+          "title": "夊部",
+          "glyph": "夊",
+          "entryCount": 16
+        },
+        {
+          "id": "rad-199",
+          "title": "舛部",
+          "glyph": "舛",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-200",
+          "title": "舜部",
+          "glyph": "舜",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-201",
+          "title": "韋部",
+          "glyph": "韋",
+          "entryCount": 17
+        },
+        {
+          "id": "rad-202",
+          "title": "弟部",
+          "glyph": "弟",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-203",
+          "title": "夂部",
+          "glyph": "夂",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-204",
+          "title": "久部",
+          "glyph": "久",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-205",
+          "title": "桀部",
+          "glyph": "桀",
+          "entryCount": 3
+        }
+      ]
+    },
+    {
+      "id": "vol-06",
+      "title": "卷六",
+      "file": "data/books/shuowen/volumes/vol-06.json",
+      "sections": [
+        {
+          "id": "rad-206",
+          "title": "木部",
+          "glyph": "木",
+          "entryCount": 432
+        },
+        {
+          "id": "rad-207",
+          "title": "東部",
+          "glyph": "東",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-208",
+          "title": "林部",
+          "glyph": "林",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-209",
+          "title": "才部",
+          "glyph": "才",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-210",
+          "title": "叒部",
+          "glyph": "叒",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-211",
+          "title": "之部",
+          "glyph": "之",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-212",
+          "title": "帀部",
+          "glyph": "帀",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-213",
+          "title": "出部",
+          "glyph": "出",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-214",
+          "title": "𣎵部",
+          "glyph": "𣎵",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-215",
+          "title": "生部",
+          "glyph": "生",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-216",
+          "title": "乇部",
+          "glyph": "乇",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-217",
+          "title": "𠂹部",
+          "glyph": "𠂹",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-218",
+          "title": "𠌶部",
+          "glyph": "𠌶",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-219",
+          "title": "華部",
+          "glyph": "華",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-220",
+          "title": "𥝌部",
+          "glyph": "𥝌",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-221",
+          "title": "稽部",
+          "glyph": "稽",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-222",
+          "title": "巢部",
+          "glyph": "巢",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-223",
+          "title": "桼部",
+          "glyph": "桼",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-224",
+          "title": "束部",
+          "glyph": "束",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-225",
+          "title": "㯻部",
+          "glyph": "㯻",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-226",
+          "title": "囗部",
+          "glyph": "囗",
+          "entryCount": 26
+        },
+        {
+          "id": "rad-227",
+          "title": "員部",
+          "glyph": "員",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-228",
+          "title": "貝部",
+          "glyph": "貝",
+          "entryCount": 68
+        },
+        {
+          "id": "rad-229",
+          "title": "邑部",
+          "glyph": "邑",
+          "entryCount": 181
+        },
+        {
+          "id": "rad-230",
+          "title": "𨛜部",
+          "glyph": "𨛜",
+          "entryCount": 3
+        }
+      ]
+    },
+    {
+      "id": "vol-07",
+      "title": "卷七",
+      "file": "data/books/shuowen/volumes/vol-07.json",
+      "sections": [
+        {
+          "id": "rad-231",
+          "title": "日部",
+          "glyph": "日",
+          "entryCount": 86
+        },
+        {
+          "id": "rad-232",
+          "title": "旦部",
+          "glyph": "旦",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-233",
+          "title": "倝部",
+          "glyph": "倝",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-234",
+          "title": "㫃部",
+          "glyph": "㫃",
+          "entryCount": 23
+        },
+        {
+          "id": "rad-235",
+          "title": "冥部",
+          "glyph": "冥",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-236",
+          "title": "晶部",
+          "glyph": "晶",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-237",
+          "title": "月部",
+          "glyph": "月",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-238",
+          "title": "有部",
+          "glyph": "有",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-239",
+          "title": "朙部",
+          "glyph": "朙",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-240",
+          "title": "囧部",
+          "glyph": "囧",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-241",
+          "title": "夕部",
+          "glyph": "夕",
+          "entryCount": 9
+        },
+        {
+          "id": "rad-242",
+          "title": "多部",
+          "glyph": "多",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-243",
+          "title": "毌部",
+          "glyph": "毌",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-244",
+          "title": "𢎘部",
+          "glyph": "𢎘",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-245",
+          "title": "𣐺部",
+          "glyph": "𣐺",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-246",
+          "title": "𠧪部",
+          "glyph": "𠧪",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-247",
+          "title": "齊部",
+          "glyph": "齊",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-248",
+          "title": "朿部",
+          "glyph": "朿",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-249",
+          "title": "片部",
+          "glyph": "片",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-250",
+          "title": "鼎部",
+          "glyph": "鼎",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-251",
+          "title": "克部",
+          "glyph": "克",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-252",
+          "title": "彔部",
+          "glyph": "彔",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-253",
+          "title": "禾部",
+          "glyph": "禾",
+          "entryCount": 89
+        },
+        {
+          "id": "rad-254",
+          "title": "秝部",
+          "glyph": "秝",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-255",
+          "title": "黍部",
+          "glyph": "黍",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-256",
+          "title": "香部",
+          "glyph": "香",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-257",
+          "title": "米部",
+          "glyph": "米",
+          "entryCount": 42
+        },
+        {
+          "id": "rad-258",
+          "title": "毇部",
+          "glyph": "毇",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-259",
+          "title": "臼部",
+          "glyph": "臼",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-260",
+          "title": "凶部",
+          "glyph": "凶",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-261",
+          "title": "朩部",
+          "glyph": "朩",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-262",
+          "title": "𣏟部",
+          "glyph": "𣏟",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-263",
+          "title": "麻部",
+          "glyph": "麻",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-264",
+          "title": "尗部",
+          "glyph": "尗",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-265",
+          "title": "耑部",
+          "glyph": "耑",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-266",
+          "title": "韭部",
+          "glyph": "韭",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-267",
+          "title": "瓜部",
+          "glyph": "瓜",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-268",
+          "title": "瓠部",
+          "glyph": "瓠",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-269",
+          "title": "宀部",
+          "glyph": "宀",
+          "entryCount": 74
+        },
+        {
+          "id": "rad-270",
+          "title": "宮部",
+          "glyph": "宮",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-271",
+          "title": "呂部",
+          "glyph": "呂",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-272",
+          "title": "穴部",
+          "glyph": "穴",
+          "entryCount": 51
+        },
+        {
+          "id": "rad-273",
+          "title": "㝱部",
+          "glyph": "㝱",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-274",
+          "title": "疒部",
+          "glyph": "疒",
+          "entryCount": 102
+        },
+        {
+          "id": "rad-275",
+          "title": "冖部",
+          "glyph": "冖",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-276",
+          "title": "𠔼部",
+          "glyph": "𠔼",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-277",
+          "title": "冃部",
+          "glyph": "冃",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-278",
+          "title": "㒳部",
+          "glyph": "㒳",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-279",
+          "title": "网部",
+          "glyph": "网",
+          "entryCount": 37
+        },
+        {
+          "id": "rad-280",
+          "title": "襾部",
+          "glyph": "襾",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-281",
+          "title": "巾部",
+          "glyph": "巾",
+          "entryCount": 71
+        },
+        {
+          "id": "rad-282",
+          "title": "巿部",
+          "glyph": "巿",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-283",
+          "title": "帛部",
+          "glyph": "帛",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-284",
+          "title": "白部",
+          "glyph": "白",
+          "entryCount": 11
+        },
+        {
+          "id": "rad-285",
+          "title": "㡀部",
+          "glyph": "㡀",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-286",
+          "title": "黹部",
+          "glyph": "黹",
+          "entryCount": 6
+        }
+      ]
+    },
+    {
+      "id": "vol-08",
+      "title": "卷八",
+      "file": "data/books/shuowen/volumes/vol-08.json",
+      "sections": [
+        {
+          "id": "rad-287",
+          "title": "人部",
+          "glyph": "人",
+          "entryCount": 263
+        },
+        {
+          "id": "rad-288",
+          "title": "𠤎部",
+          "glyph": "𠤎",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-289",
+          "title": "匕部",
+          "glyph": "匕",
+          "entryCount": 9
+        },
+        {
+          "id": "rad-290",
+          "title": "从部",
+          "glyph": "从",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-291",
+          "title": "比部",
+          "glyph": "比",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-292",
+          "title": "北部",
+          "glyph": "北",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-293",
+          "title": "丘部",
+          "glyph": "丘",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-294",
+          "title": "㐺部",
+          "glyph": "㐺",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-295",
+          "title": "𡈼部",
+          "glyph": "𡈼",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-296",
+          "title": "重部",
+          "glyph": "重",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-297",
+          "title": "臥部",
+          "glyph": "臥",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-298",
+          "title": "身部",
+          "glyph": "身",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-299",
+          "title": "㐆部",
+          "glyph": "㐆",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-300",
+          "title": "衣部",
+          "glyph": "衣",
+          "entryCount": 119
+        },
+        {
+          "id": "rad-301",
+          "title": "裘部",
+          "glyph": "裘",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-302",
+          "title": "老部",
+          "glyph": "老",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-303",
+          "title": "毛部",
+          "glyph": "毛",
+          "entryCount": 13
+        },
+        {
+          "id": "rad-304",
+          "title": "毳部",
+          "glyph": "毳",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-305",
+          "title": "尸部",
+          "glyph": "尸",
+          "entryCount": 24
+        },
+        {
+          "id": "rad-306",
+          "title": "尺部",
+          "glyph": "尺",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-307",
+          "title": "尾部",
+          "glyph": "尾",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-308",
+          "title": "履部",
+          "glyph": "履",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-309",
+          "title": "舟部",
+          "glyph": "舟",
+          "entryCount": 16
+        },
+        {
+          "id": "rad-310",
+          "title": "方部",
+          "glyph": "方",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-311",
+          "title": "儿部",
+          "glyph": "儿",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-312",
+          "title": "兄部",
+          "glyph": "兄",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-313",
+          "title": "兂部",
+          "glyph": "兂",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-314",
+          "title": "皃部",
+          "glyph": "皃",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-315",
+          "title": "𠑹部",
+          "glyph": "𠑹",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-316",
+          "title": "先部",
+          "glyph": "先",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-317",
+          "title": "禿部",
+          "glyph": "禿",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-318",
+          "title": "見部",
+          "glyph": "見",
+          "entryCount": 46
+        },
+        {
+          "id": "rad-319",
+          "title": "覞部",
+          "glyph": "覞",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-320",
+          "title": "欠部",
+          "glyph": "欠",
+          "entryCount": 66
+        },
+        {
+          "id": "rad-321",
+          "title": "㱃部",
+          "glyph": "㱃",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-322",
+          "title": "㳄部",
+          "glyph": "㳄",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-323",
+          "title": "旡部",
+          "glyph": "旡",
+          "entryCount": 3
+        }
+      ]
+    },
+    {
+      "id": "vol-09",
+      "title": "卷九",
+      "file": "data/books/shuowen/volumes/vol-09.json",
+      "sections": [
+        {
+          "id": "rad-324",
+          "title": "頁部",
+          "glyph": "頁",
+          "entryCount": 93
+        },
+        {
+          "id": "rad-325",
+          "title": "𦣻部",
+          "glyph": "𦣻",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-326",
+          "title": "面部",
+          "glyph": "面",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-327",
+          "title": "丏部",
+          "glyph": "丏",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-328",
+          "title": "首部",
+          "glyph": "首",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-329",
+          "title": "𥄉部",
+          "glyph": "𥄉",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-330",
+          "title": "須部",
+          "glyph": "須",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-331",
+          "title": "彡部",
+          "glyph": "彡",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-332",
+          "title": "彣部",
+          "glyph": "彣",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-333",
+          "title": "文部",
+          "glyph": "文",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-334",
+          "title": "髟部",
+          "glyph": "髟",
+          "entryCount": 42
+        },
+        {
+          "id": "rad-335",
+          "title": "后部",
+          "glyph": "后",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-336",
+          "title": "司部",
+          "glyph": "司",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-337",
+          "title": "卮部",
+          "glyph": "卮",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-338",
+          "title": "卩部",
+          "glyph": "卩",
+          "entryCount": 13
+        },
+        {
+          "id": "rad-339",
+          "title": "印部",
+          "glyph": "印",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-340",
+          "title": "色部",
+          "glyph": "色",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-341",
+          "title": "𠨍部",
+          "glyph": "𠨍",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-342",
+          "title": "辟部",
+          "glyph": "辟",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-343",
+          "title": "勹部",
+          "glyph": "勹",
+          "entryCount": 15
+        },
+        {
+          "id": "rad-344",
+          "title": "包部",
+          "glyph": "包",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-345",
+          "title": "茍部",
+          "glyph": "茍",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-346",
+          "title": "鬼部",
+          "glyph": "鬼",
+          "entryCount": 20
+        },
+        {
+          "id": "rad-347",
+          "title": "甶部",
+          "glyph": "甶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-348",
+          "title": "厶部",
+          "glyph": "厶",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-349",
+          "title": "嵬部",
+          "glyph": "嵬",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-350",
+          "title": "山部",
+          "glyph": "山",
+          "entryCount": 65
+        },
+        {
+          "id": "rad-351",
+          "title": "屾部",
+          "glyph": "屾",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-352",
+          "title": "屵部",
+          "glyph": "屵",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-353",
+          "title": "广部",
+          "glyph": "广",
+          "entryCount": 55
+        },
+        {
+          "id": "rad-354",
+          "title": "厂部",
+          "glyph": "厂",
+          "entryCount": 27
+        },
+        {
+          "id": "rad-355",
+          "title": "丸部",
+          "glyph": "丸",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-356",
+          "title": "危部",
+          "glyph": "危",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-357",
+          "title": "石部",
+          "glyph": "石",
+          "entryCount": 58
+        },
+        {
+          "id": "rad-358",
+          "title": "長部",
+          "glyph": "長",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-359",
+          "title": "勿部",
+          "glyph": "勿",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-360",
+          "title": "冄部",
+          "glyph": "冄",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-361",
+          "title": "而部",
+          "glyph": "而",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-362",
+          "title": "豕部",
+          "glyph": "豕",
+          "entryCount": 22
+        },
+        {
+          "id": "rad-363",
+          "title": "㣇部",
+          "glyph": "㣇",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-364",
+          "title": "彑部",
+          "glyph": "彑",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-365",
+          "title": "豚部",
+          "glyph": "豚",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-366",
+          "title": "豸部",
+          "glyph": "豸",
+          "entryCount": 21
+        },
+        {
+          "id": "rad-367",
+          "title": "𤉡部",
+          "glyph": "𤉡",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-368",
+          "title": "易部",
+          "glyph": "易",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-369",
+          "title": "象部",
+          "glyph": "象",
+          "entryCount": 2
+        }
+      ]
+    },
+    {
+      "id": "vol-10",
+      "title": "卷十",
+      "file": "data/books/shuowen/volumes/vol-10.json",
+      "sections": [
+        {
+          "id": "rad-370",
+          "title": "馬部",
+          "glyph": "馬",
+          "entryCount": 120
+        },
+        {
+          "id": "rad-371",
+          "title": "𢊁部",
+          "glyph": "𢊁",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-372",
+          "title": "鹿部",
+          "glyph": "鹿",
+          "entryCount": 26
+        },
+        {
+          "id": "rad-373",
+          "title": "麤部",
+          "glyph": "麤",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-374",
+          "title": "㲋部",
+          "glyph": "㲋",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-375",
+          "title": "兔部",
+          "glyph": "兔",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-376",
+          "title": "萈部",
+          "glyph": "萈",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-377",
+          "title": "犬部",
+          "glyph": "犬",
+          "entryCount": 87
+        },
+        {
+          "id": "rad-378",
+          "title": "㹜部",
+          "glyph": "㹜",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-379",
+          "title": "鼠部",
+          "glyph": "鼠",
+          "entryCount": 20
+        },
+        {
+          "id": "rad-380",
+          "title": "能部",
+          "glyph": "能",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-381",
+          "title": "熊部",
+          "glyph": "熊",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-382",
+          "title": "火部",
+          "glyph": "火",
+          "entryCount": 118
+        },
+        {
+          "id": "rad-383",
+          "title": "炎部",
+          "glyph": "炎",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-384",
+          "title": "黑部",
+          "glyph": "黑",
+          "entryCount": 37
+        },
+        {
+          "id": "rad-385",
+          "title": "囪部",
+          "glyph": "囪",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-386",
+          "title": "焱部",
+          "glyph": "焱",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-387",
+          "title": "炙部",
+          "glyph": "炙",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-388",
+          "title": "赤部",
+          "glyph": "赤",
+          "entryCount": 11
+        },
+        {
+          "id": "rad-389",
+          "title": "大部",
+          "glyph": "大",
+          "entryCount": 18
+        },
+        {
+          "id": "rad-390",
+          "title": "亦部",
+          "glyph": "亦",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-391",
+          "title": "夨部",
+          "glyph": "夨",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-392",
+          "title": "夭部",
+          "glyph": "夭",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-393",
+          "title": "交部",
+          "glyph": "交",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-394",
+          "title": "尣部",
+          "glyph": "尣",
+          "entryCount": 12
+        },
+        {
+          "id": "rad-395",
+          "title": "壺部",
+          "glyph": "壺",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-396",
+          "title": "壹部",
+          "glyph": "壹",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-397",
+          "title": "㚔部",
+          "glyph": "㚔",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-398",
+          "title": "奢部",
+          "glyph": "奢",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-399",
+          "title": "亢部",
+          "glyph": "亢",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-400",
+          "title": "夲部",
+          "glyph": "夲",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-401",
+          "title": "夰部",
+          "glyph": "夰",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-402",
+          "title": "亣部",
+          "glyph": "亣",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-403",
+          "title": "夫部",
+          "glyph": "夫",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-404",
+          "title": "立部",
+          "glyph": "立",
+          "entryCount": 19
+        },
+        {
+          "id": "rad-405",
+          "title": "竝部",
+          "glyph": "竝",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-406",
+          "title": "囟部",
+          "glyph": "囟",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-407",
+          "title": "思部",
+          "glyph": "思",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-408",
+          "title": "心部",
+          "glyph": "心",
+          "entryCount": 276
+        },
+        {
+          "id": "rad-409",
+          "title": "惢部",
+          "glyph": "惢",
+          "entryCount": 2
+        }
+      ]
+    },
+    {
+      "id": "vol-11",
+      "title": "卷十一",
+      "file": "data/books/shuowen/volumes/vol-11.json",
+      "sections": [
+        {
+          "id": "rad-410",
+          "title": "水部",
+          "glyph": "水",
+          "entryCount": 487
+        },
+        {
+          "id": "rad-411",
+          "title": "沝部",
+          "glyph": "沝",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-412",
+          "title": "瀕部",
+          "glyph": "瀕",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-413",
+          "title": "𡿨部",
+          "glyph": "𡿨",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-414",
+          "title": "巜部",
+          "glyph": "巜",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-415",
+          "title": "川部",
+          "glyph": "川",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-416",
+          "title": "泉部",
+          "glyph": "泉",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-417",
+          "title": "灥部",
+          "glyph": "灥",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-418",
+          "title": "永部",
+          "glyph": "永",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-419",
+          "title": "𠂢部",
+          "glyph": "𠂢",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-420",
+          "title": "谷部",
+          "glyph": "谷",
+          "entryCount": 8
+        },
+        {
+          "id": "rad-421",
+          "title": "仌部",
+          "glyph": "仌",
+          "entryCount": 17
+        },
+        {
+          "id": "rad-422",
+          "title": "雨部",
+          "glyph": "雨",
+          "entryCount": 51
+        },
+        {
+          "id": "rad-423",
+          "title": "雲部",
+          "glyph": "雲",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-424",
+          "title": "魚部",
+          "glyph": "魚",
+          "entryCount": 106
+        },
+        {
+          "id": "rad-425",
+          "title": "𩺰部",
+          "glyph": "𩺰",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-426",
+          "title": "燕部",
+          "glyph": "燕",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-427",
+          "title": "龍部",
+          "glyph": "龍",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-428",
+          "title": "飛部",
+          "glyph": "飛",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-429",
+          "title": "非部",
+          "glyph": "非",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-430",
+          "title": "卂部",
+          "glyph": "卂",
+          "entryCount": 2
+        }
+      ]
+    },
+    {
+      "id": "vol-12",
+      "title": "卷十二",
+      "file": "data/books/shuowen/volumes/vol-12.json",
+      "sections": [
+        {
+          "id": "rad-431",
+          "title": "𠃉部",
+          "glyph": "𠃉",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-432",
+          "title": "不部",
+          "glyph": "不",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-433",
+          "title": "至部",
+          "glyph": "至",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-434",
+          "title": "西部",
+          "glyph": "西",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-435",
+          "title": "鹵部",
+          "glyph": "鹵",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-436",
+          "title": "鹽部",
+          "glyph": "鹽",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-437",
+          "title": "戶部",
+          "glyph": "戶",
+          "entryCount": 10
+        },
+        {
+          "id": "rad-438",
+          "title": "門部",
+          "glyph": "門",
+          "entryCount": 62
+        },
+        {
+          "id": "rad-439",
+          "title": "耳部",
+          "glyph": "耳",
+          "entryCount": 33
+        },
+        {
+          "id": "rad-440",
+          "title": "𦣞部",
+          "glyph": "𦣞",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-441",
+          "title": "手部",
+          "glyph": "手",
+          "entryCount": 278
+        },
+        {
+          "id": "rad-442",
+          "title": "𠦬部",
+          "glyph": "𠦬",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-443",
+          "title": "女部",
+          "glyph": "女",
+          "entryCount": 245
+        },
+        {
+          "id": "rad-444",
+          "title": "毋部",
+          "glyph": "毋",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-445",
+          "title": "民部",
+          "glyph": "民",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-446",
+          "title": "丿部",
+          "glyph": "丿",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-447",
+          "title": "𠂆部",
+          "glyph": "𠂆",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-448",
+          "title": "乁部",
+          "glyph": "乁",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-449",
+          "title": "氏部",
+          "glyph": "氏",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-450",
+          "title": "氐部",
+          "glyph": "氐",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-451",
+          "title": "戈部",
+          "glyph": "戈",
+          "entryCount": 26
+        },
+        {
+          "id": "rad-452",
+          "title": "戉部",
+          "glyph": "戉",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-453",
+          "title": "我部",
+          "glyph": "我",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-454",
+          "title": "亅部",
+          "glyph": "亅",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-455",
+          "title": "珡部",
+          "glyph": "珡",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-456",
+          "title": "𠃊部",
+          "glyph": "𠃊",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-457",
+          "title": "亾部",
+          "glyph": "亾",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-458",
+          "title": "匸部",
+          "glyph": "匸",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-459",
+          "title": "匚部",
+          "glyph": "匚",
+          "entryCount": 19
+        },
+        {
+          "id": "rad-460",
+          "title": "曲部",
+          "glyph": "曲",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-461",
+          "title": "甾部",
+          "glyph": "甾",
+          "entryCount": 5
+        },
+        {
+          "id": "rad-462",
+          "title": "瓦部",
+          "glyph": "瓦",
+          "entryCount": 27
+        },
+        {
+          "id": "rad-463",
+          "title": "弓部",
+          "glyph": "弓",
+          "entryCount": 27
+        },
+        {
+          "id": "rad-464",
+          "title": "弜部",
+          "glyph": "弜",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-465",
+          "title": "弦部",
+          "glyph": "弦",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-466",
+          "title": "系部",
+          "glyph": "系",
+          "entryCount": 4
+        }
+      ]
+    },
+    {
+      "id": "vol-13",
+      "title": "卷十三",
+      "file": "data/books/shuowen/volumes/vol-13.json",
+      "sections": [
+        {
+          "id": "rad-467",
+          "title": "糸部",
+          "glyph": "糸",
+          "entryCount": 258
+        },
+        {
+          "id": "rad-468",
+          "title": "素部",
+          "glyph": "素",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-469",
+          "title": "絲部",
+          "glyph": "絲",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-470",
+          "title": "率部",
+          "glyph": "率",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-471",
+          "title": "虫部",
+          "glyph": "虫",
+          "entryCount": 160
+        },
+        {
+          "id": "rad-472",
+          "title": "䖵部",
+          "glyph": "䖵",
+          "entryCount": 25
+        },
+        {
+          "id": "rad-473",
+          "title": "蟲部",
+          "glyph": "蟲",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-474",
+          "title": "風部",
+          "glyph": "風",
+          "entryCount": 16
+        },
+        {
+          "id": "rad-475",
+          "title": "它部",
+          "glyph": "它",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-476",
+          "title": "龜部",
+          "glyph": "龜",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-477",
+          "title": "黽部",
+          "glyph": "黽",
+          "entryCount": 14
+        },
+        {
+          "id": "rad-478",
+          "title": "卵部",
+          "glyph": "卵",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-479",
+          "title": "二部",
+          "glyph": "二",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-480",
+          "title": "土部",
+          "glyph": "土",
+          "entryCount": 144
+        },
+        {
+          "id": "rad-481",
+          "title": "垚部",
+          "glyph": "垚",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-482",
+          "title": "堇部",
+          "glyph": "堇",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-483",
+          "title": "里部",
+          "glyph": "里",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-484",
+          "title": "田部",
+          "glyph": "田",
+          "entryCount": 29
+        },
+        {
+          "id": "rad-485",
+          "title": "畕部",
+          "glyph": "畕",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-486",
+          "title": "黃部",
+          "glyph": "黃",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-487",
+          "title": "男部",
+          "glyph": "男",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-488",
+          "title": "力部",
+          "glyph": "力",
+          "entryCount": 44
+        },
+        {
+          "id": "rad-489",
+          "title": "劦部",
+          "glyph": "劦",
+          "entryCount": 4
+        }
+      ]
+    },
+    {
+      "id": "vol-14",
+      "title": "卷十四",
+      "file": "data/books/shuowen/volumes/vol-14.json",
+      "sections": [
+        {
+          "id": "rad-490",
+          "title": "金部",
+          "glyph": "金",
+          "entryCount": 204
+        },
+        {
+          "id": "rad-491",
+          "title": "幵部",
+          "glyph": "幵",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-492",
+          "title": "勺部",
+          "glyph": "勺",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-493",
+          "title": "几部",
+          "glyph": "几",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-494",
+          "title": "且部",
+          "glyph": "且",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-495",
+          "title": "斤部",
+          "glyph": "斤",
+          "entryCount": 15
+        },
+        {
+          "id": "rad-496",
+          "title": "斗部",
+          "glyph": "斗",
+          "entryCount": 17
+        },
+        {
+          "id": "rad-497",
+          "title": "矛部",
+          "glyph": "矛",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-498",
+          "title": "車部",
+          "glyph": "車",
+          "entryCount": 102
+        },
+        {
+          "id": "rad-499",
+          "title": "𠂤部",
+          "glyph": "𠂤",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-500",
+          "title": "𨸏部",
+          "glyph": "𨸏",
+          "entryCount": 94
+        },
+        {
+          "id": "rad-501",
+          "title": "𨺅部",
+          "glyph": "𨺅",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-502",
+          "title": "厽部",
+          "glyph": "厽",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-503",
+          "title": "四部",
+          "glyph": "四",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-504",
+          "title": "宁部",
+          "glyph": "宁",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-505",
+          "title": "叕部",
+          "glyph": "叕",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-506",
+          "title": "亞部",
+          "glyph": "亞",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-507",
+          "title": "五部",
+          "glyph": "五",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-508",
+          "title": "六部",
+          "glyph": "六",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-509",
+          "title": "七部",
+          "glyph": "七",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-510",
+          "title": "九部",
+          "glyph": "九",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-511",
+          "title": "禸部",
+          "glyph": "禸",
+          "entryCount": 7
+        },
+        {
+          "id": "rad-512",
+          "title": "嘼部",
+          "glyph": "嘼",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-513",
+          "title": "甲部",
+          "glyph": "甲",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-514",
+          "title": "乙部",
+          "glyph": "乙",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-515",
+          "title": "丙部",
+          "glyph": "丙",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-516",
+          "title": "丁部",
+          "glyph": "丁",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-517",
+          "title": "戊部",
+          "glyph": "戊",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-518",
+          "title": "己部",
+          "glyph": "己",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-519",
+          "title": "巴部",
+          "glyph": "巴",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-520",
+          "title": "庚部",
+          "glyph": "庚",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-521",
+          "title": "辛部",
+          "glyph": "辛",
+          "entryCount": 6
+        },
+        {
+          "id": "rad-522",
+          "title": "辡部",
+          "glyph": "辡",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-523",
+          "title": "壬部",
+          "glyph": "壬",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-524",
+          "title": "癸部",
+          "glyph": "癸",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-525",
+          "title": "子部",
+          "glyph": "子",
+          "entryCount": 15
+        },
+        {
+          "id": "rad-526",
+          "title": "了部",
+          "glyph": "了",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-527",
+          "title": "孨部",
+          "glyph": "孨",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-528",
+          "title": "𠫓部",
+          "glyph": "𠫓",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-529",
+          "title": "丑部",
+          "glyph": "丑",
+          "entryCount": 3
+        },
+        {
+          "id": "rad-530",
+          "title": "寅部",
+          "glyph": "寅",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-531",
+          "title": "戼部",
+          "glyph": "戼",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-532",
+          "title": "辰部",
+          "glyph": "辰",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-533",
+          "title": "巳部",
+          "glyph": "巳",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-534",
+          "title": "午部",
+          "glyph": "午",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-535",
+          "title": "未部",
+          "glyph": "未",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-536",
+          "title": "申部",
+          "glyph": "申",
+          "entryCount": 4
+        },
+        {
+          "id": "rad-537",
+          "title": "酉部",
+          "glyph": "酉",
+          "entryCount": 73
+        },
+        {
+          "id": "rad-538",
+          "title": "酋部",
+          "glyph": "酋",
+          "entryCount": 2
+        },
+        {
+          "id": "rad-539",
+          "title": "戌部",
+          "glyph": "戌",
+          "entryCount": 1
+        },
+        {
+          "id": "rad-540",
+          "title": "亥部",
+          "glyph": "亥",
+          "entryCount": 1
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "label": "離線 HTML",
+      "file": "downloads/shuowen/shuowen.html",
+      "format": "HTML"
+    },
+    {
+      "label": "Word 文檔",
+      "file": "downloads/shuowen/shuowen.docx",
+      "format": "DOCX"
+    }
+  ],
+  "sectionLabel": "部",
+  "entryLabel": "字",
+  "commentaryTitle": "段玉裁《說文解字注》",
+  "stats": {
+    "volumes": 14,
+    "sections": 540,
+    "entries": 9833,
+    "commentaries": 9355,
+    "variants": 1253,
+    "sectionLabel": "部"
+  }
+}
