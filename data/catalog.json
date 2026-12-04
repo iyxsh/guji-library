@@ -3735,6 +3735,390 @@
     },
     {
       "schemaVersion": 1,
+      "id": "yili",
+      "title": "儀禮",
+      "dynasty": "先秦至漢",
+      "author": "佚名；鄭玄注",
+      "category": "jing",
+      "subcategory": "li",
+      "topics": [
+        "classics",
+        "history",
+        "thought"
+      ],
+      "tags": [
+        "三禮",
+        "禮制",
+        "鄭玄"
+      ],
+      "description": "記載士冠、士昏、聘、射等禮儀及鄭玄注的三禮文獻。",
+      "edition": "Kanripo KR1d0026 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1d0026",
+      "sourceRepository": "KR1d0026",
+      "sourceNote": "正文取自 Kanripo KR1d0026（https://github.com/kanripo/KR1d0026）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 91,
+      "coverGlyph": "儀",
+      "frontmatter": "data/books/yili/frontmatter.json",
+      "searchIndex": "data/books/yili/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 17,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/yili/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gongyangzhuan",
+      "title": "春秋公羊經傳解詁",
+      "dynasty": "東漢",
+      "author": "何休解詁",
+      "category": "jing",
+      "subcategory": "chunqiu",
+      "topics": [
+        "classics",
+        "history",
+        "thought"
+      ],
+      "tags": [
+        "公羊傳",
+        "春秋",
+        "何休"
+      ],
+      "description": "何休解詁的《公羊傳》經傳文本，闡發春秋大義與歷史書法。",
+      "edition": "Kanripo KR1e0007 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1e0007",
+      "sourceRepository": "KR1e0007",
+      "sourceNote": "正文取自 Kanripo KR1e0007（https://github.com/kanripo/KR1e0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 92,
+      "coverGlyph": "春",
+      "frontmatter": "data/books/gongyangzhuan/frontmatter.json",
+      "searchIndex": "data/books/gongyangzhuan/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 13,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/gongyangzhuan/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "guliangzhuan",
+      "title": "春秋穀梁傳",
+      "dynasty": "東晉",
+      "author": "范甯集解",
+      "category": "jing",
+      "subcategory": "chunqiu",
+      "topics": [
+        "classics",
+        "history",
+        "thought"
+      ],
+      "tags": [
+        "穀梁傳",
+        "春秋",
+        "范甯"
+      ],
+      "description": "《春秋》三傳之一，此本屬東晉范甯集解系統的經傳文本。",
+      "edition": "Kanripo KR1e0009 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1e0009",
+      "sourceRepository": "KR1e0009",
+      "sourceNote": "正文取自 Kanripo KR1e0009（https://github.com/kanripo/KR1e0009）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 93,
+      "coverGlyph": "春",
+      "frontmatter": "data/books/guliangzhuan/frontmatter.json",
+      "searchIndex": "data/books/guliangzhuan/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 13,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/guliangzhuan/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "erya",
+      "title": "爾雅",
+      "dynasty": "先秦至漢",
+      "author": "佚名；郭璞注",
+      "category": "jing",
+      "subcategory": "xiaoxue",
+      "topics": [
+        "classics",
+        "philology"
+      ],
+      "tags": [
+        "訓詁",
+        "辭書",
+        "郭璞"
+      ],
+      "description": "以訓詁方式解釋古今名物的早期辭書，此本含郭璞注。",
+      "edition": "Kanripo KR1j0002 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1j0002",
+      "sourceRepository": "KR1j0002",
+      "sourceNote": "正文取自 Kanripo KR1j0002（https://github.com/kanripo/KR1j0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 94,
+      "coverGlyph": "爾",
+      "frontmatter": "data/books/erya/frontmatter.json",
+      "searchIndex": "data/books/erya/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 19,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/erya/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "fangyan",
+      "title": "方言",
+      "dynasty": "西漢",
+      "author": "揚雄撰；郭璞注",
+      "category": "jing",
+      "subcategory": "xiaoxue",
+      "topics": [
+        "classics",
+        "philology",
+        "history"
+      ],
+      "tags": [
+        "方言",
+        "揚雄",
+        "郭璞"
+      ],
+      "description": "採錄周秦漢代各地詞語及異稱，是研究漢代方言與詞彙的重要文獻。",
+      "edition": "Kanripo KR1j0006 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1j0006",
+      "sourceRepository": "KR1j0006",
+      "sourceNote": "正文取自 Kanripo KR1j0006（https://github.com/kanripo/KR1j0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 95,
+      "coverGlyph": "方",
+      "frontmatter": "data/books/fangyan/frontmatter.json",
+      "searchIndex": "data/books/fangyan/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 14,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/fangyan/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "shiming",
+      "title": "釋名",
+      "dynasty": "東漢",
+      "author": "劉熙",
+      "category": "jing",
+      "subcategory": "xiaoxue",
+      "topics": [
+        "classics",
+        "philology"
+      ],
+      "tags": [
+        "聲訓",
+        "劉熙",
+        "訓詁"
+      ],
+      "description": "以聲訓推求名物得名之由，保存東漢語詞、制度與生活資料。",
+      "edition": "Kanripo KR1j0007 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1j0007",
+      "sourceRepository": "KR1j0007",
+      "sourceNote": "正文取自 Kanripo KR1j0007（https://github.com/kanripo/KR1j0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 96,
+      "coverGlyph": "釋",
+      "frontmatter": "data/books/shiming/frontmatter.json",
+      "searchIndex": "data/books/shiming/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 9,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/shiming/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "guangya",
+      "title": "廣雅",
+      "dynasty": "三國魏",
+      "author": "張揖",
+      "category": "jing",
+      "subcategory": "xiaoxue",
+      "topics": [
+        "classics",
+        "philology"
+      ],
+      "tags": [
+        "訓詁",
+        "張揖",
+        "辭書"
+      ],
+      "description": "張揖增廣《爾雅》而成的訓詁書，保存大量魏以前詞彙。",
+      "edition": "Kanripo KR1j0008 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1j0008",
+      "sourceRepository": "KR1j0008",
+      "sourceNote": "正文取自 Kanripo KR1j0008（https://github.com/kanripo/KR1j0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 97,
+      "coverGlyph": "廣",
+      "frontmatter": "data/books/guangya/frontmatter.json",
+      "searchIndex": "data/books/guangya/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 13,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/guangya/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "jijiupian",
+      "title": "急就篇",
+      "dynasty": "西漢",
+      "author": "史游撰；顏師古注",
+      "category": "jing",
+      "subcategory": "xiaoxue",
+      "topics": [
+        "classics",
+        "philology",
+        "education"
+      ],
+      "tags": [
+        "蒙學",
+        "字書",
+        "顏師古"
+      ],
+      "description": "漢代蒙學字書，以韻語彙編姓名、器物、動植物等常用字詞，此本含顏師古注。",
+      "edition": "Kanripo KR1j0017 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR1j0017",
+      "sourceRepository": "KR1j0017",
+      "sourceNote": "正文取自 Kanripo KR1j0017（https://github.com/kanripo/KR1j0017）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 98,
+      "coverGlyph": "急",
+      "frontmatter": "data/books/jijiupian/frontmatter.json",
+      "searchIndex": "data/books/jijiupian/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 1,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/jijiupian/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "wuyuechunqiu",
+      "title": "吴越春秋",
+      "dynasty": "東漢",
+      "author": "趙曄",
+      "category": "shi",
+      "subcategory": "zashi",
+      "topics": [
+        "classics",
+        "history",
+        "literature"
+      ],
+      "tags": [
+        "吳越史",
+        "趙曄",
+        "雜史"
+      ],
+      "description": "記述吳、越興亡及伍子胥等人物事跡的東漢雜史。",
+      "edition": "Kanripo KR2i0001 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2i0001",
+      "sourceRepository": "KR2i0001",
+      "sourceNote": "正文取自 Kanripo KR2i0001（https://github.com/kanripo/KR2i0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 99,
+      "coverGlyph": "吴",
+      "frontmatter": "data/books/wuyuechunqiu/frontmatter.json",
+      "searchIndex": "data/books/wuyuechunqiu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/wuyuechunqiu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "daxue",
       "title": "大學",
       "dynasty": "先秦",
@@ -3775,6 +4159,91 @@
         "entryLabel": "條"
       },
       "manifest": "data/books/daxue/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "yuejueshu",
+      "title": "越絶書",
+      "dynasty": "東漢",
+      "author": "袁康、吳平（舊題）",
+      "category": "shi",
+      "subcategory": "zashi",
+      "topics": [
+        "classics",
+        "history"
+      ],
+      "tags": [
+        "吳越史",
+        "袁康",
+        "雜史"
+      ],
+      "description": "記述吳越地域史事、人物與政論的古代雜史。",
+      "edition": "Kanripo KR2i0002 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2i0002",
+      "sourceRepository": "KR2i0002",
+      "sourceNote": "正文取自 Kanripo KR2i0002（https://github.com/kanripo/KR2i0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 100,
+      "coverGlyph": "越",
+      "frontmatter": "data/books/yuejueshu/frontmatter.json",
+      "searchIndex": "data/books/yuejueshu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 16,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/yuejueshu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "zhenguanzhengyao",
+      "title": "貞觀政要",
+      "dynasty": "唐",
+      "author": "吳兢",
+      "category": "shi",
+      "subcategory": "zashi",
+      "topics": [
+        "classics",
+        "history",
+        "thought"
+      ],
+      "tags": [
+        "貞觀治道",
+        "吳兢",
+        "唐代政治"
+      ],
+      "description": "分類輯錄唐太宗與群臣問答、政論及貞觀治道。",
+      "edition": "Kanripo KR2e0006 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2e0006",
+      "sourceRepository": "KR2e0006",
+      "sourceNote": "正文取自 Kanripo KR2e0006（https://github.com/kanripo/KR2e0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 101,
+      "coverGlyph": "貞",
+      "frontmatter": "data/books/zhenguanzhengyao/frontmatter.json",
+      "searchIndex": "data/books/zhenguanzhengyao/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/zhenguanzhengyao/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -3821,6 +4290,49 @@
     },
     {
       "schemaVersion": 1,
+      "id": "luoyangqielanji",
+      "title": "洛陽伽藍記",
+      "dynasty": "北魏",
+      "author": "楊衒之",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history",
+        "religion"
+      ],
+      "tags": [
+        "北魏",
+        "洛陽",
+        "寺院"
+      ],
+      "description": "以北魏洛陽寺院為綱，兼記都城沿革、人物與社會風貌。",
+      "edition": "Kanripo KR2k0090 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0090",
+      "sourceRepository": "KR2k0090",
+      "sourceNote": "正文取自 Kanripo KR2k0090（https://github.com/kanripo/KR2k0090）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 102,
+      "coverGlyph": "洛",
+      "frontmatter": "data/books/luoyangqielanji/frontmatter.json",
+      "searchIndex": "data/books/luoyangqielanji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 7,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/luoyangqielanji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "mengzi",
       "title": "孟子",
       "dynasty": "戰國",
@@ -3864,6 +4376,49 @@
     },
     {
       "schemaVersion": 1,
+      "id": "datangxiyuji",
+      "title": "大唐西域記",
+      "dynasty": "唐",
+      "author": "玄奘述、辯機編",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history",
+        "religion"
+      ],
+      "tags": [
+        "玄奘",
+        "西域",
+        "行記"
+      ],
+      "description": "記述玄奘西行所見諸國地理、風俗、宗教與交通路線。",
+      "edition": "Kanripo KR2k0137 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0137",
+      "sourceRepository": "KR2k0137",
+      "sourceNote": "正文取自 Kanripo KR2k0137（https://github.com/kanripo/KR2k0137）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 103,
+      "coverGlyph": "大",
+      "frontmatter": "data/books/datangxiyuji/frontmatter.json",
+      "searchIndex": "data/books/datangxiyuji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 14,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/datangxiyuji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "lunyu",
       "title": "論語",
       "dynasty": "春秋戰國",
@@ -3904,6 +4459,49 @@
         "entryLabel": "條"
       },
       "manifest": "data/books/lunyu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "foguoji",
+      "title": "佛國記",
+      "dynasty": "東晉",
+      "author": "釋法顯",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history",
+        "religion"
+      ],
+      "tags": [
+        "法顯",
+        "求法",
+        "行記"
+      ],
+      "description": "法顯記述西行求法歷程及印度、師子國等地見聞的遊記。",
+      "edition": "Kanripo KR2k0136 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0136",
+      "sourceRepository": "KR2k0136",
+      "sourceNote": "正文取自 Kanripo KR2k0136（https://github.com/kanripo/KR2k0136）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 104,
+      "coverGlyph": "佛",
+      "frontmatter": "data/books/foguoji/frontmatter.json",
+      "searchIndex": "data/books/foguoji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 2,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/foguoji/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -3993,6 +4591,91 @@
     },
     {
       "schemaVersion": 1,
+      "id": "dongjingmenghualu",
+      "title": "東京夢華錄",
+      "dynasty": "南宋",
+      "author": "孟元老",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history",
+        "literature"
+      ],
+      "tags": [
+        "北宋",
+        "開封",
+        "城市風俗"
+      ],
+      "description": "追記北宋東京坊市、節令、飲食與典禮的城市生活筆記。",
+      "edition": "Kanripo KR2k0111 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0111",
+      "sourceRepository": "KR2k0111",
+      "sourceNote": "正文取自 Kanripo KR2k0111（https://github.com/kanripo/KR2k0111）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 105,
+      "coverGlyph": "東",
+      "frontmatter": "data/books/dongjingmenghualu/frontmatter.json",
+      "searchIndex": "data/books/dongjingmenghualu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 12,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/dongjingmenghualu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lingwaidaida",
+      "title": "嶺外代答",
+      "dynasty": "南宋",
+      "author": "周去非",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history"
+      ],
+      "tags": [
+        "嶺南",
+        "周去非",
+        "風土"
+      ],
+      "description": "記載嶺南地理、物產、民族與海外諸國見聞。",
+      "edition": "Kanripo KR2k0116 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0116",
+      "sourceRepository": "KR2k0116",
+      "sourceNote": "正文取自 Kanripo KR2k0116（https://github.com/kanripo/KR2k0116）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 106,
+      "coverGlyph": "嶺",
+      "frontmatter": "data/books/lingwaidaida/frontmatter.json",
+      "searchIndex": "data/books/lingwaidaida/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 13,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/lingwaidaida/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "sanzijing",
       "title": "三字經",
       "dynasty": "南宋",
@@ -4076,6 +4759,91 @@
         "entryLabel": "條"
       },
       "manifest": "data/books/baijiaxing/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "guihaiyuhengzhi",
+      "title": "桂海虞衡志",
+      "dynasty": "南宋",
+      "author": "范成大",
+      "category": "shi",
+      "subcategory": "dili",
+      "topics": [
+        "classics",
+        "history",
+        "literature"
+      ],
+      "tags": [
+        "范成大",
+        "廣西",
+        "風土"
+      ],
+      "description": "范成大記述桂海山川、物產、風土與南方民族見聞。",
+      "edition": "Kanripo KR2k0115 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR2k0115",
+      "sourceRepository": "KR2k0115",
+      "sourceNote": "正文取自 Kanripo KR2k0115（https://github.com/kanripo/KR2k0115）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 107,
+      "coverGlyph": "桂",
+      "frontmatter": "data/books/guihaiyuhengzhi/frontmatter.json",
+      "searchIndex": "data/books/guihaiyuhengzhi/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 3,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/guihaiyuhengzhi/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lvshichunqiu",
+      "title": "呂氏春秋",
+      "dynasty": "戰國秦",
+      "author": "呂不韋等編；高誘注",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "呂不韋",
+        "雜家",
+        "高誘"
+      ],
+      "description": "呂不韋門客集體編撰，兼采諸子以論治國、修身與自然時令。",
+      "edition": "Kanripo KR3j0009 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0009",
+      "sourceRepository": "KR3j0009",
+      "sourceNote": "正文取自 Kanripo KR3j0009（https://github.com/kanripo/KR3j0009）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 108,
+      "coverGlyph": "呂",
+      "frontmatter": "data/books/lvshichunqiu/frontmatter.json",
+      "searchIndex": "data/books/lvshichunqiu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 27,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/lvshichunqiu/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4165,6 +4933,90 @@
     },
     {
       "schemaVersion": 1,
+      "id": "huainanzi",
+      "title": "淮南鴻烈解",
+      "dynasty": "西漢",
+      "author": "劉安等撰；高誘注",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "劉安",
+        "淮南子",
+        "高誘"
+      ],
+      "description": "西漢淮南王劉安及其賓客撰述，會通道家與陰陽、天文、政論。",
+      "edition": "Kanripo KR3j0010 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0010",
+      "sourceRepository": "KR3j0010",
+      "sourceNote": "正文取自 Kanripo KR3j0010（https://github.com/kanripo/KR3j0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 109,
+      "coverGlyph": "淮",
+      "frontmatter": "data/books/huainanzi/frontmatter.json",
+      "searchIndex": "data/books/huainanzi/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 24,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/huainanzi/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lunheng",
+      "title": "論衡",
+      "dynasty": "東漢",
+      "author": "王充",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "王充",
+        "漢代思想",
+        "考實"
+      ],
+      "description": "王充以問難和考實精神評論天人、性命、鬼神與俗說。",
+      "edition": "Kanripo KR3j0080 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0080",
+      "sourceRepository": "KR3j0080",
+      "sourceNote": "正文取自 Kanripo KR3j0080（https://github.com/kanripo/KR3j0080）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 110,
+      "coverGlyph": "論",
+      "frontmatter": "data/books/lunheng/frontmatter.json",
+      "searchIndex": "data/books/lunheng/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 32,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/lunheng/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "shenglvqimeng",
       "title": "聲律啟蒙",
       "dynasty": "清",
@@ -4210,6 +5062,49 @@
     },
     {
       "schemaVersion": 1,
+      "id": "yanshijiaxun",
+      "title": "顔氏家訓",
+      "dynasty": "北齊",
+      "author": "顏之推",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "thought",
+        "education"
+      ],
+      "tags": [
+        "顏之推",
+        "家訓",
+        "南北朝"
+      ],
+      "description": "顏之推論修身、治家、教育與文章，保存南北朝社會風俗。",
+      "edition": "Kanripo KR3j0014 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0014",
+      "sourceRepository": "KR3j0014",
+      "sourceNote": "正文取自 Kanripo KR3j0014（https://github.com/kanripo/KR3j0014）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 111,
+      "coverGlyph": "顔",
+      "frontmatter": "data/books/yanshijiaxun/frontmatter.json",
+      "searchIndex": "data/books/yanshijiaxun/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 1,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/yanshijiaxun/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "zhuzijiaxun",
       "title": "朱子家訓",
       "dynasty": "清",
@@ -4250,6 +5145,49 @@
         "entryLabel": "條"
       },
       "manifest": "data/books/zhuzijiaxun/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renwuzhi",
+      "title": "人物志",
+      "dynasty": "三國魏",
+      "author": "劉劭",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "thought",
+        "history"
+      ],
+      "tags": [
+        "劉劭",
+        "才性",
+        "人物品鑑"
+      ],
+      "description": "劉劭辨析人物才性、鑒識與任用，是魏晉人物品鑑的重要論著。",
+      "edition": "Kanripo KR3j0011 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0011",
+      "sourceRepository": "KR3j0011",
+      "sourceNote": "正文取自 Kanripo KR3j0011（https://github.com/kanripo/KR3j0011）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 112,
+      "coverGlyph": "人",
+      "frontmatter": "data/books/renwuzhi/frontmatter.json",
+      "searchIndex": "data/books/renwuzhi/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 6,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/renwuzhi/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4340,6 +5278,48 @@
     },
     {
       "schemaVersion": 1,
+      "id": "zhujieshanghanlun",
+      "title": "注解傷寒論",
+      "dynasty": "東漢（金注本）",
+      "author": "張仲景撰；成無己注",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "傷寒論",
+        "張仲景",
+        "成無己"
+      ],
+      "description": "張仲景傷寒學文本的成無己注本，逐條闡釋六經辨證與方治。",
+      "edition": "Kanripo KR3e0008 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0008",
+      "sourceRepository": "KR3e0008",
+      "sourceNote": "正文取自 Kanripo KR3e0008（https://github.com/kanripo/KR3e0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 113,
+      "coverGlyph": "注",
+      "frontmatter": "data/books/zhujieshanghanlun/frontmatter.json",
+      "searchIndex": "data/books/zhujieshanghanlun/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/zhujieshanghanlun/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "wenzimengqiu",
       "title": "文字蒙求",
       "dynasty": "清",
@@ -4385,6 +5365,90 @@
     },
     {
       "schemaVersion": 1,
+      "id": "zhouhoubeijifang",
+      "title": "肘後備急方",
+      "dynasty": "東晉",
+      "author": "葛洪撰；陶弘景、楊用道增補",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "葛洪",
+        "方劑",
+        "急救"
+      ],
+      "description": "葛洪原撰的急救方書，後經陶弘景、楊用道增補，便於隨證檢方。",
+      "edition": "Kanripo KR3e0010 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0010",
+      "sourceRepository": "KR3e0010",
+      "sourceNote": "正文取自 Kanripo KR3e0010（https://github.com/kanripo/KR3e0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 114,
+      "coverGlyph": "肘",
+      "frontmatter": "data/books/zhouhoubeijifang/frontmatter.json",
+      "searchIndex": "data/books/zhouhoubeijifang/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 10,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/zhouhoubeijifang/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "maijing",
+      "title": "新刊王氏脈經",
+      "dynasty": "西晉",
+      "author": "王叔和",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "王叔和",
+        "脈學",
+        "診法"
+      ],
+      "description": "王叔和整理脈學與臟腑經絡診法，是現存重要脈學專著。",
+      "edition": "Kanripo KR3e0009 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0009",
+      "sourceRepository": "KR3e0009",
+      "sourceNote": "正文取自 Kanripo KR3e0009（https://github.com/kanripo/KR3e0009）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 115,
+      "coverGlyph": "新",
+      "frontmatter": "data/books/maijing/frontmatter.json",
+      "searchIndex": "data/books/maijing/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/maijing/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "qianjiashi",
       "title": "千家詩",
       "dynasty": "宋",
@@ -4426,6 +5490,48 @@
         "entryLabel": "首"
       },
       "manifest": "data/books/qianjiashi/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chaoshibingyuan",
+      "title": "巢氏諸病源候總論",
+      "dynasty": "隋",
+      "author": "巢元方等",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "thought"
+      ],
+      "tags": [
+        "巢元方",
+        "病因",
+        "證候"
+      ],
+      "description": "以病源、證候為綱論述各科疾病成因與症狀的隋代醫著。",
+      "edition": "Kanripo KR3e0012 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0012",
+      "sourceRepository": "KR3e0012",
+      "sourceNote": "正文取自 Kanripo KR3e0012（https://github.com/kanripo/KR3e0012）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 116,
+      "coverGlyph": "巢",
+      "frontmatter": "data/books/chaoshibingyuan/frontmatter.json",
+      "searchIndex": "data/books/chaoshibingyuan/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 3,
+        "sections": 52,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/chaoshibingyuan/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4517,6 +5623,48 @@
     },
     {
       "schemaVersion": 1,
+      "id": "waitaimiyaofang",
+      "title": "外臺祕要方",
+      "dynasty": "唐",
+      "author": "王燾",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "history"
+      ],
+      "tags": [
+        "王燾",
+        "方劑",
+        "唐代醫學"
+      ],
+      "description": "王燾彙輯唐以前醫論與方劑，保存大量已佚醫籍資料。",
+      "edition": "Kanripo KR3e0015 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0015",
+      "sourceRepository": "KR3e0015",
+      "sourceNote": "正文取自 Kanripo KR3e0015（https://github.com/kanripo/KR3e0015）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 117,
+      "coverGlyph": "外",
+      "frontmatter": "data/books/waitaimiyaofang/frontmatter.json",
+      "searchIndex": "data/books/waitaimiyaofang/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 3,
+        "sections": 44,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/waitaimiyaofang/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "caocao",
       "title": "曹操詩集",
       "dynasty": "東漢",
@@ -4556,6 +5704,48 @@
         "entryLabel": "首"
       },
       "manifest": "data/books/caocao/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "taipinghuiminhejijufang",
+      "title": "太平惠民和劑局方",
+      "dynasty": "北宋",
+      "author": "陳師文等奉敕編",
+      "category": "zi",
+      "subcategory": "yijia",
+      "topics": [
+        "classics",
+        "history"
+      ],
+      "tags": [
+        "陳師文",
+        "成藥",
+        "方劑"
+      ],
+      "description": "宋代官修成藥方書，按病證門類收載和劑局常用方。",
+      "edition": "Kanripo KR3e0033 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3e0033",
+      "sourceRepository": "KR3e0033",
+      "sourceNote": "正文取自 Kanripo KR3e0033（https://github.com/kanripo/KR3e0033）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 118,
+      "coverGlyph": "太",
+      "frontmatter": "data/books/taipinghuiminhejijufang/frontmatter.json",
+      "searchIndex": "data/books/taipinghuiminhejijufang/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 14,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/taipinghuiminhejijufang/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4601,6 +5791,90 @@
     },
     {
       "schemaVersion": 1,
+      "id": "yinshanzhengyao",
+      "title": "飲膳正要",
+      "dynasty": "元",
+      "author": "忽思慧",
+      "category": "zi",
+      "subcategory": "pulu",
+      "topics": [
+        "classics",
+        "history"
+      ],
+      "tags": [
+        "忽思慧",
+        "食療",
+        "飲食"
+      ],
+      "description": "忽思慧論述飲食營養、食療、食忌與宮廷膳饌的元代著作。",
+      "edition": "Kanripo KR3i0043 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3i0043",
+      "sourceRepository": "KR3i0043",
+      "sourceNote": "正文取自 Kanripo KR3i0043（https://github.com/kanripo/KR3i0043）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 119,
+      "coverGlyph": "飲",
+      "frontmatter": "data/books/yinshanzhengyao/frontmatter.json",
+      "searchIndex": "data/books/yinshanzhengyao/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 3,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/yinshanzhengyao/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "soushenji",
+      "title": "搜神記",
+      "dynasty": "東晉",
+      "author": "干寶",
+      "category": "zi",
+      "subcategory": "xiaoshuo",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "干寶",
+        "志怪",
+        "魏晉小說"
+      ],
+      "description": "干寶輯錄神靈、妖怪、變化與報應故事，是魏晉志怪代表作。",
+      "edition": "Kanripo KR3l0099 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3l0099",
+      "sourceRepository": "KR3l0099",
+      "sourceNote": "正文取自 Kanripo KR3l0099（https://github.com/kanripo/KR3l0099）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 120,
+      "coverGlyph": "搜",
+      "frontmatter": "data/books/soushenji/frontmatter.json",
+      "searchIndex": "data/books/soushenji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 22,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/soushenji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "youmengying",
       "title": "幽夢影",
       "dynasty": "清",
@@ -4641,6 +5915,49 @@
         "entryLabel": "條"
       },
       "manifest": "data/books/youmengying/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bowuzhi",
+      "title": "博物志",
+      "dynasty": "西晉",
+      "author": "張華",
+      "category": "zi",
+      "subcategory": "xiaoshuo",
+      "topics": [
+        "classics",
+        "literature",
+        "history"
+      ],
+      "tags": [
+        "張華",
+        "博物",
+        "志怪"
+      ],
+      "description": "張華分類記述山川、異物、神話與雜聞的博物志怪文獻。",
+      "edition": "Kanripo KR3l0123 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3l0123",
+      "sourceRepository": "KR3l0123",
+      "sourceNote": "正文取自 Kanripo KR3l0123（https://github.com/kanripo/KR3l0123）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 121,
+      "coverGlyph": "博",
+      "frontmatter": "data/books/bowuzhi/frontmatter.json",
+      "searchIndex": "data/books/bowuzhi/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/bowuzhi/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4730,6 +6047,49 @@
     },
     {
       "schemaVersion": 1,
+      "id": "xijingzaji",
+      "title": "西京雜記",
+      "dynasty": "漢",
+      "author": "劉歆（舊題）",
+      "category": "zi",
+      "subcategory": "xiaoshuo",
+      "topics": [
+        "classics",
+        "literature",
+        "history"
+      ],
+      "tags": [
+        "劉歆",
+        "漢代逸聞",
+        "長安"
+      ],
+      "description": "記述西漢長安宮室、人物、器物與逸聞的雜記，作者舊題劉歆。",
+      "edition": "Kanripo KR3l0001 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3l0001",
+      "sourceRepository": "KR3l0001",
+      "sourceNote": "正文取自 Kanripo KR3l0001（https://github.com/kanripo/KR3l0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 122,
+      "coverGlyph": "西",
+      "frontmatter": "data/books/xijingzaji/frontmatter.json",
+      "searchIndex": "data/books/xijingzaji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 7,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/xijingzaji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "quantangshi",
       "title": "全唐詩",
       "dynasty": "清",
@@ -4771,6 +6131,91 @@
         "entryLabel": "首"
       },
       "manifest": "data/books/quantangshi/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "shiyiji",
+      "title": "拾遺記",
+      "dynasty": "前秦",
+      "author": "王嘉",
+      "category": "zi",
+      "subcategory": "xiaoshuo",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "王嘉",
+        "志怪",
+        "前秦"
+      ],
+      "description": "王嘉記述上古至晉代神異傳聞與帝王逸事，文辭富麗。",
+      "edition": "Kanripo KR3l0098 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3l0098",
+      "sourceRepository": "KR3l0098",
+      "sourceNote": "正文取自 Kanripo KR3l0098（https://github.com/kanripo/KR3l0098）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 123,
+      "coverGlyph": "拾",
+      "frontmatter": "data/books/shiyiji/frontmatter.json",
+      "searchIndex": "data/books/shiyiji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 12,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/shiyiji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "beimengsuoyan",
+      "title": "北夢瑣言",
+      "dynasty": "北宋",
+      "author": "孫光憲",
+      "category": "zi",
+      "subcategory": "xiaoshuo",
+      "topics": [
+        "classics",
+        "literature",
+        "history"
+      ],
+      "tags": [
+        "孫光憲",
+        "唐五代",
+        "筆記"
+      ],
+      "description": "孫光憲記錄唐五代政治、人物與士大夫逸事的筆記。",
+      "edition": "Kanripo KR3l0023 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3l0023",
+      "sourceRepository": "KR3l0023",
+      "sourceNote": "正文取自 Kanripo KR3l0023（https://github.com/kanripo/KR3l0023）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 124,
+      "coverGlyph": "北",
+      "frontmatter": "data/books/beimengsuoyan/frontmatter.json",
+      "searchIndex": "data/books/beimengsuoyan/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 22,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/beimengsuoyan/manifest.json"
     },
     {
       "schemaVersion": 1,
@@ -4817,6 +6262,49 @@
     },
     {
       "schemaVersion": 1,
+      "id": "rizhilu",
+      "title": "日知錄",
+      "dynasty": "清",
+      "author": "顧炎武",
+      "category": "zi",
+      "subcategory": "zajia",
+      "topics": [
+        "classics",
+        "history",
+        "thought"
+      ],
+      "tags": [
+        "顧炎武",
+        "考據",
+        "學術筆記"
+      ],
+      "description": "顧炎武考論經史、制度、地理、風俗與詩文的學術劄記。",
+      "edition": "Kanripo KR3j0070 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR3j0070",
+      "sourceRepository": "KR3j0070",
+      "sourceNote": "正文取自 Kanripo KR3j0070（https://github.com/kanripo/KR3j0070）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 125,
+      "coverGlyph": "日",
+      "frontmatter": "data/books/rizhilu/frontmatter.json",
+      "searchIndex": "data/books/rizhilu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 35,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/rizhilu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "yuanqu",
       "title": "元曲",
       "dynasty": "元",
@@ -4858,6 +6346,594 @@
         "entryLabel": "首"
       },
       "manifest": "data/books/yuanqu/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "wangzianji",
+      "title": "王子安集",
+      "dynasty": "唐",
+      "author": "王勃",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "王勃",
+        "初唐",
+        "別集"
+      ],
+      "description": "彙存王勃賦、詩、序、碑等作品，呈現初唐文學風貌。",
+      "edition": "Kanripo KR4c0003 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0003",
+      "sourceRepository": "KR4c0003",
+      "sourceNote": "正文取自 Kanripo KR4c0003（https://github.com/kanripo/KR4c0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 126,
+      "coverGlyph": "王",
+      "frontmatter": "data/books/wangzianji/frontmatter.json",
+      "searchIndex": "data/books/wangzianji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 18,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/wangzianji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "menghaoranji",
+      "title": "孟浩然集",
+      "dynasty": "唐",
+      "author": "孟浩然",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "孟浩然",
+        "山水田園",
+        "唐詩"
+      ],
+      "description": "彙存孟浩然山水田園、行旅與贈答詩作，並收相關序文。",
+      "edition": "Kanripo KR4c0025 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0025",
+      "sourceRepository": "KR4c0025",
+      "sourceNote": "正文取自 Kanripo KR4c0025（https://github.com/kanripo/KR4c0025）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 127,
+      "coverGlyph": "孟",
+      "frontmatter": "data/books/menghaoranji/frontmatter.json",
+      "searchIndex": "data/books/menghaoranji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 5,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/menghaoranji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "litaibaiwenji",
+      "title": "李太白文集",
+      "dynasty": "唐",
+      "author": "李白",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "李白",
+        "唐詩",
+        "別集"
+      ],
+      "description": "彙存李白詩文，涵蓋樂府、古近體詩及各類文章。",
+      "edition": "Kanripo KR4c0012 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0012",
+      "sourceRepository": "KR4c0012",
+      "sourceNote": "正文取自 Kanripo KR4c0012（https://github.com/kanripo/KR4c0012）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 128,
+      "coverGlyph": "李",
+      "frontmatter": "data/books/litaibaiwenji/frontmatter.json",
+      "searchIndex": "data/books/litaibaiwenji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 31,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/litaibaiwenji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gaochangshiji",
+      "title": "高常侍集",
+      "dynasty": "唐",
+      "author": "高適",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "高適",
+        "邊塞詩",
+        "別集"
+      ],
+      "description": "高適詩文別集，以邊塞、送別與感懷作品著稱。",
+      "edition": "Kanripo KR4c0023 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0023",
+      "sourceRepository": "KR4c0023",
+      "sourceNote": "正文取自 Kanripo KR4c0023（https://github.com/kanripo/KR4c0023）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 129,
+      "coverGlyph": "高",
+      "frontmatter": "data/books/gaochangshiji/frontmatter.json",
+      "searchIndex": "data/books/gaochangshiji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 11,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/gaochangshiji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "weicishishiji",
+      "title": "韋刺史詩集",
+      "dynasty": "唐",
+      "author": "韋應物",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "韋應物",
+        "山水田園",
+        "唐詩"
+      ],
+      "description": "韋應物詩歌別集，保存山水田園、酬贈與懷古作品。",
+      "edition": "Kanripo KR4c0033 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0033",
+      "sourceRepository": "KR4c0033",
+      "sourceNote": "正文取自 Kanripo KR4c0033（https://github.com/kanripo/KR4c0033）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 130,
+      "coverGlyph": "韋",
+      "frontmatter": "data/books/weicishishiji/frontmatter.json",
+      "searchIndex": "data/books/weicishishiji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 12,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/weicishishiji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "liuhedongji",
+      "title": "柳河東集",
+      "dynasty": "唐",
+      "author": "柳宗元撰；韓醇音釋",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "柳宗元",
+        "韓醇",
+        "別集"
+      ],
+      "description": "柳宗元詩文別集，此本含宋韓醇音釋及外集。",
+      "edition": "Kanripo KR4c0048 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0048",
+      "sourceRepository": "KR4c0048",
+      "sourceNote": "正文取自 Kanripo KR4c0048（https://github.com/kanripo/KR4c0048）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 131,
+      "coverGlyph": "柳",
+      "frontmatter": "data/books/liuhedongji/frontmatter.json",
+      "searchIndex": "data/books/liuhedongji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 3,
+        "sections": 49,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/liuhedongji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "baishiwenji",
+      "title": "白氏文集",
+      "dynasty": "唐",
+      "author": "白居易",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "白居易",
+        "唐代文學",
+        "別集"
+      ],
+      "description": "彙存白居易詩、賦、策、序、碑等作品的大型別集。",
+      "edition": "Kanripo KR4c0069 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0069",
+      "sourceRepository": "KR4c0069",
+      "sourceNote": "正文取自 Kanripo KR4c0069（https://github.com/kanripo/KR4c0069）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 132,
+      "coverGlyph": "白",
+      "frontmatter": "data/books/baishiwenji/frontmatter.json",
+      "searchIndex": "data/books/baishiwenji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 4,
+        "sections": 73,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/baishiwenji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "yuanshichangqingji",
+      "title": "元氏長慶集",
+      "dynasty": "唐",
+      "author": "元稹",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "元稹",
+        "唐代文學",
+        "別集"
+      ],
+      "description": "元稹詩文別集，保存樂府、律詩、表狀、書序與碑誌。",
+      "edition": "Kanripo KR4c0068 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0068",
+      "sourceRepository": "KR4c0068",
+      "sourceNote": "正文取自 Kanripo KR4c0068（https://github.com/kanripo/KR4c0068）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 133,
+      "coverGlyph": "元",
+      "frontmatter": "data/books/yuanshichangqingji/frontmatter.json",
+      "searchIndex": "data/books/yuanshichangqingji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 4,
+        "sections": 62,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/yuanshichangqingji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "suxueshiwenji",
+      "title": "蘇學士文集",
+      "dynasty": "北宋",
+      "author": "蘇舜欽",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "蘇舜欽",
+        "北宋文學",
+        "別集"
+      ],
+      "description": "蘇舜欽詩文別集，保存其政治議論、書啟與詩歌作品。",
+      "edition": "Kanripo KR4d0034 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4d0034",
+      "sourceRepository": "KR4d0034",
+      "sourceNote": "正文取自 Kanripo KR4d0034（https://github.com/kanripo/KR4d0034）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 134,
+      "coverGlyph": "蘇",
+      "frontmatter": "data/books/suxueshiwenji/frontmatter.json",
+      "searchIndex": "data/books/suxueshiwenji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 18,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/suxueshiwenji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "huaihaiji",
+      "title": "淮海集",
+      "dynasty": "北宋",
+      "author": "秦觀",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "秦觀",
+        "北宋文學",
+        "別集"
+      ],
+      "description": "秦觀詩文別集，兼收詩、文與詞作，呈現北宋晚期文學面貌。",
+      "edition": "Kanripo KR4d0091 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4d0091",
+      "sourceRepository": "KR4d0091",
+      "sourceNote": "正文取自 Kanripo KR4d0091（https://github.com/kanripo/KR4d0091）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 135,
+      "coverGlyph": "淮",
+      "frontmatter": "data/books/huaihaiji/frontmatter.json",
+      "searchIndex": "data/books/huaihaiji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 3,
+        "sections": 52,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/huaihaiji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "jianzhaiji",
+      "title": "簡齋集",
+      "dynasty": "南宋",
+      "author": "陳與義",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "陳與義",
+        "南宋詩",
+        "別集"
+      ],
+      "description": "陳與義詩文別集，以兩宋之交的行旅、感時與詠物詩為重。",
+      "edition": "Kanripo KR4d0153 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4d0153",
+      "sourceRepository": "KR4d0153",
+      "sourceNote": "正文取自 Kanripo KR4d0153（https://github.com/kanripo/KR4d0153）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 136,
+      "coverGlyph": "簡",
+      "frontmatter": "data/books/jianzhaiji/frontmatter.json",
+      "searchIndex": "data/books/jianzhaiji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 1,
+        "sections": 19,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/jianzhaiji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "weinanwenji",
+      "title": "渭南文集",
+      "dynasty": "南宋",
+      "author": "陸游",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "陸游",
+        "南宋文學",
+        "別集"
+      ],
+      "description": "陸游文章別集，收序、記、書、碑、祭文等多體作品。",
+      "edition": "Kanripo KR4d0268 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4d0268",
+      "sourceRepository": "KR4d0268",
+      "sourceNote": "正文取自 Kanripo KR4d0268（https://github.com/kanripo/KR4d0268）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 137,
+      "coverGlyph": "渭",
+      "frontmatter": "data/books/weinanwenji/frontmatter.json",
+      "searchIndex": "data/books/weinanwenji/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 3,
+        "sections": 51,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/weinanwenji/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "fenmenjizhudugongbushi",
+      "title": "分門集註杜工部詩",
+      "dynasty": "唐（宋集註本）",
+      "author": "杜甫撰；宋人集註",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "杜甫",
+        "宋人集註",
+        "唐詩"
+      ],
+      "description": "宋人彙集眾家注釋的杜甫詩集，按題材分門編次。",
+      "edition": "Kanripo KR4c0018 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0018",
+      "sourceRepository": "KR4c0018",
+      "sourceNote": "正文取自 Kanripo KR4c0018（https://github.com/kanripo/KR4c0018）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 138,
+      "coverGlyph": "分",
+      "frontmatter": "data/books/fenmenjizhudugongbushi/frontmatter.json",
+      "searchIndex": "data/books/fenmenjizhudugongbushi/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 27,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/fenmenjizhudugongbushi/manifest.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "wangyouchengjijianzhu",
+      "title": "王右丞集箋注",
+      "dynasty": "唐（清箋注本）",
+      "author": "王維撰；趙殿成箋注",
+      "category": "ji",
+      "subcategory": "bieji",
+      "topics": [
+        "classics",
+        "literature"
+      ],
+      "tags": [
+        "王維",
+        "趙殿成",
+        "唐詩"
+      ],
+      "description": "王維詩文集，清趙殿成箋注並附相關考訂資料。",
+      "edition": "Kanripo KR4c0022 數字文本",
+      "sourceUrl": "https://github.com/kanripo/KR4c0022",
+      "sourceRepository": "KR4c0022",
+      "sourceNote": "正文取自 Kanripo KR4c0022（https://github.com/kanripo/KR4c0022）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+      "language": "zh-Hant",
+      "layout": "prose",
+      "featured": false,
+      "order": 139,
+      "coverGlyph": "王",
+      "frontmatter": "data/books/wangyouchengjijianzhu/frontmatter.json",
+      "searchIndex": "data/books/wangyouchengjijianzhu/search-index.json",
+      "sectionLabel": "目",
+      "entryLabel": "條",
+      "stats": {
+        "volumes": 2,
+        "sections": 32,
+        "entries": 0,
+        "commentaries": 0,
+        "variants": 0,
+        "sectionLabel": "目",
+        "entryLabel": "條"
+      },
+      "manifest": "data/books/wangyouchengjijianzhu/manifest.json"
     }
   ]
 }

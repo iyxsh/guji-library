@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "zhujieshanghanlun",
+  "title": "注解傷寒論",
+  "dynasty": "東漢（金注本）",
+  "author": "張仲景撰；成無己注",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "傷寒論",
+    "張仲景",
+    "成無己"
+  ],
+  "description": "張仲景傷寒學文本的成無己注本，逐條闡釋六經辨證與方治。",
+  "edition": "Kanripo KR3e0008 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0008",
+  "sourceRepository": "KR3e0008",
+  "sourceNote": "正文取自 Kanripo KR3e0008（https://github.com/kanripo/KR3e0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 113,
+  "coverGlyph": "注",
+  "frontmatter": "data/books/zhujieshanghanlun/frontmatter.json",
+  "searchIndex": "data/books/zhujieshanghanlun/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/zhujieshanghanlun/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "注解傷寒論 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "注解傷寒論 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "注解傷寒論 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "注解傷寒論 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "注解傷寒論 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "注解傷寒論 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "注解傷寒論 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "注解傷寒論 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "注解傷寒論 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "注解傷寒論 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "注解傷寒論 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

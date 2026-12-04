@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "yinshanzhengyao",
+  "title": "飲膳正要",
+  "dynasty": "元",
+  "author": "忽思慧",
+  "category": "zi",
+  "subcategory": "pulu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "忽思慧",
+    "食療",
+    "飲食"
+  ],
+  "description": "忽思慧論述飲食營養、食療、食忌與宮廷膳饌的元代著作。",
+  "edition": "Kanripo KR3i0043 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3i0043",
+  "sourceRepository": "KR3i0043",
+  "sourceNote": "正文取自 Kanripo KR3i0043（https://github.com/kanripo/KR3i0043）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 119,
+  "coverGlyph": "飲",
+  "frontmatter": "data/books/yinshanzhengyao/frontmatter.json",
+  "searchIndex": "data/books/yinshanzhengyao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/yinshanzhengyao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "飲膳正要 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "飲膳正要 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "飲膳正要 2",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

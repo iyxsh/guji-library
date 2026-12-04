@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "dongjingmenghualu",
+  "title": "東京夢華錄",
+  "dynasty": "南宋",
+  "author": "孟元老",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "北宋",
+    "開封",
+    "城市風俗"
+  ],
+  "description": "追記北宋東京坊市、節令、飲食與典禮的城市生活筆記。",
+  "edition": "Kanripo KR2k0111 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0111",
+  "sourceRepository": "KR2k0111",
+  "sourceNote": "正文取自 Kanripo KR2k0111（https://github.com/kanripo/KR2k0111）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 105,
+  "coverGlyph": "東",
+  "frontmatter": "data/books/dongjingmenghualu/frontmatter.json",
+  "searchIndex": "data/books/dongjingmenghualu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/dongjingmenghualu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "東京夢華錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "東京夢華錄 自序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "東京夢華錄 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "東京夢華錄 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "東京夢華錄 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "東京夢華錄 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "東京夢華錄 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "東京夢華錄 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "東京夢華錄 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "東京夢華錄 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "東京夢華錄 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "東京夢華錄 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 12,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

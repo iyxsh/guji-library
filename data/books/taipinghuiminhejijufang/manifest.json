@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "taipinghuiminhejijufang",
+  "title": "太平惠民和劑局方",
+  "dynasty": "北宋",
+  "author": "陳師文等奉敕編",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "陳師文",
+    "成藥",
+    "方劑"
+  ],
+  "description": "宋代官修成藥方書，按病證門類收載和劑局常用方。",
+  "edition": "Kanripo KR3e0033 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0033",
+  "sourceRepository": "KR3e0033",
+  "sourceNote": "正文取自 Kanripo KR3e0033（https://github.com/kanripo/KR3e0033）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 118,
+  "coverGlyph": "太",
+  "frontmatter": "data/books/taipinghuiminhejijufang/frontmatter.json",
+  "searchIndex": "data/books/taipinghuiminhejijufang/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–14 個）",
+      "file": "data/books/taipinghuiminhejijufang/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "太平惠民和劑局方提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "太平惠民和劑局方卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "太平恵民和劑局方指南總論卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 14,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

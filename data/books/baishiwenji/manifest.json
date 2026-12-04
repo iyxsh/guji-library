@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "id": "baishiwenji",
+  "title": "白氏文集",
+  "dynasty": "唐",
+  "author": "白居易",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "白居易",
+    "唐代文學",
+    "別集"
+  ],
+  "description": "彙存白居易詩、賦、策、序、碑等作品的大型別集。",
+  "edition": "Kanripo KR4c0069 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0069",
+  "sourceRepository": "KR4c0069",
+  "sourceNote": "正文取自 Kanripo KR4c0069（https://github.com/kanripo/KR4c0069）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 132,
+  "coverGlyph": "白",
+  "frontmatter": "data/books/baishiwenji/frontmatter.json",
+  "searchIndex": "data/books/baishiwenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/baishiwenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "白氏文集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "白氏文集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "白氏文集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "白氏文集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "白氏文集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "白氏文集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "白氏文集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "白氏文集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "白氏文集 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "白氏文集 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "白氏文集 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "白氏文集 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "白氏文集 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "白氏文集 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "白氏文集 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "白氏文集 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "白氏文集 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "白氏文集 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "白氏文集 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "白氏文集 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/baishiwenji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "白氏文集 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "白氏文集 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "白氏文集 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "白氏文集 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "白氏文集 24",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "白氏文集 25",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "白氏文集 26",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "白氏文集 27",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "白氏文集 28",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "白氏文集 29",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "白氏文集 30",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "白氏文集 31",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "白氏文集 32",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "白氏文集 33",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "白氏文集 34",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "白氏文集 35",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "白氏文集 36",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "白氏文集 37",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "白氏文集 38",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "白氏文集 39",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/baishiwenji/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "白氏文集 40",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "白氏文集 41",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "白氏文集 42",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "白氏文集 43",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "白氏文集 44",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "白氏文集 45",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "白氏文集 46",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "白氏文集 47",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "白氏文集 48",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "白氏文集 49",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "白氏文集 50",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "白氏文集 51",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "白氏文集 52",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "白氏文集 53",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "白氏文集 54",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "白氏文集 55",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "白氏文集 56",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "白氏文集 57",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "白氏文集 58",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "白氏文集 59",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–73 個）",
+      "file": "data/books/baishiwenji/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00061",
+          "title": "白氏文集 60",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "白氏文集 61",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "白氏文集 62",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "白氏文集 63",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "白氏文集 64",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "白氏文集 65",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "白氏文集 66",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "白氏文集 67",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "白氏文集 68",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "白氏文集 69",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "白氏文集 70",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "白氏文集 71",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "白氏文集 72",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 4,
+    "sections": 73,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

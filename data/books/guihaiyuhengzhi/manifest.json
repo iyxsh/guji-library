@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "guihaiyuhengzhi",
+  "title": "桂海虞衡志",
+  "dynasty": "南宋",
+  "author": "范成大",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "范成大",
+    "廣西",
+    "風土"
+  ],
+  "description": "范成大記述桂海山川、物產、風土與南方民族見聞。",
+  "edition": "Kanripo KR2k0115 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0115",
+  "sourceRepository": "KR2k0115",
+  "sourceNote": "正文取自 Kanripo KR2k0115（https://github.com/kanripo/KR2k0115）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 107,
+  "coverGlyph": "桂",
+  "frontmatter": "data/books/guihaiyuhengzhi/frontmatter.json",
+  "searchIndex": "data/books/guihaiyuhengzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/guihaiyuhengzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "桂海虞衡志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "桂海虞衡志 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "桂海虞衡志 桂海虞衡志",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

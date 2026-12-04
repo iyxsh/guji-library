@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "soushenji",
+  "title": "搜神記",
+  "dynasty": "東晉",
+  "author": "干寶",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "干寶",
+    "志怪",
+    "魏晉小說"
+  ],
+  "description": "干寶輯錄神靈、妖怪、變化與報應故事，是魏晉志怪代表作。",
+  "edition": "Kanripo KR3l0099 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0099",
+  "sourceRepository": "KR3l0099",
+  "sourceNote": "正文取自 Kanripo KR3l0099（https://github.com/kanripo/KR3l0099）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 120,
+  "coverGlyph": "搜",
+  "frontmatter": "data/books/soushenji/frontmatter.json",
+  "searchIndex": "data/books/soushenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/soushenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "搜神記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "搜神記 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "搜神記 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "搜神記 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "搜神記 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "搜神記 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "搜神記 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "搜神記 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "搜神記 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "搜神記 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "搜神記 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "搜神記 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "搜神記 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "搜神記 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "搜神記 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "搜神記 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "搜神記 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "搜神記 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "搜神記 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "搜神記 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "搜神記 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–21 個）",
+      "file": "data/books/soushenji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00022",
+          "title": "搜神記 卷二十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 22,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

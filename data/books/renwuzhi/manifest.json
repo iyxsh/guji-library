@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "renwuzhi",
+  "title": "人物志",
+  "dynasty": "三國魏",
+  "author": "劉劭",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "劉劭",
+    "才性",
+    "人物品鑑"
+  ],
+  "description": "劉劭辨析人物才性、鑒識與任用，是魏晉人物品鑑的重要論著。",
+  "edition": "Kanripo KR3j0011 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0011",
+  "sourceRepository": "KR3j0011",
+  "sourceNote": "正文取自 Kanripo KR3j0011（https://github.com/kanripo/KR3j0011）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 112,
+  "coverGlyph": "人",
+  "frontmatter": "data/books/renwuzhi/frontmatter.json",
+  "searchIndex": "data/books/renwuzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/renwuzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "人物志 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "人物志 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "人物志 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "人物志 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "人物志 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "人物志 5",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 6,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

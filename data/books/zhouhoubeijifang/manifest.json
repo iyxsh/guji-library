@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "zhouhoubeijifang",
+  "title": "肘後備急方",
+  "dynasty": "東晉",
+  "author": "葛洪撰；陶弘景、楊用道增補",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "葛洪",
+    "方劑",
+    "急救"
+  ],
+  "description": "葛洪原撰的急救方書，後經陶弘景、楊用道增補，便於隨證檢方。",
+  "edition": "Kanripo KR3e0010 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0010",
+  "sourceRepository": "KR3e0010",
+  "sourceNote": "正文取自 Kanripo KR3e0010（https://github.com/kanripo/KR3e0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 114,
+  "coverGlyph": "肘",
+  "frontmatter": "data/books/zhouhoubeijifang/frontmatter.json",
+  "searchIndex": "data/books/zhouhoubeijifang/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–9 個）",
+      "file": "data/books/zhouhoubeijifang/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "肘後備急方 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "肘後備急方 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "肘後備急方 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "肘後備急方 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "肘後備急方 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "肘後備急方 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "肘後備急方 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "肘後備急方 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "肘後備急方 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "肘後備急方 卷八",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 10,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

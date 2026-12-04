@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "beimengsuoyan",
+  "title": "北夢瑣言",
+  "dynasty": "北宋",
+  "author": "孫光憲",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature",
+    "history"
+  ],
+  "tags": [
+    "孫光憲",
+    "唐五代",
+    "筆記"
+  ],
+  "description": "孫光憲記錄唐五代政治、人物與士大夫逸事的筆記。",
+  "edition": "Kanripo KR3l0023 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0023",
+  "sourceRepository": "KR3l0023",
+  "sourceNote": "正文取自 Kanripo KR3l0023（https://github.com/kanripo/KR3l0023）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 124,
+  "coverGlyph": "北",
+  "frontmatter": "data/books/beimengsuoyan/frontmatter.json",
+  "searchIndex": "data/books/beimengsuoyan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/beimengsuoyan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "北夢瑣言 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "北夢瑣言 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "北夢瑣言 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "北夢瑣言 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "北夢瑣言 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "北夢瑣言 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "北夢瑣言 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "北夢瑣言 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "北夢瑣言 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "北夢瑣言 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "北夢瑣言 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "北夢瑣言 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "北夢瑣言 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "北夢瑣言 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "北夢瑣言 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "北夢瑣言 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "北夢瑣言 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "北夢瑣言 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "北夢瑣言 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "北夢瑣言 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "北夢瑣言 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–21 個）",
+      "file": "data/books/beimengsuoyan/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00022",
+          "title": "北夢瑣言 卷二十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 22,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

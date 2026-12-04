@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "id": "yuanshichangqingji",
+  "title": "元氏長慶集",
+  "dynasty": "唐",
+  "author": "元稹",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "元稹",
+    "唐代文學",
+    "別集"
+  ],
+  "description": "元稹詩文別集，保存樂府、律詩、表狀、書序與碑誌。",
+  "edition": "Kanripo KR4c0068 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0068",
+  "sourceRepository": "KR4c0068",
+  "sourceNote": "正文取自 Kanripo KR4c0068（https://github.com/kanripo/KR4c0068）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 133,
+  "coverGlyph": "元",
+  "frontmatter": "data/books/yuanshichangqingji/frontmatter.json",
+  "searchIndex": "data/books/yuanshichangqingji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/yuanshichangqingji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "元氏長慶集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "元氏長慶集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "元氏長慶集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "元氏長慶集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "元氏長慶集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "元氏長慶集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "元氏長慶集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "元氏長慶集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "元氏長慶集 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "元氏長慶集 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "元氏長慶集 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "元氏長慶集 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "元氏長慶集 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "元氏長慶集 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "元氏長慶集 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "元氏長慶集 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "元氏長慶集 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "元氏長慶集 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "元氏長慶集 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "元氏長慶集 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/yuanshichangqingji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "元氏長慶集 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "元氏長慶集 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "元氏長慶集 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "元氏長慶集 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "元氏長慶集 24",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "元氏長慶集 25",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "元氏長慶集 26",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "元氏長慶集 27",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "元氏長慶集 28",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "元氏長慶集 29",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "元氏長慶集 30",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "元氏長慶集 31",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "元氏長慶集 32",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "元氏長慶集 33",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "元氏長慶集 34",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "元氏長慶集 35",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "元氏長慶集 36",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "元氏長慶集 37",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "元氏長慶集 38",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "元氏長慶集 39",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/yuanshichangqingji/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "元氏長慶集 40",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "元氏長慶集 41",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "元氏長慶集 42",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "元氏長慶集 43",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "元氏長慶集 44",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "元氏長慶集 45",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "元氏長慶集 46",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "元氏長慶集 47",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "元氏長慶集 48",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "元氏長慶集 49",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "元氏長慶集 50",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "元氏長慶集 51",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "元氏長慶集 52",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "元氏長慶集 53",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "元氏長慶集 54",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "元氏長慶集 55",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "元氏長慶集 56",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "元氏長慶集 57",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "元氏長慶集 58",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "元氏長慶集 59",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–62 個）",
+      "file": "data/books/yuanshichangqingji/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00061",
+          "title": "元氏長慶集 60",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "元氏長慶集 61",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 4,
+    "sections": 62,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

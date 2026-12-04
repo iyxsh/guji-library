@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "wuyuechunqiu",
+  "title": "吴越春秋",
+  "dynasty": "東漢",
+  "author": "趙曄",
+  "category": "shi",
+  "subcategory": "zashi",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "吳越史",
+    "趙曄",
+    "雜史"
+  ],
+  "description": "記述吳、越興亡及伍子胥等人物事跡的東漢雜史。",
+  "edition": "Kanripo KR2i0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2i0001",
+  "sourceRepository": "KR2i0001",
+  "sourceNote": "正文取自 Kanripo KR2i0001（https://github.com/kanripo/KR2i0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 99,
+  "coverGlyph": "吴",
+  "frontmatter": "data/books/wuyuechunqiu/frontmatter.json",
+  "searchIndex": "data/books/wuyuechunqiu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/wuyuechunqiu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "吴越春秋 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "吴越春秋 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "吴越春秋 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "吴越春秋 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "吴越春秋 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "吴越春秋 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "吴越春秋 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "吴越春秋 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "吴越春秋 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "吴越春秋 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "吴越春秋 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "jianzhaiji",
+  "title": "簡齋集",
+  "dynasty": "南宋",
+  "author": "陳與義",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "陳與義",
+    "南宋詩",
+    "別集"
+  ],
+  "description": "陳與義詩文別集，以兩宋之交的行旅、感時與詠物詩為重。",
+  "edition": "Kanripo KR4d0153 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4d0153",
+  "sourceRepository": "KR4d0153",
+  "sourceNote": "正文取自 Kanripo KR4d0153（https://github.com/kanripo/KR4d0153）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 136,
+  "coverGlyph": "簡",
+  "frontmatter": "data/books/jianzhaiji/frontmatter.json",
+  "searchIndex": "data/books/jianzhaiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–17 個）",
+      "file": "data/books/jianzhaiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "簡齋集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "簡齋集 原引",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "簡齋集 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "簡齋集 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "簡齋集 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "簡齋集 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "簡齋集 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "簡齋集 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "簡齋集 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "簡齋集 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "簡齋集 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "簡齋集 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "簡齋集 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "簡齋集 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "簡齋集 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "簡齋集 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "簡齋集 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "簡齋集 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "簡齋集 卷十六",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 19,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

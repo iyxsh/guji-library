@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "yili",
+  "title": "儀禮",
+  "dynasty": "先秦至漢",
+  "author": "佚名；鄭玄注",
+  "category": "jing",
+  "subcategory": "li",
+  "topics": [
+    "classics",
+    "history",
+    "thought"
+  ],
+  "tags": [
+    "三禮",
+    "禮制",
+    "鄭玄"
+  ],
+  "description": "記載士冠、士昏、聘、射等禮儀及鄭玄注的三禮文獻。",
+  "edition": "Kanripo KR1d0026 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1d0026",
+  "sourceRepository": "KR1d0026",
+  "sourceNote": "正文取自 Kanripo KR1d0026（https://github.com/kanripo/KR1d0026）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 91,
+  "coverGlyph": "儀",
+  "frontmatter": "data/books/yili/frontmatter.json",
+  "searchIndex": "data/books/yili/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–17 個）",
+      "file": "data/books/yili/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "儀禮 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "儀禮 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "儀禮 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "儀禮 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "儀禮 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "儀禮 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "儀禮 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "儀禮 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "儀禮 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "儀禮 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "儀禮 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "儀禮 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "儀禮 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "儀禮 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "儀禮 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "儀禮 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "儀禮 17",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 17,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

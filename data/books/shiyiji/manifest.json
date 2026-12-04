@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "shiyiji",
+  "title": "拾遺記",
+  "dynasty": "前秦",
+  "author": "王嘉",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "王嘉",
+    "志怪",
+    "前秦"
+  ],
+  "description": "王嘉記述上古至晉代神異傳聞與帝王逸事，文辭富麗。",
+  "edition": "Kanripo KR3l0098 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0098",
+  "sourceRepository": "KR3l0098",
+  "sourceNote": "正文取自 Kanripo KR3l0098（https://github.com/kanripo/KR3l0098）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 123,
+  "coverGlyph": "拾",
+  "frontmatter": "data/books/shiyiji/frontmatter.json",
+  "searchIndex": "data/books/shiyiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/shiyiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "拾遺記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "拾遺記 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "拾遺記 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "拾遺記 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "拾遺記 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "拾遺記 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "拾遺記 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "拾遺記 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "拾遺記 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "拾遺記 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "拾遺記 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "拾遺記 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 12,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "guangya",
+  "title": "廣雅",
+  "dynasty": "三國魏",
+  "author": "張揖",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "訓詁",
+    "張揖",
+    "辭書"
+  ],
+  "description": "張揖增廣《爾雅》而成的訓詁書，保存大量魏以前詞彙。",
+  "edition": "Kanripo KR1j0008 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1j0008",
+  "sourceRepository": "KR1j0008",
+  "sourceNote": "正文取自 Kanripo KR1j0008（https://github.com/kanripo/KR1j0008）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 97,
+  "coverGlyph": "廣",
+  "frontmatter": "data/books/guangya/frontmatter.json",
+  "searchIndex": "data/books/guangya/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–10 個）",
+      "file": "data/books/guangya/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "廣雅提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "廣雅表",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "廣雅原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "廣雅卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "廣雅卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "廣雅卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "廣雅卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "廣雅",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "廣雅卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "廣雅卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "廣雅卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "廣雅卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "廣雅卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 13,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
