@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "id": "tanghuiyao",
+  "title": "唐會要",
+  "dynasty": "北宋",
+  "author": "王溥",
+  "category": "shi",
+  "subcategory": "zhengshu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "唐代制度",
+    "會要",
+    "王溥"
+  ],
+  "description": "分門彙錄唐代制度沿革、政事與社會文化資料的政書。",
+  "edition": "Kanripo KR2m0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2m0002",
+  "sourceRepository": "KR2m0002",
+  "sourceNote": "正文取自 Kanripo KR2m0002（https://github.com/kanripo/KR2m0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 156,
+  "coverGlyph": "唐",
+  "frontmatter": "data/books/tanghuiyao/frontmatter.json",
+  "searchIndex": "data/books/tanghuiyao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "唐會要 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "唐會要 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "唐會要 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "唐會要 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "唐會要 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "唐會要 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "唐會要 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "唐會要 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "唐會要 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "唐會要 卷九上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "唐會要 卷九下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "唐會要 卷十上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "唐會要 卷十下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "唐會要 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "唐會要 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "唐會要 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "唐會要 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "唐會要 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "唐會要 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "唐會要 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "唐會要 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "唐會要 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00023",
+          "title": "唐會要 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "唐會要 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "唐會要 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "唐會要 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "唐會要 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "唐會要 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "唐會要 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "唐會要 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "唐會要 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "唐會要 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "唐會要 卷三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "唐會要 卷三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "唐會要 卷三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "唐會要 卷三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "唐會要 卷三十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "唐會要 卷三十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "唐會要 卷三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "唐會要 卷三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "唐會要 卷三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "唐會要 卷三十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00043",
+          "title": "唐會要 卷四十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "唐會要 卷四十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "唐會要 卷四十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "唐會要 卷四十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "唐會要 卷四十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "唐會要 卷四十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "唐會要 卷四十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "唐會要 卷四十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "唐會要 卷四十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "唐會要 卷四十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "唐會要 卷五十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "唐會要 卷五十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "唐會要 卷五十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "唐會要 卷五十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "唐會要 卷五十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "唐會要 卷五十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "唐會要 卷五十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "唐會要 卷五十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00061",
+          "title": "唐會要 卷五十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "唐會要 卷五十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–80 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00063",
+          "title": "唐會要 卷六十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "唐會要 卷六十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "唐會要 卷六十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "唐會要 卷六十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "唐會要 卷六十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "唐會要 卷六十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "唐會要 卷六十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "唐會要 卷六十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "唐會要 卷六十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "唐會要 卷六十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "唐會要 卷七十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00074",
+          "title": "唐會要 卷七十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00075",
+          "title": "唐會要 卷七十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00076",
+          "title": "唐會要 卷七十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00077",
+          "title": "唐會要 卷七十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00078",
+          "title": "唐會要 卷七十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00079",
+          "title": "唐會要 卷七十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00080",
+          "title": "唐會要 卷七十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00081",
+          "title": "唐會要 卷七十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00082",
+          "title": "唐會要 卷七十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-05",
+      "title": "在線分編 05（原目次文件第 81–100 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-05.json",
+      "sections": [
+        {
+          "id": "sec-00083",
+          "title": "唐會要 卷八十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00084",
+          "title": "唐會要 卷八十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00085",
+          "title": "唐會要 卷八十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00086",
+          "title": "唐會要 卷八十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00087",
+          "title": "唐會要 卷八十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00088",
+          "title": "唐會要 卷八十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00089",
+          "title": "唐會要 卷八十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00090",
+          "title": "唐會要 卷八十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00091",
+          "title": "唐會要 卷八十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00092",
+          "title": "唐會要 卷八十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00093",
+          "title": "唐會要 卷九十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00094",
+          "title": "唐會要 卷九十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00095",
+          "title": "唐會要 卷九十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00096",
+          "title": "唐會要 卷九十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00097",
+          "title": "唐會要 卷九十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00098",
+          "title": "唐會要 卷九十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00099",
+          "title": "唐會要 卷九十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00100",
+          "title": "唐會要 卷九十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00101",
+          "title": "唐會要 卷九十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00102",
+          "title": "唐會要 卷九十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-06",
+      "title": "在線分編 06（原目次文件第 101–101 個）",
+      "file": "data/books/tanghuiyao/volumes/vol-06.json",
+      "sections": [
+        {
+          "id": "sec-00103",
+          "title": "唐會要 卷一百",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 6,
+    "sections": 103,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

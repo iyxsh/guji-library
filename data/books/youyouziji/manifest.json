@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "youyouziji",
+  "title": "幽憂子集",
+  "dynasty": "唐",
+  "author": "盧照鄰",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "盧照鄰",
+    "初唐",
+    "別集"
+  ],
+  "description": "初唐盧照鄰詩文別集，收錄詩、賦及各體文章。",
+  "edition": "Kanripo KR4c0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0005",
+  "sourceRepository": "KR4c0005",
+  "sourceNote": "正文取自 Kanripo KR4c0005（https://github.com/kanripo/KR4c0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 187,
+  "coverGlyph": "幽",
+  "frontmatter": "data/books/youyouziji/frontmatter.json",
+  "searchIndex": "data/books/youyouziji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–9 個）",
+      "file": "data/books/youyouziji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "幽憂子集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "幽憂子集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "幽憂子集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "幽憂子集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "幽憂子集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "幽憂子集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "幽憂子集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "幽憂子集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "幽憂子集 8",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 9,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

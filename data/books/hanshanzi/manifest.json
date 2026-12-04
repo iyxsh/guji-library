@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "hanshanzi",
+  "title": "寒山子詩集",
+  "dynasty": "唐",
+  "author": "寒山",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "religion"
+  ],
+  "tags": [
+    "寒山",
+    "唐詩",
+    "詩集"
+  ],
+  "description": "彙存寒山詩作，兼融世俗諷喻、山林生活與佛道意趣。",
+  "edition": "Kanripo KR4c0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0002",
+  "sourceRepository": "KR4c0002",
+  "sourceNote": "正文取自 Kanripo KR4c0002（https://github.com/kanripo/KR4c0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 185,
+  "coverGlyph": "寒",
+  "frontmatter": "data/books/hanshanzi/frontmatter.json",
+  "searchIndex": "data/books/hanshanzi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/hanshanzi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "寒山子詩集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "寒山子詩集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "寒山子詩集 2",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

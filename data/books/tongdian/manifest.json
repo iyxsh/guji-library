@@ -1,0 +1,1150 @@
+{
+  "schemaVersion": 1,
+  "id": "tongdian",
+  "title": "通典",
+  "dynasty": "唐",
+  "author": "杜佑",
+  "category": "shi",
+  "subcategory": "zhengshu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "典章制度",
+    "政書",
+    "杜佑"
+  ],
+  "description": "分門記述上古至唐代典章制度沿革的大型政書。",
+  "edition": "Kanripo KR2m0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2m0001",
+  "sourceRepository": "KR2m0001",
+  "sourceNote": "正文取自 Kanripo KR2m0001（https://github.com/kanripo/KR2m0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 155,
+  "coverGlyph": "通",
+  "frontmatter": "data/books/tongdian/frontmatter.json",
+  "searchIndex": "data/books/tongdian/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/tongdian/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "通典 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "通典 上諭",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "通典 職名",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "通典 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "通典 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "通典 總目",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "通典 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "通典 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "通典 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "通典 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "通典 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "通典 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "通典 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "通典 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "通典 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "通典 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "通典 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "通典 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "通典 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "通典 卷十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/tongdian/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "通典 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "通典 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "通典 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "通典 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "通典 卷十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "通典 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "通典 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "通典 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "通典 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "通典 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "通典 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "通典 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "通典 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "通典 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "通典 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "通典 卷三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "通典 卷三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "通典 卷三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "通典 卷三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "通典 卷三十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/tongdian/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "通典 卷三十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "通典 卷三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "通典 卷三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "通典 卷三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "通典 卷三十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "通典 卷四十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "通典 卷四十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "通典 卷四十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "通典 卷四十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "通典 卷四十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "通典 卷四十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "通典 卷四十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "通典 卷四十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "通典 卷四十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "通典 卷四十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "通典 卷五十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "通典 卷五十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "通典 卷五十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "通典 卷五十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "通典 卷五十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–80 個）",
+      "file": "data/books/tongdian/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00061",
+          "title": "通典 卷五十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00062",
+          "title": "通典 卷五十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00063",
+          "title": "通典 卷五十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00064",
+          "title": "通典 卷五十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00065",
+          "title": "通典 卷五十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00066",
+          "title": "通典 卷六十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00067",
+          "title": "通典 卷六十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00068",
+          "title": "通典 卷六十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00069",
+          "title": "通典 卷六十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00070",
+          "title": "通典 卷六十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00071",
+          "title": "通典 卷六十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00072",
+          "title": "通典 卷六十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00073",
+          "title": "通典 卷六十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00074",
+          "title": "通典 卷六十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00075",
+          "title": "通典 卷六十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00076",
+          "title": "通典 卷七十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00077",
+          "title": "通典 卷七十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00078",
+          "title": "通典 卷七十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00079",
+          "title": "通典 卷七十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00080",
+          "title": "通典 卷七十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-05",
+      "title": "在線分編 05（原目次文件第 81–100 個）",
+      "file": "data/books/tongdian/volumes/vol-05.json",
+      "sections": [
+        {
+          "id": "sec-00081",
+          "title": "通典 卷七十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00082",
+          "title": "通典 卷七十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00083",
+          "title": "通典 卷七十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00084",
+          "title": "通典 卷七十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00085",
+          "title": "通典 卷七十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00086",
+          "title": "通典 卷八十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00087",
+          "title": "通典 卷八十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00088",
+          "title": "通典 卷八十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00089",
+          "title": "通典 卷八十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00090",
+          "title": "通典 卷八十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00091",
+          "title": "通典 卷八十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00092",
+          "title": "通典 卷八十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00093",
+          "title": "通典 卷八十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00094",
+          "title": "通典 卷第八十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00095",
+          "title": "通典 卷八十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00096",
+          "title": "通典 卷九十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00097",
+          "title": "通典 卷九十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00098",
+          "title": "通典 卷九十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00099",
+          "title": "通典 卷九十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00100",
+          "title": "通典 卷九十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-06",
+      "title": "在線分編 06（原目次文件第 101–120 個）",
+      "file": "data/books/tongdian/volumes/vol-06.json",
+      "sections": [
+        {
+          "id": "sec-00101",
+          "title": "通典 卷九十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00102",
+          "title": "通典 卷九十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00103",
+          "title": "通典 卷九十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00104",
+          "title": "通典 卷九十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00105",
+          "title": "通典 卷九十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00106",
+          "title": "通典 卷一百",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00107",
+          "title": "通典 卷一百一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00108",
+          "title": "通典 卷一百二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00109",
+          "title": "通典 卷一百三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00110",
+          "title": "通典 卷一百四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00111",
+          "title": "通典 卷一百五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00112",
+          "title": "通典 卷一百六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00113",
+          "title": "通典 卷一百七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00114",
+          "title": "通典 卷一百八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00115",
+          "title": "通典 卷一百九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00116",
+          "title": "通典 卷一百一十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00117",
+          "title": "通典 卷一百十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00118",
+          "title": "通典 卷一百十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00119",
+          "title": "通典 卷一百十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00120",
+          "title": "通典 卷一百十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-07",
+      "title": "在線分編 07（原目次文件第 121–140 個）",
+      "file": "data/books/tongdian/volumes/vol-07.json",
+      "sections": [
+        {
+          "id": "sec-00121",
+          "title": "通典 卷一百十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00122",
+          "title": "通典 卷一百十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00123",
+          "title": "通典 卷一百十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00124",
+          "title": "通典 卷一百十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00125",
+          "title": "通典 卷一百十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00126",
+          "title": "通典 卷一百二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00127",
+          "title": "通典 卷一百二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00128",
+          "title": "通典 卷一百二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00129",
+          "title": "通典 卷一百二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00130",
+          "title": "通典 卷一百二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00131",
+          "title": "通典 卷一百二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00132",
+          "title": "通典 卷一百二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00133",
+          "title": "通典 卷一百二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00134",
+          "title": "通典 卷一百二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00135",
+          "title": "通典 卷一百二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00136",
+          "title": "通典 卷一百三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00137",
+          "title": "通典 卷一百三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00138",
+          "title": "通典 卷一百三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00139",
+          "title": "通典 卷一百三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00140",
+          "title": "通典 卷一百三十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-08",
+      "title": "在線分編 08（原目次文件第 141–160 個）",
+      "file": "data/books/tongdian/volumes/vol-08.json",
+      "sections": [
+        {
+          "id": "sec-00141",
+          "title": "通典 卷一百三十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00142",
+          "title": "通典 卷一百三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00143",
+          "title": "通典 卷一百三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00144",
+          "title": "通典 卷一百三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00145",
+          "title": "通典 卷一百三十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00146",
+          "title": "通典 卷一百四十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00147",
+          "title": "通典 卷一百四十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00148",
+          "title": "通典 卷一百四十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00149",
+          "title": "通典 卷一百四十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00150",
+          "title": "通典 卷一百四十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00151",
+          "title": "通典 卷一百四十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00152",
+          "title": "通典 卷一百四十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00153",
+          "title": "通典 卷一百四十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00154",
+          "title": "通典 卷一百四十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00155",
+          "title": "通典 卷一百四十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00156",
+          "title": "通典 卷一百五十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00157",
+          "title": "通典 卷一百五十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00158",
+          "title": "通典 卷一百五十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00159",
+          "title": "通典 卷一百五十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00160",
+          "title": "通典 卷一百五十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-09",
+      "title": "在線分編 09（原目次文件第 161–180 個）",
+      "file": "data/books/tongdian/volumes/vol-09.json",
+      "sections": [
+        {
+          "id": "sec-00161",
+          "title": "通典 卷一百五十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00162",
+          "title": "通典 卷一百五十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00163",
+          "title": "通典 卷一百五十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00164",
+          "title": "通典 卷一百五十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00165",
+          "title": "通典 卷一百五十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00166",
+          "title": "通典 卷一百六十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00167",
+          "title": "通典 卷一百六十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00168",
+          "title": "通典 卷一百六十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00169",
+          "title": "通典 卷一百六十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00170",
+          "title": "通典 卷一百六十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00171",
+          "title": "通典 卷一百六十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00172",
+          "title": "通典 卷一百六十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00173",
+          "title": "通典 卷一百六十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00174",
+          "title": "通典 卷一百六十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00175",
+          "title": "通典 卷一百六十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00176",
+          "title": "通典 卷一百七十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00177",
+          "title": "通典 卷一百七十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00178",
+          "title": "通典 卷一百七十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00179",
+          "title": "通典 卷一百七十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00180",
+          "title": "通典 卷一百七十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-10",
+      "title": "在線分編 10（原目次文件第 181–200 個）",
+      "file": "data/books/tongdian/volumes/vol-10.json",
+      "sections": [
+        {
+          "id": "sec-00181",
+          "title": "通典 卷一百七十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00182",
+          "title": "通典 卷一百七十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00183",
+          "title": "通典 卷一百七十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00184",
+          "title": "通典 卷一百七十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00185",
+          "title": "通典 卷一百七十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00186",
+          "title": "通典 卷一百八十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00187",
+          "title": "通典 卷一百八十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00188",
+          "title": "通典 卷一百八十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00189",
+          "title": "通典 卷一百八十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00190",
+          "title": "通典 卷一百八十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00191",
+          "title": "通典 卷一百八十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00192",
+          "title": "通典 卷一百八十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00193",
+          "title": "通典 卷一百八十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00194",
+          "title": "通典 卷一百八十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00195",
+          "title": "通典 卷一百八十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00196",
+          "title": "通典 卷一百九十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00197",
+          "title": "通典 卷一百九十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00198",
+          "title": "通典 卷一百九十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00199",
+          "title": "通典 卷一百九十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00200",
+          "title": "通典 卷一百九十四",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-11",
+      "title": "在線分編 11（原目次文件第 201–206 個）",
+      "file": "data/books/tongdian/volumes/vol-11.json",
+      "sections": [
+        {
+          "id": "sec-00201",
+          "title": "通典 卷一百九十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00202",
+          "title": "通典 卷一百九十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00203",
+          "title": "通典 卷一百九十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00204",
+          "title": "通典 卷一百九十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00205",
+          "title": "通典 卷一百九十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00206",
+          "title": "通典 卷二百",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 11,
+    "sections": 206,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

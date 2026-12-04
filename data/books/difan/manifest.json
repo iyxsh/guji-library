@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "difan",
+  "title": "帝範",
+  "dynasty": "唐",
+  "author": "李世民",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "帝範",
+    "治道",
+    "李世民"
+  ],
+  "description": "唐太宗論述君德、納諫、用人與治國原則的帝王訓範。",
+  "edition": "Kanripo KR3a0016 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0016",
+  "sourceRepository": "KR3a0016",
+  "sourceNote": "正文取自 Kanripo KR3a0016（https://github.com/kanripo/KR3a0016）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 163,
+  "coverGlyph": "帝",
+  "frontmatter": "data/books/difan/frontmatter.json",
+  "searchIndex": "data/books/difan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/difan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "帝範 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "帝範 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "帝範 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "帝範 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "帝範 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "帝範 卷四",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 6,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

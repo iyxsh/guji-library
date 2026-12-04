@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "wujuntujing",
+  "title": "吳郡圖經續記",
+  "dynasty": "北宋",
+  "author": "朱長文",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "蘇州",
+    "方志",
+    "朱長文"
+  ],
+  "description": "續補吳郡圖經，記述蘇州城邑、山水、人物與風俗。",
+  "edition": "Kanripo KR2k0010 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0010",
+  "sourceRepository": "KR2k0010",
+  "sourceNote": "正文取自 Kanripo KR2k0010（https://github.com/kanripo/KR2k0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 152,
+  "coverGlyph": "吳",
+  "frontmatter": "data/books/wujuntujing/frontmatter.json",
+  "searchIndex": "data/books/wujuntujing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/wujuntujing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "吳郡圖經續記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "吳郡圖經續記 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "吳郡圖經續記 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "吳郡圖經續記 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "吳郡圖經續記 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "吳郡圖經續記 後序",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 6,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

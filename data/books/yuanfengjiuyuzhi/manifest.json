@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "yuanfengjiuyuzhi",
+  "title": "元豐九域志",
+  "dynasty": "北宋",
+  "author": "王存等奉敕撰",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "宋代地理",
+    "政區",
+    "王存"
+  ],
+  "description": "記述北宋元豐年間州縣建置、地理與土貢的官方地志。",
+  "edition": "Kanripo KR2k0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0005",
+  "sourceRepository": "KR2k0005",
+  "sourceNote": "正文取自 Kanripo KR2k0005（https://github.com/kanripo/KR2k0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 150,
+  "coverGlyph": "元",
+  "frontmatter": "data/books/yuanfengjiuyuzhi/frontmatter.json",
+  "searchIndex": "data/books/yuanfengjiuyuzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/yuanfengjiuyuzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "元豐九域志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "元豐九域志 卷首",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "元豐九域志 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "元豐九域志 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "元豐九域志 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "元豐九域志 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "元豐九域志 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "元豐九域志 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "元豐九域志 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "元豐九域志 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "元豐九域志 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "元豐九域志 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 12,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

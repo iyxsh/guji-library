@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "luobinwangwenji",
+  "title": "駱賓王文集",
+  "dynasty": "唐",
+  "author": "駱賓王",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "駱賓王",
+    "初唐",
+    "別集"
+  ],
+  "description": "初唐駱賓王詩文別集，兼收詩、賦、書啟與檄文。",
+  "edition": "Kanripo KR4c0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0007",
+  "sourceRepository": "KR4c0007",
+  "sourceNote": "正文取自 Kanripo KR4c0007（https://github.com/kanripo/KR4c0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 188,
+  "coverGlyph": "駱",
+  "frontmatter": "data/books/luobinwangwenji/frontmatter.json",
+  "searchIndex": "data/books/luobinwangwenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/luobinwangwenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "駱賓王文集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "駱賓王文集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "駱賓王文集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "駱賓王文集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "駱賓王文集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "駱賓王文集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "駱賓王文集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "駱賓王文集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "駱賓王文集 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "駱賓王文集 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "駱賓王文集 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

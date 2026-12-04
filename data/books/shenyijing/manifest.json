@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "shenyijing",
+  "title": "神異經",
+  "dynasty": "漢（舊題）",
+  "author": "舊題東方朔",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "志怪",
+    "神話",
+    "東方朔"
+  ],
+  "description": "記述四方山川、神怪與奇異物產的古代志怪文獻。",
+  "edition": "Kanripo KR3l0093 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0093",
+  "sourceRepository": "KR3l0093",
+  "sourceNote": "正文取自 Kanripo KR3l0093（https://github.com/kanripo/KR3l0093）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 180,
+  "coverGlyph": "神",
+  "frontmatter": "data/books/shenyijing/frontmatter.json",
+  "searchIndex": "data/books/shenyijing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/shenyijing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "神異經 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "神異經 神異經",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

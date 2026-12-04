@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "tangchuangye",
+  "title": "唐創業起居注",
+  "dynasty": "唐",
+  "author": "溫大雅",
+  "category": "shi",
+  "subcategory": "biannian",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "唐史",
+    "起居注",
+    "溫大雅"
+  ],
+  "description": "記錄李淵起兵至唐朝建立前後軍政事迹的起居注。",
+  "edition": "Kanripo KR2b0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2b0006",
+  "sourceRepository": "KR2b0006",
+  "sourceNote": "正文取自 Kanripo KR2b0006（https://github.com/kanripo/KR2b0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 147,
+  "coverGlyph": "唐",
+  "frontmatter": "data/books/tangchuangye/frontmatter.json",
+  "searchIndex": "data/books/tangchuangye/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/tangchuangye/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "唐創業起居注 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "唐創業起居注 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "唐創業起居注 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "唐創業起居注 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

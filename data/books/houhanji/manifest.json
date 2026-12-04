@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "houhanji",
+  "title": "後漢紀",
+  "dynasty": "東晉",
+  "author": "袁宏",
+  "category": "shi",
+  "subcategory": "biannian",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "東漢史",
+    "編年體",
+    "袁宏"
+  ],
+  "description": "按年記述東漢史事並附史論的編年體史書。",
+  "edition": "Kanripo KR2b0004 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2b0004",
+  "sourceRepository": "KR2b0004",
+  "sourceNote": "正文取自 Kanripo KR2b0004（https://github.com/kanripo/KR2b0004）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 146,
+  "coverGlyph": "後",
+  "frontmatter": "data/books/houhanji/frontmatter.json",
+  "searchIndex": "data/books/houhanji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/houhanji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "後漢紀 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "後漢紀 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "後漢紀 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "後漢紀 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "後漢紀 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "後漢紀 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "後漢紀 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "後漢紀 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "後漢紀 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "後漢紀 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "後漢紀 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "後漢紀 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "後漢紀 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "後漢紀 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "後漢紀 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "後漢紀 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "後漢紀 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "後漢紀 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "後漢紀 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "後漢紀 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–32 個）",
+      "file": "data/books/houhanji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "後漢紀 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "後漢紀 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "後漢紀 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "後漢紀 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "後漢紀 24",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "後漢紀 25",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "後漢紀 26",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "後漢紀 27",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "後漢紀 28",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "後漢紀 29",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "後漢紀 30",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "後漢紀 31",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 32,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

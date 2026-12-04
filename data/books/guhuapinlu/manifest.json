@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "guhuapinlu",
+  "title": "古畫品錄",
+  "dynasty": "南齊",
+  "author": "謝赫",
+  "category": "zi",
+  "subcategory": "yishu",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "畫論",
+    "六法",
+    "謝赫"
+  ],
+  "description": "品評古代畫家並提出繪畫六法的早期畫論著作。",
+  "edition": "Kanripo KR3h0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3h0001",
+  "sourceRepository": "KR3h0001",
+  "sourceNote": "正文取自 Kanripo KR3h0001（https://github.com/kanripo/KR3h0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 167,
+  "coverGlyph": "古",
+  "frontmatter": "data/books/guhuapinlu/frontmatter.json",
+  "searchIndex": "data/books/guhuapinlu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/guhuapinlu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "古畫品錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "古畫品錄 古畫品録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

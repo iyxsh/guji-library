@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "shixu",
+  "title": "詩序",
+  "dynasty": "先秦至漢",
+  "author": "舊題子夏",
+  "category": "jing",
+  "subcategory": "shi",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "詩經",
+    "詩學",
+    "詩序"
+  ],
+  "description": "闡說《詩經》篇旨與詩教義理的傳統詩學文獻。",
+  "edition": "Kanripo KR1c0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1c0003",
+  "sourceRepository": "KR1c0003",
+  "sourceNote": "正文取自 Kanripo KR1c0003（https://github.com/kanripo/KR1c0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 142,
+  "coverGlyph": "詩",
+  "frontmatter": "data/books/shixu/frontmatter.json",
+  "searchIndex": "data/books/shixu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/shixu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "詩序 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "詩序 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "詩序 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
