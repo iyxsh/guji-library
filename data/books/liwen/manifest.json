@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "liwen",
+  "title": "李文",
+  "dynasty": "唐",
+  "author": "李翱",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "thought"
+  ],
+  "tags": [
+    "李翱",
+    "唐代古文",
+    "別集"
+  ],
+  "description": "李翱詩文別集，保存論學文章、書啟、雜著與行旅記錄。",
+  "edition": "Kanripo KR4c0055 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0055",
+  "sourceRepository": "KR4c0055",
+  "sourceNote": "正文取自 Kanripo KR4c0055（https://github.com/kanripo/KR4c0055）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 332,
+  "coverGlyph": "李",
+  "frontmatter": "data/books/liwen/frontmatter.json",
+  "searchIndex": "data/books/liwen/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/liwen/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "李文 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "李文 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "李文 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "李文 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "李文 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "李文 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "李文 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "李文 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "李文 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "李文 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "李文 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "李文 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "李文 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "李文 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "李文 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "李文 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "李文 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "李文 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "李文 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "李文 19",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 20,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

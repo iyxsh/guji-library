@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "huangfuchizhengwenji",
+  "title": "皇甫持正文集",
+  "dynasty": "唐",
+  "author": "皇甫湜",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "皇甫湜",
+    "唐代古文",
+    "別集"
+  ],
+  "description": "皇甫湜文集，兼收論說、書序、碑銘與祭文等古體文章。",
+  "edition": "Kanripo KR4c0054 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0054",
+  "sourceRepository": "KR4c0054",
+  "sourceNote": "正文取自 Kanripo KR4c0054（https://github.com/kanripo/KR4c0054）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 331,
+  "coverGlyph": "皇",
+  "frontmatter": "data/books/huangfuchizhengwenji/frontmatter.json",
+  "searchIndex": "data/books/huangfuchizhengwenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/huangfuchizhengwenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "皇甫持正文集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "皇甫持正文集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "皇甫持正文集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "皇甫持正文集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "皇甫持正文集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "皇甫持正文集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "皇甫持正文集 6",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

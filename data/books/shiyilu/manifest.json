@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "shiyilu",
+  "title": "拾遺錄",
+  "dynasty": "明",
+  "author": "胡爌",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "訓詁",
+    "四書",
+    "胡爌"
+  ],
+  "description": "存本輯錄四書、經說、小學與儷文考辨，訂正舊注疑誤。",
+  "edition": "Kanripo KR3j0068 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0068",
+  "sourceRepository": "KR3j0068",
+  "sourceNote": "正文取自 Kanripo KR3j0068（https://github.com/kanripo/KR3j0068）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 300,
+  "coverGlyph": "拾",
+  "frontmatter": "data/books/shiyilu/frontmatter.json",
+  "searchIndex": "data/books/shiyilu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/shiyilu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "拾遺錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "拾遺錄 拾遺録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

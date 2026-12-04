@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "songjingwenbiji",
+  "title": "宋景文筆記",
+  "dynasty": "北宋",
+  "author": "宋祁",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology",
+    "history"
+  ],
+  "tags": [
+    "宋祁",
+    "宋代筆記",
+    "考據"
+  ],
+  "description": "宋祁考釋經史、文字、制度並記日常見聞的筆記。",
+  "edition": "Kanripo KR3j0087 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0087",
+  "sourceRepository": "KR3j0087",
+  "sourceNote": "正文取自 Kanripo KR3j0087（https://github.com/kanripo/KR3j0087）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 303,
+  "coverGlyph": "宋",
+  "frontmatter": "data/books/songjingwenbiji/frontmatter.json",
+  "searchIndex": "data/books/songjingwenbiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/songjingwenbiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "宋景文筆記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "宋景文筆記 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "宋景文筆記 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "宋景文筆記 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "宋景文筆記 跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

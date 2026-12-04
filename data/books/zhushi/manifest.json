@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "zhushi",
+  "title": "麈史",
+  "dynasty": "北宋",
+  "author": "王得臣",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "宋代筆記",
+    "掌故",
+    "王得臣"
+  ],
+  "description": "記錄朝野見聞、經史考辨、人物言行與社會風俗。",
+  "edition": "Kanripo KR3j0090 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0090",
+  "sourceRepository": "KR3j0090",
+  "sourceNote": "正文取自 Kanripo KR3j0090（https://github.com/kanripo/KR3j0090）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 306,
+  "coverGlyph": "麈",
+  "frontmatter": "data/books/zhushi/frontmatter.json",
+  "searchIndex": "data/books/zhushi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/zhushi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "麈史 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "麈史 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "麈史 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "麈史 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "麈史 卷三",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

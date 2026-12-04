@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "yutaixinyongkaoyi",
+  "title": "玉臺新詠考異",
+  "dynasty": "清",
+  "author": "紀容舒",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature",
+    "philology"
+  ],
+  "tags": [
+    "玉臺新詠",
+    "校勘",
+    "紀容舒"
+  ],
+  "description": "紀容舒考訂《玉臺新詠》版本異文、詩題與字句疑義。",
+  "edition": "Kanripo KR4h0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4h0006",
+  "sourceRepository": "KR4h0006",
+  "sourceNote": "正文取自 Kanripo KR4h0006（https://github.com/kanripo/KR4h0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 338,
+  "coverGlyph": "玉",
+  "frontmatter": "data/books/yutaixinyongkaoyi/frontmatter.json",
+  "searchIndex": "data/books/yutaixinyongkaoyi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–12 個）",
+      "file": "data/books/yutaixinyongkaoyi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "玉臺新詠考異 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "玉臺新詠考異 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "玉臺新詠考異 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "玉臺新詠考異 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "玉臺新詠考異 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "玉臺新詠考異 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "玉臺新詠考異 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "玉臺新詠考異 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "玉臺新詠考異 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "玉臺新詠考異 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "玉臺新詠考異 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "玉臺新詠考異 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "玉臺新詠考異 後叙",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 13,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

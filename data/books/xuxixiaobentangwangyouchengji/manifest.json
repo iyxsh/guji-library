@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "xuxixiaobentangwangyouchengji",
+  "title": "須溪先生校本唐王右丞集",
+  "dynasty": "唐",
+  "author": "王維撰；劉辰翁評點",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "王維",
+    "劉辰翁",
+    "評點"
+  ],
+  "description": "王維詩文別集的劉辰翁評點本，兼存作品與須溪評語。",
+  "edition": "Kanripo KR4c0021 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0021",
+  "sourceRepository": "KR4c0021",
+  "sourceNote": "正文取自 Kanripo KR4c0021（https://github.com/kanripo/KR4c0021）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 322,
+  "coverGlyph": "須",
+  "frontmatter": "data/books/xuxixiaobentangwangyouchengji/frontmatter.json",
+  "searchIndex": "data/books/xuxixiaobentangwangyouchengji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/xuxixiaobentangwangyouchengji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "須溪先生校本唐王右丞集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "須溪先生校本唐王右丞集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "須溪先生校本唐王右丞集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "須溪先生校本唐王右丞集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "須溪先生校本唐王右丞集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "須溪先生校本唐王右丞集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "須溪先生校本唐王右丞集 6",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "lisaoquantu",
+  "title": "欽定補繪蕭雲從離騷全圖",
+  "dynasty": "清",
+  "author": "蕭雲從原繪；門應兆等奉敕補繪",
+  "category": "ji",
+  "subcategory": "chuci",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "離騷",
+    "圖繪題識",
+    "蕭雲從"
+  ],
+  "description": "底本所收《離騷》圖目、題識與相關辭句；本站保存文字而不含圖像。",
+  "edition": "Kanripo KR4a0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4a0006",
+  "sourceRepository": "KR4a0006",
+  "sourceNote": "正文取自 Kanripo KR4a0006（https://github.com/kanripo/KR4a0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 315,
+  "coverGlyph": "欽",
+  "frontmatter": "data/books/lisaoquantu/frontmatter.json",
+  "searchIndex": "data/books/lisaoquantu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/lisaoquantu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "欽定補繪蕭雲從離騷全圖 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "欽定補繪蕭雲從離騷全圖 御製詩",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "欽定補繪蕭雲從離騷全圖 凡例",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "欽定補繪蕭雲從離騷全圖 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "欽定補繪蕭雲從離騷全圖 目錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "欽定補繪蕭雲從離騷全圖 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "欽定補繪蕭雲從離騷全圖 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "欽定補繪蕭雲從離騷全圖 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

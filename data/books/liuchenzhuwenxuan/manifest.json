@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "id": "liuchenzhuwenxuan",
+  "title": "六臣註文選",
+  "dynasty": "南朝梁",
+  "author": "蕭統輯；唐李善等注",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature",
+    "philology"
+  ],
+  "tags": [
+    "文選",
+    "六臣注",
+    "總集"
+  ],
+  "description": "合刊李善與五臣注的《文選》注本，保存不同訓釋與評解。",
+  "edition": "Kanripo KR4h0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4h0003",
+  "sourceRepository": "KR4h0003",
+  "sourceNote": "正文取自 Kanripo KR4h0003（https://github.com/kanripo/KR4h0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 336,
+  "coverGlyph": "六",
+  "frontmatter": "data/books/liuchenzhuwenxuan/frontmatter.json",
+  "searchIndex": "data/books/liuchenzhuwenxuan/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/liuchenzhuwenxuan/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "六臣註文選 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "六臣註文選 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "六臣註文選 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "六臣註文選 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "六臣註文選 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "六臣註文選 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "六臣註文選 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "六臣註文選 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "六臣註文選 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "六臣註文選 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "六臣註文選 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "六臣註文選 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "六臣註文選 12",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "六臣註文選 13",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "六臣註文選 14",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "六臣註文選 15",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "六臣註文選 16",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "六臣註文選 17",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "六臣註文選 18",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "六臣註文選 19",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/liuchenzhuwenxuan/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "六臣註文選 20",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "六臣註文選 21",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "六臣註文選 22",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "六臣註文選 23",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "六臣註文選 24",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "六臣註文選 25",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "六臣註文選 26",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "六臣註文選 27",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "六臣註文選 28",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "六臣註文選 29",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "六臣註文選 30",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "六臣註文選 31",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "六臣註文選 32",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "六臣註文選 33",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "六臣註文選 34",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "六臣註文選 35",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "六臣註文選 36",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "六臣註文選 37",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "六臣註文選 38",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "六臣註文選 39",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–60 個）",
+      "file": "data/books/liuchenzhuwenxuan/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "六臣註文選 40",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "六臣註文選 41",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "六臣註文選 42",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00044",
+          "title": "六臣註文選 43",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00045",
+          "title": "六臣註文選 44",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00046",
+          "title": "六臣註文選 45",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00047",
+          "title": "六臣註文選 46",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00048",
+          "title": "六臣註文選 47",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00049",
+          "title": "六臣註文選 48",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00050",
+          "title": "六臣註文選 49",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00051",
+          "title": "六臣註文選 50",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00052",
+          "title": "六臣註文選 51",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00053",
+          "title": "六臣註文選 52",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00054",
+          "title": "六臣註文選 53",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00055",
+          "title": "六臣註文選 54",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00056",
+          "title": "六臣註文選 55",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00057",
+          "title": "六臣註文選 56",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00058",
+          "title": "六臣註文選 57",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00059",
+          "title": "六臣註文選 58",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00060",
+          "title": "六臣註文選 59",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-04",
+      "title": "在線分編 04（原目次文件第 61–61 個）",
+      "file": "data/books/liuchenzhuwenxuan/volumes/vol-04.json",
+      "sections": [
+        {
+          "id": "sec-00061",
+          "title": "六臣註文選 60",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 4,
+    "sections": 61,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

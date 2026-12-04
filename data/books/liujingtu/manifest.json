@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "liujingtu",
+  "title": "六經圖",
+  "dynasty": "南宋",
+  "author": "楊甲撰；毛邦翰補",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "六經",
+    "圖譜",
+    "楊甲"
+  ],
+  "description": "以圖表方式梳理六經所涉名物、制度、地理與經義。",
+  "edition": "Kanripo KR1g0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0006",
+  "sourceRepository": "KR1g0006",
+  "sourceNote": "正文取自 Kanripo KR1g0006（https://github.com/kanripo/KR1g0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 291,
+  "coverGlyph": "六",
+  "frontmatter": "data/books/liujingtu/frontmatter.json",
+  "searchIndex": "data/books/liujingtu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/liujingtu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "六經圖 御製題宋版六經圖八韻",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "六經圖 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "六經圖 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "六經圖 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "六經圖 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "六經圖 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "六經圖 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "六經圖 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "六經圖 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "六經圖 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "六經圖 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "六經圖 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "六經圖 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 13,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

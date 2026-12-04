@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "hanjijuzheng",
+  "title": "韓集舉正",
+  "dynasty": "南宋",
+  "author": "方崧卿",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "philology"
+  ],
+  "tags": [
+    "韓愈",
+    "校勘",
+    "方崧卿"
+  ],
+  "description": "方崧卿校勘韓愈文集，羅列版本異文並辨析文字是非。",
+  "edition": "Kanripo KR4c0042 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0042",
+  "sourceRepository": "KR4c0042",
+  "sourceNote": "正文取自 Kanripo KR4c0042（https://github.com/kanripo/KR4c0042）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 327,
+  "coverGlyph": "韓",
+  "frontmatter": "data/books/hanjijuzheng/frontmatter.json",
+  "searchIndex": "data/books/hanjijuzheng/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–13 個）",
+      "file": "data/books/hanjijuzheng/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "韓集舉正 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "韓集舉正 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "韓集舉正 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "韓集舉正 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "韓集舉正 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "韓集舉正 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "韓集舉正 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "韓集舉正 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "韓集舉正 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "韓集舉正 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "韓集舉正 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "韓集舉正 外集舉正",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "韓集舉正 韓集舉正叙録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 13,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "dushixiangzhu",
+  "title": "杜詩詳註",
+  "dynasty": "清",
+  "author": "仇兆鰲",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "philology"
+  ],
+  "tags": [
+    "杜甫",
+    "杜詩注",
+    "仇兆鰲"
+  ],
+  "description": "編次杜詩並詳注典故、時地與詩意，廣采歷代評注。",
+  "edition": "Kanripo KR4c0020 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0020",
+  "sourceRepository": "KR4c0020",
+  "sourceNote": "正文取自 Kanripo KR4c0020（https://github.com/kanripo/KR4c0020）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 321,
+  "coverGlyph": "杜",
+  "frontmatter": "data/books/dushixiangzhu/frontmatter.json",
+  "searchIndex": "data/books/dushixiangzhu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/dushixiangzhu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "杜詩詳註 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "杜詩詳註 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "杜詩詳註 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "杜詩詳註 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "杜詩詳註 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "杜詩詳註 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "杜詩詳註 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "杜詩詳註 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "杜詩詳註 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "杜詩詳註 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "杜詩詳註 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "杜詩詳註 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "杜詩詳註 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "杜詩詳註 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "杜詩詳註 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "杜詩詳註 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "杜詩詳註 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "杜詩詳註 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "杜詩詳註 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "杜詩詳註 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–28 個）",
+      "file": "data/books/dushixiangzhu/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "杜詩詳註 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "杜詩詳註 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "杜詩詳註 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "杜詩詳註 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "杜詩詳註 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "杜詩詳註 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "杜詩詳註 補註卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "杜詩詳註 補註卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 28,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

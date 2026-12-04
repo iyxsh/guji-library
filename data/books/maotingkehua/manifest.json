@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "maotingkehua",
+  "title": "茅亭客話",
+  "dynasty": "北宋",
+  "author": "黃休復",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "蜀地",
+    "宋代筆記",
+    "黃休復"
+  ],
+  "description": "記錄五代宋初蜀地逸事、道釋人物與地方風俗。",
+  "edition": "Kanripo KR3l0116 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0116",
+  "sourceRepository": "KR3l0116",
+  "sourceNote": "正文取自 Kanripo KR3l0116（https://github.com/kanripo/KR3l0116）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 308,
+  "coverGlyph": "茅",
+  "frontmatter": "data/books/maotingkehua/frontmatter.json",
+  "searchIndex": "data/books/maotingkehua/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/maotingkehua/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "茅亭客話 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "茅亭客話 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "茅亭客話 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "茅亭客話 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "茅亭客話 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "茅亭客話 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "茅亭客話 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "茅亭客話 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "茅亭客話 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "茅亭客話 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "茅亭客話 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

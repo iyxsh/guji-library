@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "gaoshisanyanshiji",
+  "title": "高氏三宴詩集",
+  "dynasty": "唐",
+  "author": "高正臣輯",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "唐詩",
+    "唱和",
+    "高正臣"
+  ],
+  "description": "彙錄高氏三次宴集唱和詩，並附相關唐代詩人作品。",
+  "edition": "Kanripo KR4h0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4h0007",
+  "sourceRepository": "KR4h0007",
+  "sourceNote": "正文取自 Kanripo KR4h0007（https://github.com/kanripo/KR4h0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 339,
+  "coverGlyph": "高",
+  "frontmatter": "data/books/gaoshisanyanshiji/frontmatter.json",
+  "searchIndex": "data/books/gaoshisanyanshiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–8 個）",
+      "file": "data/books/gaoshisanyanshiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "高氏三宴詩集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "高氏三宴詩集 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "高氏三宴詩集 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "高氏三宴詩集 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "高氏三宴詩集 詩後",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "高氏三宴詩集 香山九老詩序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "高氏三宴詩集 香山九老詩爵里紀年",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "高氏三宴詩集 香山九老詩",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

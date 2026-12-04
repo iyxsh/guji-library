@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dushijun",
+  "title": "杜詩攟",
+  "dynasty": "明",
+  "author": "唐元竑",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "杜甫",
+    "杜詩學",
+    "唐元竑"
+  ],
+  "description": "唐元竑摘取杜詩句義加以箋解，兼辨歷代注家得失。",
+  "edition": "Kanripo KR4c0019 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0019",
+  "sourceRepository": "KR4c0019",
+  "sourceNote": "正文取自 Kanripo KR4c0019（https://github.com/kanripo/KR4c0019）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 320,
+  "coverGlyph": "杜",
+  "frontmatter": "data/books/dushijun/frontmatter.json",
+  "searchIndex": "data/books/dushijun/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/dushijun/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "杜詩攟 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "杜詩攟 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "杜詩攟 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "杜詩攟 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "杜詩攟 卷四",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
