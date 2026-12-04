@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "guoxiuji",
+  "title": "國秀集",
+  "dynasty": "唐",
+  "author": "芮挺章輯",
+  "category": "ji",
+  "subcategory": "zongji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "唐詩",
+    "詩歌選本",
+    "芮挺章"
+  ],
+  "description": "選錄盛唐詩人作品的唐代詩歌總集。",
+  "edition": "Kanripo KR4h0010 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4h0010",
+  "sourceRepository": "KR4h0010",
+  "sourceNote": "正文取自 Kanripo KR4h0010（https://github.com/kanripo/KR4h0010）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 233,
+  "coverGlyph": "國",
+  "frontmatter": "data/books/guoxiuji/frontmatter.json",
+  "searchIndex": "data/books/guoxiuji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/guoxiuji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "國秀集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "國秀集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "國秀集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "國秀集 3",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

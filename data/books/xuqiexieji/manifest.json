@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "xuqiexieji",
+  "title": "續齊諧記",
+  "dynasty": "南朝梁",
+  "author": "吳均",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "志怪",
+    "吳均",
+    "南朝"
+  ],
+  "description": "承續《齊諧記》體例，記載志怪傳聞與民間故事。",
+  "edition": "Kanripo KR3l0102 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0102",
+  "sourceRepository": "KR3l0102",
+  "sourceNote": "正文取自 Kanripo KR3l0102（https://github.com/kanripo/KR3l0102）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 231,
+  "coverGlyph": "續",
+  "frontmatter": "data/books/xuqiexieji/frontmatter.json",
+  "searchIndex": "data/books/xuqiexieji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/xuqiexieji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "續齊諧記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "續齊諧記 續齊諧記",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

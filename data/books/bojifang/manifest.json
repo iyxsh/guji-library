@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "bojifang",
+  "title": "博濟方",
+  "dynasty": "北宋",
+  "author": "王袞",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "方劑",
+    "醫方",
+    "王袞"
+  ],
+  "description": "彙輯內外各科醫方與臨證治法的宋代方書。",
+  "edition": "Kanripo KR3e0019 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0019",
+  "sourceRepository": "KR3e0019",
+  "sourceNote": "正文取自 Kanripo KR3e0019（https://github.com/kanripo/KR3e0019）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 208,
+  "coverGlyph": "博",
+  "frontmatter": "data/books/bojifang/frontmatter.json",
+  "searchIndex": "data/books/bojifang/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/bojifang/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "博濟方 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "博濟方 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "博濟方 自序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "博濟方 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "博濟方 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "博濟方 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "博濟方 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "博濟方 卷五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

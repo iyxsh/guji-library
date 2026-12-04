@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "id": "jianyanzaji",
+  "title": "建炎雜記",
+  "dynasty": "南宋",
+  "author": "李心傳",
+  "category": "shi",
+  "subcategory": "zhengshu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "建炎",
+    "南宋史",
+    "李心傳"
+  ],
+  "description": "記述建炎以來朝野史事與典章制度變遷的宋代文獻。",
+  "edition": "Kanripo KR2m0005 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2m0005",
+  "sourceRepository": "KR2m0005",
+  "sourceNote": "正文取自 Kanripo KR2m0005（https://github.com/kanripo/KR2m0005）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 205,
+  "coverGlyph": "建",
+  "frontmatter": "data/books/jianyanzaji/frontmatter.json",
+  "searchIndex": "data/books/jianyanzaji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/jianyanzaji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "建炎雜記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "建炎雜記 甲集卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "建炎雜記 甲集卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "建炎雜記 甲集卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "建炎雜記 甲集卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "建炎雜記 甲集卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "建炎雜記 甲集卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "建炎雜記 甲集卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "建炎雜記 甲集卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "建炎雜記 甲集卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "建炎雜記 甲集卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "建炎雜記 甲集卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "建炎雜記 甲集卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "建炎雜記 甲集卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "建炎雜記 甲集卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "建炎雜記 甲集卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "建炎雜記 甲集卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "建炎雜記 甲集卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "建炎雜記 甲集卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "建炎雜記 甲集卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/jianyanzaji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "建炎雜記 甲集卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "建炎雜記 乙集卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "建炎雜記 乙集卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "建炎雜記 乙集卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "建炎雜記 乙集卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "建炎雜記 乙集卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "建炎雜記 乙集卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "建炎雜記 乙集卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "建炎雜記 乙集卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "建炎雜記 乙集卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "建炎雜記 乙集卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "建炎雜記 乙集卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "建炎雜記 乙集卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "建炎雜記 乙集卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "建炎雜記 乙集卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "建炎雜記 乙集卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "建炎雜記 乙集卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "建炎雜記 乙集卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "建炎雜記 乙集卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "建炎雜記 乙集卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–41 個）",
+      "file": "data/books/jianyanzaji/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "建炎雜記 乙集卷二十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 3,
+    "sections": 41,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

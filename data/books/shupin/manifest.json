@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "shupin",
+  "title": "書品",
+  "dynasty": "南朝梁",
+  "author": "庾肩吾",
+  "category": "zi",
+  "subcategory": "yishu",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "書法",
+    "書論",
+    "庾肩吾"
+  ],
+  "description": "品第漢魏至南朝書家，論述書法源流與藝術高下。",
+  "edition": "Kanripo KR3h0002 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3h0002",
+  "sourceRepository": "KR3h0002",
+  "sourceNote": "正文取自 Kanripo KR3h0002（https://github.com/kanripo/KR3h0002）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 210,
+  "coverGlyph": "書",
+  "frontmatter": "data/books/shupin/frontmatter.json",
+  "searchIndex": "data/books/shupin/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/shupin/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "書品",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

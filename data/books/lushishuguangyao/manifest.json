@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "lushishuguangyao",
+  "title": "陸氏詩疏廣要",
+  "dynasty": "明",
+  "author": "毛晉",
+  "category": "jing",
+  "subcategory": "shi",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "詩經",
+    "名物",
+    "毛晉"
+  ],
+  "description": "廣釋陸璣《毛詩草木鳥獸蟲魚疏》，博引典籍考證名物。",
+  "edition": "Kanripo KR1c0006 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1c0006",
+  "sourceRepository": "KR1c0006",
+  "sourceNote": "正文取自 Kanripo KR1c0006（https://github.com/kanripo/KR1c0006）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 190,
+  "coverGlyph": "陸",
+  "frontmatter": "data/books/lushishuguangyao/frontmatter.json",
+  "searchIndex": "data/books/lushishuguangyao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/lushishuguangyao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "陸氏詩疏廣要 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "陸氏詩疏廣要 卷上之上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "陸氏詩疏廣要 卷上之下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "陸氏詩疏廣要 卷下之上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "陸氏詩疏廣要 卷下之下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

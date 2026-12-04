@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "shouqinyanglaoxinshu",
+  "title": "壽親養老新書",
+  "dynasty": "宋至元",
+  "author": "陳直撰；鄒鉉續增",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "養老",
+    "養生",
+    "陳直"
+  ],
+  "description": "論述老年人飲食、起居、調攝與醫藥護養的養生著作。",
+  "edition": "Kanripo KR3e0021 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0021",
+  "sourceRepository": "KR3e0021",
+  "sourceNote": "正文取自 Kanripo KR3e0021（https://github.com/kanripo/KR3e0021）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 209,
+  "coverGlyph": "壽",
+  "frontmatter": "data/books/shouqinyanglaoxinshu/frontmatter.json",
+  "searchIndex": "data/books/shouqinyanglaoxinshu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–5 個）",
+      "file": "data/books/shouqinyanglaoxinshu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "壽親養老新書 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "壽親養老新書 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "壽親養老新書 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "壽親養老新書 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "壽親養老新書 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "壽親養老新書 卷四",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 6,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

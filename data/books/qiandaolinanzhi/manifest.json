@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "qiandaolinanzhi",
+  "title": "乾道臨安志",
+  "dynasty": "南宋",
+  "author": "周淙",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "臨安",
+    "地方志",
+    "周淙"
+  ],
+  "description": "記述南宋臨安府沿革、城池、官署與風物的地方志。",
+  "edition": "Kanripo KR2k0011 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0011",
+  "sourceRepository": "KR2k0011",
+  "sourceNote": "正文取自 Kanripo KR2k0011（https://github.com/kanripo/KR2k0011）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 195,
+  "coverGlyph": "乾",
+  "frontmatter": "data/books/qiandaolinanzhi/frontmatter.json",
+  "searchIndex": "data/books/qiandaolinanzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/qiandaolinanzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "乾道臨安志 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "乾道臨安志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "乾道臨安志 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "乾道臨安志 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "乾道臨安志 卷三",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "donggaoziji",
+  "title": "東臯子集",
+  "dynasty": "唐",
+  "author": "王績",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "王績",
+    "初唐",
+    "別集"
+  ],
+  "description": "王績詩文別集，多寫田園隱逸、飲酒與人生感慨。",
+  "edition": "Kanripo KR4c0001 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0001",
+  "sourceRepository": "KR4c0001",
+  "sourceNote": "正文取自 Kanripo KR4c0001（https://github.com/kanripo/KR4c0001）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 234,
+  "coverGlyph": "東",
+  "frontmatter": "data/books/donggaoziji/frontmatter.json",
+  "searchIndex": "data/books/donggaoziji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/donggaoziji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "東臯子集 0",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "mengdongyeshiji",
+  "title": "孟東野詩集",
+  "dynasty": "唐",
+  "author": "孟郊",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "孟郊",
+    "唐詩",
+    "詩集"
+  ],
+  "description": "孟郊詩集，以古拙峻切的語言書寫困苦、離別與世情。",
+  "edition": "Kanripo KR4c0058 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0058",
+  "sourceRepository": "KR4c0058",
+  "sourceNote": "正文取自 Kanripo KR4c0058（https://github.com/kanripo/KR4c0058）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 239,
+  "coverGlyph": "孟",
+  "frontmatter": "data/books/mengdongyeshiji/frontmatter.json",
+  "searchIndex": "data/books/mengdongyeshiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/mengdongyeshiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "孟東野詩集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "孟東野詩集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "孟東野詩集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "孟東野詩集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "孟東野詩集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "孟東野詩集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "孟東野詩集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "孟東野詩集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "孟東野詩集 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "孟東野詩集 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "孟東野詩集 10",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

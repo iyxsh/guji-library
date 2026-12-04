@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "cenjiazhoushi",
+  "title": "岑嘉州詩",
+  "dynasty": "唐",
+  "author": "岑參",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "岑參",
+    "邊塞詩",
+    "唐詩"
+  ],
+  "description": "岑參詩集，以邊塞風光、軍旅生活與送別紀行著稱。",
+  "edition": "Kanripo KR4c0029 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0029",
+  "sourceRepository": "KR4c0029",
+  "sourceNote": "正文取自 Kanripo KR4c0029（https://github.com/kanripo/KR4c0029）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 237,
+  "coverGlyph": "岑",
+  "frontmatter": "data/books/cenjiazhoushi/frontmatter.json",
+  "searchIndex": "data/books/cenjiazhoushi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–8 個）",
+      "file": "data/books/cenjiazhoushi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "岑嘉州詩 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "岑嘉州詩 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "岑嘉州詩 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "岑嘉州詩 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "岑嘉州詩 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "岑嘉州詩 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "岑嘉州詩 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "岑嘉州詩 7",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 8,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

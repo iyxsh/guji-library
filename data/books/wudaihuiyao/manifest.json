@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "wudaihuiyao",
+  "title": "五代會要",
+  "dynasty": "北宋",
+  "author": "王溥",
+  "category": "shi",
+  "subcategory": "zhengshu",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "五代史",
+    "會要",
+    "典章制度"
+  ],
+  "description": "分門輯錄五代各朝典章制度、政事沿革與相關史事。",
+  "edition": "Kanripo KR2m0003 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2m0003",
+  "sourceRepository": "KR2m0003",
+  "sourceNote": "正文取自 Kanripo KR2m0003（https://github.com/kanripo/KR2m0003）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 203,
+  "coverGlyph": "五",
+  "frontmatter": "data/books/wudaihuiyao/frontmatter.json",
+  "searchIndex": "data/books/wudaihuiyao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/wudaihuiyao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "五代會要 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "五代會要 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "五代會要 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "五代會要 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "五代會要 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "五代會要 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "五代會要 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "五代會要 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "五代會要 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "五代會要 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "五代會要 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "五代會要 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "五代會要 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "五代會要 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "五代會要 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "五代會要 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "五代會要 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "五代會要 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "五代會要 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "五代會要 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–31 個）",
+      "file": "data/books/wudaihuiyao/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "五代會要 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "五代會要 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "五代會要 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "五代會要 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "五代會要 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "五代會要 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "五代會要 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "五代會要 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "五代會要 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "五代會要 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "五代會要 卷三十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 31,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

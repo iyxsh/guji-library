@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "haiyanganshuizhi",
+  "title": "海鹽澉水志",
+  "dynasty": "南宋",
+  "author": "常棠",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "海鹽",
+    "澉浦",
+    "鎮志"
+  ],
+  "description": "記述海鹽澉浦地理、水利、物產與地方事跡的宋代鎮志。",
+  "edition": "Kanripo KR2k0019 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0019",
+  "sourceRepository": "KR2k0019",
+  "sourceNote": "正文取自 Kanripo KR2k0019（https://github.com/kanripo/KR2k0019）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 201,
+  "coverGlyph": "海",
+  "frontmatter": "data/books/haiyanganshuizhi/frontmatter.json",
+  "searchIndex": "data/books/haiyanganshuizhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–9 個）",
+      "file": "data/books/haiyanganshuizhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "海鹽澉水志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "海鹽澉水志 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "海鹽澉水志 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "海鹽澉水志 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "海鹽澉水志 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "海鹽澉水志 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "海鹽澉水志 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "海鹽澉水志 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "海鹽澉水志 卷八",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 9,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

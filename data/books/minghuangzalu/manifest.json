@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "minghuangzalu",
+  "title": "明皇雜錄",
+  "dynasty": "唐",
+  "author": "鄭處誨",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "唐玄宗",
+    "唐代筆記",
+    "鄭處誨"
+  ],
+  "description": "記述唐玄宗朝政事、宮廷生活與人物逸事的筆記。",
+  "edition": "Kanripo KR3l0009 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0009",
+  "sourceRepository": "KR3l0009",
+  "sourceNote": "正文取自 Kanripo KR3l0009（https://github.com/kanripo/KR3l0009）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 227,
+  "coverGlyph": "明",
+  "frontmatter": "data/books/minghuangzalu/frontmatter.json",
+  "searchIndex": "data/books/minghuangzalu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/minghuangzalu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "明皇雜錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "明皇雜錄 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "明皇雜錄 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "明皇雜錄 補遺",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

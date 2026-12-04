@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "chunmingtuichaolu",
+  "title": "春明退朝錄",
+  "dynasty": "北宋",
+  "author": "宋敏求",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "宋代筆記",
+    "典制",
+    "宋敏求"
+  ],
+  "description": "記錄北宋朝廷典制、官署故事與士大夫見聞的筆記。",
+  "edition": "Kanripo KR3j0086 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0086",
+  "sourceRepository": "KR3j0086",
+  "sourceNote": "正文取自 Kanripo KR3j0086（https://github.com/kanripo/KR3j0086）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 222,
+  "coverGlyph": "春",
+  "frontmatter": "data/books/chunmingtuichaolu/frontmatter.json",
+  "searchIndex": "data/books/chunmingtuichaolu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/chunmingtuichaolu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "春明退朝錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "春明退朝錄 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "春明退朝錄 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "春明退朝錄 卷中",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "春明退朝錄 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

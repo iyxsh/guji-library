@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "chichengzhi",
+  "title": "赤城志",
+  "dynasty": "南宋",
+  "author": "陳耆卿",
+  "category": "shi",
+  "subcategory": "dili",
+  "topics": [
+    "classics",
+    "history"
+  ],
+  "tags": [
+    "台州",
+    "赤城",
+    "地方志"
+  ],
+  "description": "記述台州地理、建置、人物、風土與文獻的宋代方志。",
+  "edition": "Kanripo KR2k0017 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR2k0017",
+  "sourceRepository": "KR2k0017",
+  "sourceNote": "正文取自 Kanripo KR2k0017（https://github.com/kanripo/KR2k0017）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 199,
+  "coverGlyph": "赤",
+  "frontmatter": "data/books/chichengzhi/frontmatter.json",
+  "searchIndex": "data/books/chichengzhi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/chichengzhi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "赤城志 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "赤城志 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "赤城志 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "赤城志 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "赤城志 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "赤城志 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "赤城志 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "赤城志 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "赤城志 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "赤城志 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "赤城志 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "赤城志 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "赤城志 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "赤城志 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "赤城志 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "赤城志 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "赤城志 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "赤城志 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "赤城志 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "赤城志 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/chichengzhi/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "赤城志 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "赤城志 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "赤城志 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "赤城志 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "赤城志 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "赤城志 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "赤城志 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "赤城志 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "赤城志 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "赤城志 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "赤城志 卷三十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "赤城志 卷三十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "赤城志 卷三十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "赤城志 卷三十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "赤城志 卷三十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "赤城志 卷三十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "赤城志 卷三十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "赤城志 卷三十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "赤城志 卷三十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "赤城志 卷三十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-03",
+      "title": "在線分編 03（原目次文件第 41–42 個）",
+      "file": "data/books/chichengzhi/volumes/vol-03.json",
+      "sections": [
+        {
+          "id": "sec-00041",
+          "title": "赤城志 卷四十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "赤城志 後序",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 3,
+    "sections": 42,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

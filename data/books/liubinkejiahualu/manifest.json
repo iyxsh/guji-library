@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "liubinkejiahualu",
+  "title": "劉賓客嘉話錄",
+  "dynasty": "唐",
+  "author": "韋絢",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "劉禹錫",
+    "嘉話",
+    "韋絢"
+  ],
+  "description": "輯錄劉禹錫談論政事、文藝與人物逸聞的唐代筆記。",
+  "edition": "Kanripo KR3l0007 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0007",
+  "sourceRepository": "KR3l0007",
+  "sourceNote": "正文取自 Kanripo KR3l0007（https://github.com/kanripo/KR3l0007）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 225,
+  "coverGlyph": "劉",
+  "frontmatter": "data/books/liubinkejiahualu/frontmatter.json",
+  "searchIndex": "data/books/liubinkejiahualu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/liubinkejiahualu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "劉賓客嘉話錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "劉賓客嘉話錄 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "劉賓客嘉話錄 劉賓客嘉話録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "劉賓客嘉話錄 跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

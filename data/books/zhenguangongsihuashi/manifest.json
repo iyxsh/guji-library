@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "zhenguangongsihuashi",
+  "title": "貞觀公私畫史",
+  "dynasty": "唐",
+  "author": "裴孝源",
+  "category": "zi",
+  "subcategory": "yishu",
+  "topics": [
+    "classics",
+    "literature",
+    "history"
+  ],
+  "tags": [
+    "畫史",
+    "著錄",
+    "裴孝源"
+  ],
+  "description": "著錄貞觀年間公私收藏名畫及相關畫史資料。",
+  "edition": "Kanripo KR3h0004 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3h0004",
+  "sourceRepository": "KR3h0004",
+  "sourceNote": "正文取自 Kanripo KR3h0004（https://github.com/kanripo/KR3h0004）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 212,
+  "coverGlyph": "貞",
+  "frontmatter": "data/books/zhenguangongsihuashi/frontmatter.json",
+  "searchIndex": "data/books/zhenguangongsihuashi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–2 個）",
+      "file": "data/books/zhenguangongsihuashi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "貞觀公私畫史 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "貞觀公私畫史 貞觀公私畫史",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 2,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

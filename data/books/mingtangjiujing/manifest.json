@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "mingtangjiujing",
+  "title": "明堂灸經",
+  "dynasty": "南宋",
+  "author": "西方子",
+  "category": "zi",
+  "subcategory": "yijia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "灸法",
+    "腧穴",
+    "西方子"
+  ],
+  "description": "依經脈分部論述灸穴位置、主治與灸法的宋代醫書。",
+  "edition": "Kanripo KR3e0018 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3e0018",
+  "sourceRepository": "KR3e0018",
+  "sourceNote": "正文取自 Kanripo KR3e0018（https://github.com/kanripo/KR3e0018）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 207,
+  "coverGlyph": "明",
+  "frontmatter": "data/books/mingtangjiujing/frontmatter.json",
+  "searchIndex": "data/books/mingtangjiujing/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–9 個）",
+      "file": "data/books/mingtangjiujing/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "明堂灸經 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "明堂灸經 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "明堂灸經 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "明堂灸經 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "明堂灸經 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "明堂灸經 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "明堂灸經 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "明堂灸經 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "明堂灸經 卷八",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 9,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
