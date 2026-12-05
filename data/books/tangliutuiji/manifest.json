@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "tangliutuiji",
+  "title": "唐劉蛻集",
+  "dynasty": "唐",
+  "author": "劉蛻",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "劉蛻",
+    "唐代古文",
+    "別集"
+  ],
+  "description": "劉蛻詩文別集，保存論說、書啟、碑銘、雜著與詩作。",
+  "edition": "Kanripo KR4c0080 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0080",
+  "sourceRepository": "KR4c0080",
+  "sourceNote": "正文取自 Kanripo KR4c0080（https://github.com/kanripo/KR4c0080）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 388,
+  "coverGlyph": "唐",
+  "frontmatter": "data/books/tangliutuiji/frontmatter.json",
+  "searchIndex": "data/books/tangliutuiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/tangliutuiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "唐劉蛻集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "唐劉蛻集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "唐劉蛻集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "唐劉蛻集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "唐劉蛻集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "唐劉蛻集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "唐劉蛻集 6",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

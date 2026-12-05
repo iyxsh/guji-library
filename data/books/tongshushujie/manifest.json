@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "tongshushujie",
+  "title": "通書述解",
+  "dynasty": "明",
+  "author": "曹端",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "通書",
+    "理學",
+    "曹端"
+  ],
+  "description": "曹端疏通周敦頤《通書》文義，闡釋誠、靜與聖學工夫。",
+  "edition": "Kanripo KR3a0025 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0025",
+  "sourceRepository": "KR3a0025",
+  "sourceNote": "正文取自 Kanripo KR3a0025（https://github.com/kanripo/KR3a0025）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 352,
+  "coverGlyph": "通",
+  "frontmatter": "data/books/tongshushujie/frontmatter.json",
+  "searchIndex": "data/books/tongshushujie/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/tongshushujie/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "通書述解 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "通書述解 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "通書述解 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "通書述解 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "通書述解 跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

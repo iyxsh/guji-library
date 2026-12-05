@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "guanchengshuoji",
+  "title": "管城碩記",
+  "dynasty": "清",
+  "author": "徐文靖",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology",
+    "history"
+  ],
+  "tags": [
+    "考據",
+    "經史",
+    "徐文靖"
+  ],
+  "description": "徐文靖考辨經史諸子、詩文名物與訓詁疑義的學術筆記。",
+  "edition": "Kanripo KR3j0077 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0077",
+  "sourceRepository": "KR3j0077",
+  "sourceNote": "正文取自 Kanripo KR3j0077（https://github.com/kanripo/KR3j0077）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 364,
+  "coverGlyph": "管",
+  "frontmatter": "data/books/guanchengshuoji/frontmatter.json",
+  "searchIndex": "data/books/guanchengshuoji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/guanchengshuoji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "管城碩記 目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "管城碩記 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "管城碩記 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "管城碩記 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "管城碩記 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "管城碩記 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "管城碩記 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "管城碩記 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "管城碩記 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "管城碩記 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "管城碩記 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "管城碩記 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "管城碩記 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "管城碩記 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "管城碩記 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "管城碩記 卷十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "管城碩記 卷十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "管城碩記 卷十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "管城碩記 卷十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "管城碩記 卷十九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–31 個）",
+      "file": "data/books/guanchengshuoji/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00021",
+          "title": "管城碩記 卷二十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "管城碩記 卷二十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00023",
+          "title": "管城碩記 卷二十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "管城碩記 卷二十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "管城碩記 卷二十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "管城碩記 卷二十五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "管城碩記 卷二十六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "管城碩記 卷二十七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "管城碩記 卷二十八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "管城碩記 卷二十九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "管城碩記 卷三十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 31,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "qiandinglu",
+  "title": "前定錄",
+  "dynasty": "唐",
+  "author": "鍾輅",
+  "category": "zi",
+  "subcategory": "xiaoshuo",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "唐代小說",
+    "前定",
+    "鍾輅"
+  ],
+  "description": "鍾輅輯錄命運前定的唐代人物故事，底本並收續錄。",
+  "edition": "Kanripo KR3l0107 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3l0107",
+  "sourceRepository": "KR3l0107",
+  "sourceNote": "正文取自 Kanripo KR3l0107（https://github.com/kanripo/KR3l0107）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 375,
+  "coverGlyph": "前",
+  "frontmatter": "data/books/qiandinglu/frontmatter.json",
+  "searchIndex": "data/books/qiandinglu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/qiandinglu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "前定錄 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "前定錄 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "前定錄 前定錄",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "前定錄 續前定録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

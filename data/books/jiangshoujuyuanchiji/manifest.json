@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "jiangshoujuyuanchiji",
+  "title": "絳守居園池記",
+  "dynasty": "唐",
+  "author": "樊宗師撰；元趙仁舉等注",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature",
+    "philology"
+  ],
+  "tags": [
+    "樊宗師",
+    "園池記",
+    "三家注"
+  ],
+  "description": "樊宗師任絳州刺史時所作園池記，附趙仁舉、吳師道、許謙三家注。",
+  "edition": "Kanripo KR4c0063 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0063",
+  "sourceRepository": "KR4c0063",
+  "sourceNote": "正文取自 Kanripo KR4c0063（https://github.com/kanripo/KR4c0063）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 380,
+  "coverGlyph": "絳",
+  "frontmatter": "data/books/jiangshoujuyuanchiji/frontmatter.json",
+  "searchIndex": "data/books/jiangshoujuyuanchiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/jiangshoujuyuanchiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "絳守居園池記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "絳守居園池記 絳守居園池記",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "絳守居園池記 補注",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "絳守居園池記 附録",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

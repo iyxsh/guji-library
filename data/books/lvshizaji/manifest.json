@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "lvshizaji",
+  "title": "呂氏雜記",
+  "dynasty": "北宋",
+  "author": "呂希哲",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "thought",
+    "history"
+  ],
+  "tags": [
+    "呂希哲",
+    "宋代筆記",
+    "理學"
+  ],
+  "description": "呂希哲記錄經學心得、師友言論與北宋人物舊聞。",
+  "edition": "Kanripo KR3j0099 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0099",
+  "sourceRepository": "KR3j0099",
+  "sourceNote": "正文取自 Kanripo KR3j0099（https://github.com/kanripo/KR3j0099）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 372,
+  "coverGlyph": "呂",
+  "frontmatter": "data/books/lvshizaji/frontmatter.json",
+  "searchIndex": "data/books/lvshizaji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/lvshizaji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "呂氏雜記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "呂氏雜記 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "呂氏雜記 卷下",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

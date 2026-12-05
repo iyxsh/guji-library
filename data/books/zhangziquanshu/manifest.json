@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "zhangziquanshu",
+  "title": "張子全書",
+  "dynasty": "北宋",
+  "author": "張載",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "張載",
+    "關學",
+    "理學"
+  ],
+  "description": "彙編張載《正蒙》《經學理窟》《易說》及語錄、文集等著作。",
+  "edition": "Kanripo KR3a0026 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0026",
+  "sourceRepository": "KR3a0026",
+  "sourceNote": "正文取自 Kanripo KR3a0026（https://github.com/kanripo/KR3a0026）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 353,
+  "coverGlyph": "張",
+  "frontmatter": "data/books/zhangziquanshu/frontmatter.json",
+  "searchIndex": "data/books/zhangziquanshu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–16 個）",
+      "file": "data/books/zhangziquanshu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "張子全書 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "張子全書 序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "張子全書 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "張子全書 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "張子全書 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "張子全書 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "張子全書 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "張子全書 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "張子全書 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "張子全書 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "張子全書 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "張子全書 卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "張子全書 卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "張子全書 卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "張子全書 卷十三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "張子全書 卷十四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "張子全書 卷十五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 17,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

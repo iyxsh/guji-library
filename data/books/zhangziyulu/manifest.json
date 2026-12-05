@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "zhangziyulu",
+  "title": "張子語録",
+  "dynasty": "北宋",
+  "author": "張載",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "張載",
+    "語錄",
+    "關學"
+  ],
+  "description": "記錄張載論學言語，涉及太虛、心性、禮制與為學方法。",
+  "edition": "Kanripo KR3a0027 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0027",
+  "sourceRepository": "KR3a0027",
+  "sourceNote": "正文取自 Kanripo KR3a0027（https://github.com/kanripo/KR3a0027）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 354,
+  "coverGlyph": "張",
+  "frontmatter": "data/books/zhangziyulu/frontmatter.json",
+  "searchIndex": "data/books/zhangziyulu/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/zhangziyulu/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "張子語録 0",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

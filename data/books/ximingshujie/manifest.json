@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ximingshujie",
+  "title": "西銘述解",
+  "dynasty": "明",
+  "author": "曹端",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "西銘",
+    "理學",
+    "曹端"
+  ],
+  "description": "曹端注解張載《西銘》，發明民胞物與與仁孝義理。",
+  "edition": "Kanripo KR3a0024 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0024",
+  "sourceRepository": "KR3a0024",
+  "sourceNote": "正文取自 Kanripo KR3a0024（https://github.com/kanripo/KR3a0024）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 351,
+  "coverGlyph": "西",
+  "frontmatter": "data/books/ximingshujie/frontmatter.json",
+  "searchIndex": "data/books/ximingshujie/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/ximingshujie/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "西銘述解",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 1,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

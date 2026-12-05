@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "henghuangxinlun",
+  "title": "珩璜新論",
+  "dynasty": "北宋",
+  "author": "孔平仲",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "history",
+    "literature"
+  ],
+  "tags": [
+    "考據",
+    "宋代筆記",
+    "孔平仲"
+  ],
+  "description": "孔平仲考辨經史、制度、人物與詩文舊說的雜學筆記。",
+  "edition": "Kanripo KR3j0095 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0095",
+  "sourceRepository": "KR3j0095",
+  "sourceNote": "正文取自 Kanripo KR3j0095（https://github.com/kanripo/KR3j0095）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 368,
+  "coverGlyph": "珩",
+  "frontmatter": "data/books/henghuangxinlun/frontmatter.json",
+  "searchIndex": "data/books/henghuangxinlun/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/henghuangxinlun/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "珩璜新論 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "珩璜新論 珩璜新論上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "珩璜新論 珩璜新論下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "珩璜新論 跋",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

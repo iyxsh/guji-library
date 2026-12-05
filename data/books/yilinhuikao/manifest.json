@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "id": "yilinhuikao",
+  "title": "藝林彙考",
+  "dynasty": "清",
+  "author": "沈自南",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology",
+    "history"
+  ],
+  "tags": [
+    "名物",
+    "考據",
+    "沈自南"
+  ],
+  "description": "分棟宇、服飾、飲食、稱號、植物五篇，彙考名物制度與典籍記載。",
+  "edition": "Kanripo KR3j0071 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0071",
+  "sourceRepository": "KR3j0071",
+  "sourceNote": "正文取自 Kanripo KR3j0071（https://github.com/kanripo/KR3j0071）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 358,
+  "coverGlyph": "藝",
+  "frontmatter": "data/books/yilinhuikao/frontmatter.json",
+  "searchIndex": "data/books/yilinhuikao/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–20 個）",
+      "file": "data/books/yilinhuikao/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "藝林彚考提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "總目",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "藝林彚考引",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "藝林彚考棟宇篇卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00014",
+          "title": "藝林彚考服飾篇卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00015",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00016",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00017",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00018",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00019",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00020",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00021",
+          "title": "卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00022",
+          "title": "卷九",
+          "entryCount": 0
+        }
+      ]
+    },
+    {
+      "id": "vol-02",
+      "title": "在線分編 02（原目次文件第 21–40 個）",
+      "file": "data/books/yilinhuikao/volumes/vol-02.json",
+      "sections": [
+        {
+          "id": "sec-00023",
+          "title": "卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00024",
+          "title": "藝林彚考飲食篇卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00025",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00026",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00027",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00028",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00029",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00030",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00031",
+          "title": "藝林彚考稱號篇卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00032",
+          "title": "卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00033",
+          "title": "卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00034",
+          "title": "卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00035",
+          "title": "卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00036",
+          "title": "卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00037",
+          "title": "卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00038",
+          "title": "卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00039",
+          "title": "卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00040",
+          "title": "卷十",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00041",
+          "title": "卷十一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00042",
+          "title": "卷十二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00043",
+          "title": "藝林彚考植物篇",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 2,
+    "sections": 43,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

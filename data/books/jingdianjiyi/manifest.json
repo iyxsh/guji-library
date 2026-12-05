@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "jingdianjiyi",
+  "title": "經典稽疑",
+  "dynasty": "明",
+  "author": "陳耀文",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "philology"
+  ],
+  "tags": [
+    "經學",
+    "古訓",
+    "陳耀文"
+  ],
+  "description": "輯錄漢唐以來不同於宋儒的經說，保存四書五經古訓。",
+  "edition": "Kanripo KR1g0018 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0018",
+  "sourceRepository": "KR1g0018",
+  "sourceNote": "正文取自 Kanripo KR1g0018（https://github.com/kanripo/KR1g0018）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 347,
+  "coverGlyph": "經",
+  "frontmatter": "data/books/jingdianjiyi/frontmatter.json",
+  "searchIndex": "data/books/jingdianjiyi/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/jingdianjiyi/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "經典稽疑 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "經典稽疑 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "經典稽疑 卷上",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "經典稽疑 卷下",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "經典稽疑 後語",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 5,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

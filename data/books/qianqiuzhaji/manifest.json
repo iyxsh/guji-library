@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "qianqiuzhaji",
+  "title": "潛邱劄記",
+  "dynasty": "清",
+  "author": "閻若璩",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "philology",
+    "history"
+  ],
+  "tags": [
+    "考據",
+    "經史",
+    "閻若璩"
+  ],
+  "description": "閻若璩考辨經史、地理、文字與古書疑義的學術札記。",
+  "edition": "Kanripo KR3j0072 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0072",
+  "sourceRepository": "KR3j0072",
+  "sourceNote": "正文取自 Kanripo KR3j0072（https://github.com/kanripo/KR3j0072）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 359,
+  "coverGlyph": "潛",
+  "frontmatter": "data/books/qianqiuzhaji/frontmatter.json",
+  "searchIndex": "data/books/qianqiuzhaji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–7 個）",
+      "file": "data/books/qianqiuzhaji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "潛邱劄記 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "潛邱劄記 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "潛邱劄記 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "潛邱劄記 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "潛邱劄記 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "潛邱劄記 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "潛邱劄記 卷六",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

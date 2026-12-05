@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "lengzhaiyehua",
+  "title": "冷齋夜話",
+  "dynasty": "北宋",
+  "author": "惠洪",
+  "category": "zi",
+  "subcategory": "zajia",
+  "topics": [
+    "classics",
+    "literature",
+    "religion"
+  ],
+  "tags": [
+    "詩話",
+    "惠洪",
+    "宋代筆記"
+  ],
+  "description": "惠洪記述詩歌本事、文人軼事與禪林見聞的詩話筆記。",
+  "edition": "Kanripo KR3j0100 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3j0100",
+  "sourceRepository": "KR3j0100",
+  "sourceNote": "正文取自 Kanripo KR3j0100（https://github.com/kanripo/KR3j0100）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 373,
+  "coverGlyph": "冷",
+  "frontmatter": "data/books/lengzhaiyehua/frontmatter.json",
+  "searchIndex": "data/books/lengzhaiyehua/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–11 個）",
+      "file": "data/books/lengzhaiyehua/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "冷齋夜話 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "冷齋夜話 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "冷齋夜話 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "冷齋夜話 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "冷齋夜話 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "冷齋夜話 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "冷齋夜話 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "冷齋夜話 卷七",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "冷齋夜話 卷八",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "冷齋夜話 卷九",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "冷齋夜話 卷十",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 11,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

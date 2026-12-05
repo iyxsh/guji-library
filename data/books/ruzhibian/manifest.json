@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "ruzhibian",
+  "title": "儒志編",
+  "dynasty": "北宋",
+  "author": "王開祖",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "儒學",
+    "理學",
+    "王開祖"
+  ],
+  "description": "王開祖論述心性、修養、經義與儒者志業的理學著作。",
+  "edition": "Kanripo KR3a0022 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0022",
+  "sourceRepository": "KR3a0022",
+  "sourceNote": "正文取自 Kanripo KR3a0022（https://github.com/kanripo/KR3a0022）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 349,
+  "coverGlyph": "儒",
+  "frontmatter": "data/books/ruzhibian/frontmatter.json",
+  "searchIndex": "data/books/ruzhibian/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–3 個）",
+      "file": "data/books/ruzhibian/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "儒志編 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "儒志編 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "儒志編 儒志編",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "儒志編 儒志學業傳",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

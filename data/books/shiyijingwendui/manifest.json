@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "shiyijingwendui",
+  "title": "十一經問對",
+  "dynasty": "元",
+  "author": "何異孫",
+  "category": "jing",
+  "subcategory": "xiaoxue",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "十一經",
+    "問答",
+    "何異孫"
+  ],
+  "description": "仿問答體辨析十一經疑義，兼論注疏與宋儒經說。",
+  "edition": "Kanripo KR1g0014 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR1g0014",
+  "sourceRepository": "KR1g0014",
+  "sourceNote": "正文取自 Kanripo KR1g0014（https://github.com/kanripo/KR1g0014）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 343,
+  "coverGlyph": "十",
+  "frontmatter": "data/books/shiyijingwendui/frontmatter.json",
+  "searchIndex": "data/books/shiyijingwendui/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–6 個）",
+      "file": "data/books/shiyijingwendui/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "十一經問對 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "十一經問對 目録",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "十一經問對 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "十一經問對 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "十一經問對 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "十一經問對 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "十一經問對 卷五",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 7,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

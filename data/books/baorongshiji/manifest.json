@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "baorongshiji",
+  "title": "鮑溶詩集",
+  "dynasty": "唐",
+  "author": "鮑溶",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "鮑溶",
+    "唐詩",
+    "詩集"
+  ],
+  "description": "鮑溶詩集，以樂府、古風、山水羈旅與送別酬贈為主。",
+  "edition": "Kanripo KR4c0071 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0071",
+  "sourceRepository": "KR4c0071",
+  "sourceNote": "正文取自 Kanripo KR4c0071（https://github.com/kanripo/KR4c0071）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 384,
+  "coverGlyph": "鮑",
+  "frontmatter": "data/books/baorongshiji/frontmatter.json",
+  "searchIndex": "data/books/baorongshiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–8 個）",
+      "file": "data/books/baorongshiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "鮑溶詩集 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "鮑溶詩集 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "鮑溶詩集 卷一",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "鮑溶詩集 卷二",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "鮑溶詩集 卷三",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "鮑溶詩集 卷四",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "鮑溶詩集 卷五",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "鮑溶詩集 卷六",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "鮑溶詩集 鮑溶集外詩",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 9,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

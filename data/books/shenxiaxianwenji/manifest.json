@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "shenxiaxianwenji",
+  "title": "沈下賢文集",
+  "dynasty": "唐",
+  "author": "沈亞之",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "沈亞之",
+    "唐代文章",
+    "別集"
+  ],
+  "description": "沈亞之詩文別集，保存傳奇、書序、碑誌、辭賦與詩篇。",
+  "edition": "Kanripo KR4c0065 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0065",
+  "sourceRepository": "KR4c0065",
+  "sourceNote": "正文取自 Kanripo KR4c0065（https://github.com/kanripo/KR4c0065）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 382,
+  "coverGlyph": "沈",
+  "frontmatter": "data/books/shenxiaxianwenji/frontmatter.json",
+  "searchIndex": "data/books/shenxiaxianwenji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–13 個）",
+      "file": "data/books/shenxiaxianwenji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "沈下賢文集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "沈下賢文集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "沈下賢文集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "沈下賢文集 3",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00005",
+          "title": "沈下賢文集 4",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00006",
+          "title": "沈下賢文集 5",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00007",
+          "title": "沈下賢文集 6",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00008",
+          "title": "沈下賢文集 7",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00009",
+          "title": "沈下賢文集 8",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00010",
+          "title": "沈下賢文集 9",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00011",
+          "title": "沈下賢文集 10",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00012",
+          "title": "沈下賢文集 11",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00013",
+          "title": "沈下賢文集 12",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 13,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

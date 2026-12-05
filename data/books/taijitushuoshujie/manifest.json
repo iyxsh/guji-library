@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "taijitushuoshujie",
+  "title": "太極圖說述解",
+  "dynasty": "明",
+  "author": "曹端",
+  "category": "zi",
+  "subcategory": "rujia",
+  "topics": [
+    "classics",
+    "thought"
+  ],
+  "tags": [
+    "太極圖說",
+    "理學",
+    "曹端"
+  ],
+  "description": "曹端疏解周敦頤《太極圖說》，闡釋太極、陰陽與五行之義。",
+  "edition": "Kanripo KR3a0023 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR3a0023",
+  "sourceRepository": "KR3a0023",
+  "sourceNote": "正文取自 Kanripo KR3a0023（https://github.com/kanripo/KR3a0023）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 350,
+  "coverGlyph": "太",
+  "frontmatter": "data/books/taijitushuoshujie/frontmatter.json",
+  "searchIndex": "data/books/taijitushuoshujie/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–1 個）",
+      "file": "data/books/taijitushuoshujie/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "太極圖說述解 提要",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "太極圖說述解 原序",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "太極圖說述解 太極圖説述解",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 3,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}

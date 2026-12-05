@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "liyueshiji",
+  "title": "梨嶽詩集",
+  "dynasty": "唐",
+  "author": "李頻",
+  "category": "ji",
+  "subcategory": "bieji",
+  "topics": [
+    "classics",
+    "literature"
+  ],
+  "tags": [
+    "李頻",
+    "梨嶽",
+    "唐詩"
+  ],
+  "description": "李頻詩集，多寫山水行旅、送別酬贈，底本附錄碑記詩序。",
+  "edition": "Kanripo KR4c0082 數字文本",
+  "sourceUrl": "https://github.com/kanripo/KR4c0082",
+  "sourceRepository": "KR4c0082",
+  "sourceNote": "正文取自 Kanripo KR4c0082（https://github.com/kanripo/KR4c0082）的 Readme.org 目次及 KR*.txt 原始文件；古籍原文屬公有領域，數字整理權利歸原項目；未逐字校勘。",
+  "language": "zh-Hant",
+  "layout": "prose",
+  "featured": false,
+  "order": 389,
+  "coverGlyph": "梨",
+  "frontmatter": "data/books/liyueshiji/frontmatter.json",
+  "searchIndex": "data/books/liyueshiji/search-index.json",
+  "sectionLabel": "目",
+  "entryLabel": "條",
+  "volumes": [
+    {
+      "id": "vol-01",
+      "title": "在線分編 01（原目次文件第 1–4 個）",
+      "file": "data/books/liyueshiji/volumes/vol-01.json",
+      "sections": [
+        {
+          "id": "sec-00001",
+          "title": "梨嶽詩集 0",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00002",
+          "title": "梨嶽詩集 1",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00003",
+          "title": "梨嶽詩集 2",
+          "entryCount": 0
+        },
+        {
+          "id": "sec-00004",
+          "title": "梨嶽詩集 3",
+          "entryCount": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "volumes": 1,
+    "sections": 4,
+    "entries": 0,
+    "commentaries": 0,
+    "variants": 0,
+    "sectionLabel": "目",
+    "entryLabel": "條"
+  }
+}
